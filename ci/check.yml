@@ -1,13 +1,30 @@
-name: Check metadata
-on: [push, pull_request]
+# Dormant template. See CONTRIBUTING.md before enabling GitHub Actions.
+name: Check public research metadata
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
 permissions:
   contents: read
+
+concurrency:
+  group: metadata-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  check:
-    runs-on: ubuntu-latest
+  metadata:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          fetch-depth: 0
           persist-credentials: false
       - run: python3 -B -m unittest discover -s tests
       - run: python3 -B tools/progress.py
+      - run: python3 -B tools/progress.py --check-history
+      - run: node --check docs/ledger.js
+      - run: node --check tests/site.cjs
