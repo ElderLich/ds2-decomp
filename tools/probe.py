@@ -10,8 +10,8 @@ import tempfile
 import match
 
 
-def trials(arch):
-    baseline = match.flags_for(arch)
+def trials(arch, version):
+    baseline = match.flags_for(arch, version)
     yield 'baseline', baseline
     for old, new in [('/O2', '/O1'), ('/O2', '/Ox'), ('/GR-', '/GR'), ('/GS-', '/GS')]:
         flags = baseline.copy()
@@ -21,7 +21,7 @@ def trials(arch):
         yield option, baseline + [option]
     if arch == 'x86':
         yield '/Oy', ['/Oy' if f == '/Oy-' else f for f in baseline]
-        yield '/arch:SSE2', ['/arch:SSE2' if f == '/arch:IA32' else f for f in baseline]
+        yield '/arch:SSE2', [f for f in baseline if f != '/arch:IA32'] + ['/arch:SSE2']
     else:
         yield 'remove /Oy-', [f for f in baseline if f != '/Oy-']
 
@@ -63,11 +63,13 @@ def run(target, path, cl):
     exe = match.compiler(spec['arch'], cl)
     print('Exploratory only. No verification report is produced.')
     print(target, spec['arch'], spec['sha256'])
-    for k, v in match.toolchain(exe).items():
+    identity = match.toolchain(exe)
+    for k, v in identity.items():
         print(k, v)
     inputs = match.input_hashes()
-    print('Each change is relative to', *match.flags_for(spec['arch']))
-    for label, flags in trials(spec['arch']):
+    version = identity['compiler_version']
+    print('Each change is relative to', *match.flags_for(spec['arch'], version))
+    for label, flags in trials(spec['arch'], version):
         results = trial(spec, image, index, exe, flags)
         match.require(match.input_hashes() == inputs, 'source changed during probe')
         hits = {r for r, status in results.items() if status == 'exact'}

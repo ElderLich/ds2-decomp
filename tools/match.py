@@ -32,8 +32,9 @@ def input_hashes():
     return {f.relative_to(ROOT).as_posix(): sha(f.read_bytes()) for f in files}
 
 
-def flags_for(arch):
-    return FLAGS + (['/arch:IA32'] if arch == 'x86' else [])
+def flags_for(arch, version):
+    # VC10 defaults to the legacy x86 ISA and diagnoses /arch:IA32 as D9002.
+    return FLAGS + (['/arch:IA32'] if arch == 'x86' and not version.startswith('16.') else [])
 
 
 def boundaries(target):
@@ -244,9 +245,10 @@ def validate_report(report, key, spec, index):
     require((report['target'], report['arch'], report['sha256']) ==
             (key, spec['arch'], spec['sha256']), 'wrong target report')
     require(report['inputs'] == input_hashes(), 'stale report inputs')
-    require(report['flags'] == flags_for(spec['arch']), 'unexpected compiler flags')
     require(re.fullmatch(r'\d+(?:\.\d+){3}', report['compiler_version']) and
             all(re.fullmatch('[0-9a-f]{64}', report[d]) for d in digests), 'bad compiler identity')
+    require(report['flags'] == flags_for(spec['arch'], report['compiler_version']),
+            'unexpected compiler flags')
     assigned = [(u['source'], r) for u in spec['units'] for r in u['functions']]
     require(len(report['rows']) == len(assigned), 'report row count')
     for (source, row), result in zip(assigned, report['rows'], strict=True):
@@ -278,7 +280,8 @@ def run(target, image_path, cl=None):
     arch = spec['arch']
     exe = compiler(arch, cl)
     identity = toolchain(exe)
-    args = flags_for(arch)
+    args = flags_for(arch, identity['compiler_version'])
+    print(arch, 'MSVC', identity['compiler_version'], *args)
     env = {k:v for k,v in os.environ.items() if k.upper() not in ('CL', '_CL_')}
     rows = []
     with tempfile.TemporaryDirectory() as td:
@@ -286,8 +289,14 @@ def run(target, image_path, cl=None):
         for i, unit in enumerate(spec['units']):
             source = ROOT / unit['source']
             obj = folder / f'unit{i}.obj'
-            subprocess.run([str(exe), *args, '/Fo'+str(obj), str(source)],
-                           cwd=folder, env=env, check=True, stdout=subprocess.DEVNULL)
+            result = subprocess.run([str(exe), *args, '/Fo'+str(obj), str(source)],
+                                    cwd=folder, env=env, stdout=subprocess.PIPE,
+                                    stderr=subprocess.STDOUT)
+            if result.returncode or b'D9002' in result.stdout:
+                raise ValueError('compile failed or option ignored: ' +
+                                 result.stdout.decode(errors='replace'))
+            if result.stdout.strip():
+                print(result.stdout.decode(errors='replace').strip())
             obj_symbols = functions(obj, arch)
             require(set(obj_symbols) == {x['symbol'] for x in unit['functions']},
                     'missing or unexpected function in ' + unit['source'])

@@ -8,7 +8,7 @@ An independent PC preservation project. We write C++ for individual functions an
 
 | Target | Reference | CPU | Tracked | Exact functions | Matched bytes |
 |---|---|---|---:|---:|---:|
-| `original` | Windows archive dated 6 March 2014 | x86 | 44 | 36 / 60,813 | 248 / 10,316,342 |
+| `original` | Windows archive dated 6 March 2014 | x86 | 44 | 44 / 60,813 | 459 / 10,316,342 |
 | `scholar` | Scholar of the First Sin, file version 1.0.3.0 | x64 | 44 | 41 / 89,778 | 308 / 16,270,601 |
 
 The 32-bit build is our primary target. Its label and PE timestamp agree. Its relationship to the initial retail release is unresolved. A different executable needs a new fingerprint and its own inventory. The two totals never merge.
@@ -22,11 +22,12 @@ Use a Windows machine, Python 3.10 or later, Visual C++ build tools with the x86
 ~~~powershell
 $env:DS2_ORIGINAL = Read-Host "Path to your original research copy"
 $env:DS2_SCHOLAR = Read-Host "Path to your Scholar research copy"
+$env:DS2_CL_X86 = Read-Host "Path to Visual Studio 2010 SP1 x86 cl.exe"
 python -B tools/match.py original --image $env:DS2_ORIGINAL
 python -B tools/match.py scholar --image $env:DS2_SCHOLAR
 ~~~
 
-Run either command independently. The matcher checks the entire file's SHA-256 and architecture before compiling. It can discover MSVC using vswhere. Override it with `--cl` or `DS2_CL_X86` and `DS2_CL_X64`. The current compiler reports file version 19.52.37032.0 in the 14.52.37025 tools directory. Other compilers may choose different instructions. No disassembler or IDA installation is needed for these checks.
+Run either command independently. The matcher checks the entire file's SHA-256 and architecture before compiling. The original uses x86 MSVC 16.0.40219.1 from VS 2010 SP1. Scholar uses x64 MSVC 19.52.37032.0 from the 14.52.37025 tools directory. Use `--cl`, `DS2_CL_X86` or `DS2_CL_X64` to select a compiler. Automatic discovery via vswhere usually finds a modern compiler that misses some x86 matches. No disassembler or IDA installation is needed for these checks.
 
 Use `--report` with a **new** file path to keep a metadata-only report. Each run builds in a temporary directory, reads object files and checks complete function spans in the file-backed code section. The reference executable and the generated code are never run. Open rows may differ. The command exits unsuccessfully if an accepted match regresses, an assigned symbol disappears, or an input fails verification.
 

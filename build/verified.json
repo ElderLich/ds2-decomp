@@ -7,8 +7,8 @@
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
     "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
-    "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-    "build/targets.json": "b006ddf8dfe6506cef45cff5fc37cece89c2b2bf28b218ada366bdb412da121a",
+    "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
+    "build/targets.json": "a75b11812c4d3787260fed9ca5637f89079dd3809797e6a3aa3905bf42f28023",
     "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
   },
   "reports": {
@@ -23,8 +23,8 @@
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
-        "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "b006ddf8dfe6506cef45cff5fc37cece89c2b2bf28b218ada366bdb412da121a",
+        "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
+        "build/targets.json": "a75b11812c4d3787260fed9ca5637f89079dd3809797e6a3aa3905bf42f28023",
         "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [
@@ -35,8 +35,7 @@
         "/GS-",
         "/Zl",
         "/GR-",
-        "/Oy-",
-        "/arch:IA32"
+        "/Oy-"
       ],
       "rows": [
         {
@@ -61,11 +60,11 @@
         },
         {
           "rva": "0xe9f90",
-          "status": "different",
+          "status": "exact",
           "size": 30,
           "compiled": 30,
-          "first_difference": 11,
-          "differing_positions": 7,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "rowAt@TopGroup",
           "source": "src/bonfire.cpp"
         },
@@ -121,21 +120,21 @@
         },
         {
           "rva": "0xed1f0",
-          "status": "different",
+          "status": "exact",
           "size": 30,
           "compiled": 30,
-          "first_difference": 11,
-          "differing_positions": 7,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "rowAt@IconHelp",
           "source": "src/bonfire.cpp"
         },
         {
           "rva": "0xc8c50",
-          "status": "length",
+          "status": "exact",
           "size": 41,
-          "compiled": 44,
-          "first_difference": 3,
-          "differing_positions": null,
+          "compiled": 41,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "cellAt@TransitionList",
           "source": "src/bonfire.cpp"
         },
@@ -231,41 +230,41 @@
         },
         {
           "rva": "0xd3250",
-          "status": "different",
+          "status": "exact",
           "size": 25,
           "compiled": 25,
-          "first_difference": 4,
-          "differing_positions": 17,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "setKeep@Choices",
           "source": "src/choices.cpp"
         },
         {
           "rva": "0xd3270",
-          "status": "different",
+          "status": "exact",
           "size": 25,
           "compiled": 25,
-          "first_difference": 4,
-          "differing_positions": 17,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "setSecondary@Choices",
           "source": "src/choices.cpp"
         },
         {
           "rva": "0xd3290",
-          "status": "different",
+          "status": "exact",
           "size": 31,
           "compiled": 31,
-          "first_difference": 4,
-          "differing_positions": 23,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "setPair@Choices",
           "source": "src/choices.cpp"
         },
         {
           "rva": "0x2dfbf0",
-          "status": "different",
+          "status": "exact",
           "size": 10,
           "compiled": 10,
-          "first_difference": 4,
-          "differing_positions": 2,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "nestedValue@PlayerParamCalculator",
           "source": "src/ai.cpp"
         },
@@ -301,11 +300,11 @@
         },
         {
           "rva": "0x2cc940",
-          "status": "different",
+          "status": "exact",
           "size": 19,
           "compiled": 19,
-          "first_difference": 6,
-          "differing_positions": 7,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "getEntry@AnimationContainer",
           "source": "src/demo.cpp"
         },
@@ -480,10 +479,10 @@
           "source": "src/save.cpp"
         }
       ],
-      "compiler_version": "19.52.37032.0",
-      "compiler_sha256": "8747851e3afb79a932371cd1ef967997428c76af22bc76391ef5c05ef8322846",
-      "frontend_sha256": "3f9d76ca7452635b481cbc17a678f95da42f0722e6c645442876a4234806b8ac",
-      "backend_sha256": "950269808e2831f7922addc3d1922511aaf5fd90bf7d4c8e94de314b529c4dda"
+      "compiler_version": "16.0.40219.1",
+      "compiler_sha256": "e4208d3e6a09087ad673cb061559f6f16259218fe9d88f6617fdf33f28c594fb",
+      "frontend_sha256": "eecb4feb92ce9238cc228fdc395b86d0e6cb86cea93cae72f99010a89a0e1e94",
+      "backend_sha256": "1de3fbe45436937e9a07c097f5d542bd89ae8ddab006efb3e7d3eebabe2f63c3"
     },
     "scholar": {
       "target": "scholar",
@@ -496,8 +495,8 @@
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
-        "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "b006ddf8dfe6506cef45cff5fc37cece89c2b2bf28b218ada366bdb412da121a",
+        "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
+        "build/targets.json": "a75b11812c4d3787260fed9ca5637f89079dd3809797e6a3aa3905bf42f28023",
         "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [

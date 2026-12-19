@@ -10,10 +10,12 @@ import probe
 
 class CompilerProbe(unittest.TestCase):
     def test_isolated_variants(self):
-        for arch in ('x86', 'x64'):
-            expected = match.flags_for(arch).copy()
-            variants = dict(probe.trials(arch))
-            self.assertEqual(expected, match.flags_for(arch))
+        for arch, version in [('x86', '16.0.40219.1'), ('x86', '19.52.37032.0'),
+                              ('x64', '19.52.37032.0')]:
+            expected = match.flags_for(arch, version).copy()
+            variants = dict(probe.trials(arch, version))
+            self.assertEqual('/arch:IA32' in expected, arch == 'x86' and version.startswith('19.'))
+            self.assertEqual(expected, match.flags_for(arch, version))
             self.assertEqual(expected, variants.pop('baseline'))
             for label, flags in variants.items():
                 with self.subTest(arch=arch, option=label):

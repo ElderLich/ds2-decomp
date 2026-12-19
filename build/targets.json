@@ -34,7 +34,7 @@
             "rva": "0xe9f90",
             "symbol": "rowAt@TopGroup",
             "label": "Row address with a signed upper-bound check",
-            "status": "work",
+            "status": "exact",
             "vt": "0xd54ecc",
             "slot": 35,
             "owner": "FeGroupTestBonfireTop"
@@ -88,7 +88,7 @@
             "rva": "0xed1f0",
             "symbol": "rowAt@IconHelp",
             "label": "Index icon help by the second coordinate",
-            "status": "work",
+            "status": "exact",
             "vt": "0xd54ac4",
             "slot": 35,
             "owner": "FeGroupTestBonfireLevelUpIconHelp"
@@ -97,7 +97,7 @@
             "rva": "0xc8c50",
             "symbol": "cellAt@TransitionList",
             "label": "Check both coordinates and find a grid entry",
-            "status": "work",
+            "status": "exact",
             "vt": "0xd54fd4",
             "slot": 35,
             "owner": "FeGroupTestBonfireTransitionList"
@@ -180,19 +180,19 @@
             "rva": "0xd3250",
             "symbol": "setKeep@Choices",
             "label": "Keep or drop the current menu row",
-            "status": "work"
+            "status": "exact"
           },
           {
             "rva": "0xd3270",
             "symbol": "setSecondary@Choices",
             "label": "Set the adjacent row flag",
-            "status": "work"
+            "status": "exact"
           },
           {
             "rva": "0xd3290",
             "symbol": "setPair@Choices",
             "label": "Store a pair on the current row",
-            "status": "work"
+            "status": "exact"
           }
         ]
       },
@@ -203,7 +203,7 @@
             "rva": "0x2dfbf0",
             "symbol": "nestedValue@PlayerParamCalculator",
             "label": "Read a nested player parameter",
-            "status": "work",
+            "status": "exact",
             "vt": "0xd5d2bc",
             "slot": 8,
             "owner": "AiPlayerGameParamCalculator"
@@ -244,7 +244,7 @@
             "rva": "0x2cc940",
             "symbol": "getEntry@AnimationContainer",
             "label": "Read a 20-byte animation record by index",
-            "status": "work",
+            "status": "exact",
             "vt": "0xd680e4",
             "slot": 4,
             "owner": "DemoSkeletalAnimationContainer"
