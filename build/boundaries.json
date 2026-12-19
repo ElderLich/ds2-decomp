@@ -4,7 +4,11 @@
     "invalid": {}
   },
   "scholar": {
-    "manual": {},
-    "invalid": {}
+    "manual": {
+      "0x140450": 5
+    },
+    "invalid": {
+      "0x140447": 14
+    }
   }
 }

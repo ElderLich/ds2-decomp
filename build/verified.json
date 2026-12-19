@@ -4,8 +4,8 @@
     "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
     "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
     "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-    "build/targets.json": "ed7d773032f48994b3e8b3f6063bd6a4b75b2acec4587f0cfc0c607a76c7d9c4",
-    "build/boundaries.json": "8db20fe3d05dc5a54dd7f0636161d3c2e32f475af20d3f85c95aa4454014f21c"
+    "build/targets.json": "884a07a91c58cdc2e5d384a38059dbb52b40cf60f51cadf034e7948297e4010b",
+    "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
   },
   "reports": {
     "original": {
@@ -16,8 +16,8 @@
         "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
         "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "ed7d773032f48994b3e8b3f6063bd6a4b75b2acec4587f0cfc0c607a76c7d9c4",
-        "build/boundaries.json": "8db20fe3d05dc5a54dd7f0636161d3c2e32f475af20d3f85c95aa4454014f21c"
+        "build/targets.json": "884a07a91c58cdc2e5d384a38059dbb52b40cf60f51cadf034e7948297e4010b",
+        "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
       },
       "flags": [
         "/nologo",
@@ -145,8 +145,8 @@
         "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
         "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "ed7d773032f48994b3e8b3f6063bd6a4b75b2acec4587f0cfc0c607a76c7d9c4",
-        "build/boundaries.json": "8db20fe3d05dc5a54dd7f0636161d3c2e32f475af20d3f85c95aa4454014f21c"
+        "build/targets.json": "884a07a91c58cdc2e5d384a38059dbb52b40cf60f51cadf034e7948297e4010b",
+        "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
       },
       "flags": [
         "/nologo",
@@ -211,11 +211,11 @@
         },
         {
           "rva": "0x140450",
-          "status": "review",
+          "status": "exact",
           "size": 5,
           "compiled": 5,
           "first_difference": null,
-          "differing_positions": null,
+          "differing_positions": 0,
           "symbol": "clearFlag@KindleController",
           "source": "src/bonfire.cpp"
         },

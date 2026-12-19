@@ -108,7 +108,7 @@
     "sha256": "2668ee09666c0a6105c16dd3d65ed28f8fcf0400534b38e5f534da47d06d212c",
     "bytes": 28200992,
     "base": "0x140000000",
-    "index_sha256": "da4bfa868c791986195819e60d01eaceb69d9aa3f41794298bec41b53589c375",
+    "index_sha256": "aedaf6fb66f3a806d9b6591e7e9af563cc1e3e1d73748f138c41929b46089e1a",
     "linker": "11.0",
     "program": "File version 1.0.3.0",
     "units": [
@@ -164,7 +164,7 @@
             "rva": "0x140450",
             "symbol": "clearFlag@KindleController",
             "label": "Action context flag clear",
-            "status": "review",
+            "status": "exact",
             "vt": "0x10bf628",
             "slot": 5,
             "owner": "ChrEventKindleBonfireActionCtrl"
