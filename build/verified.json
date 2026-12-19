@@ -6,9 +6,10 @@
     "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
+    "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
     "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-    "build/targets.json": "e534760edcd2bfd13e537c819b34ebb64628f611ed6da18688e6f07fb05242e9",
-    "build/boundaries.json": "e3e7d28834e92622d4f9a2080ea2d419a874947e2fd68a4cd12c7bbdafa064bf"
+    "build/targets.json": "b006ddf8dfe6506cef45cff5fc37cece89c2b2bf28b218ada366bdb412da121a",
+    "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
   },
   "reports": {
     "original": {
@@ -21,9 +22,10 @@
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
+        "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "e534760edcd2bfd13e537c819b34ebb64628f611ed6da18688e6f07fb05242e9",
-        "build/boundaries.json": "e3e7d28834e92622d4f9a2080ea2d419a874947e2fd68a4cd12c7bbdafa064bf"
+        "build/targets.json": "b006ddf8dfe6506cef45cff5fc37cece89c2b2bf28b218ada366bdb412da121a",
+        "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [
         "/nologo",
@@ -346,6 +348,136 @@
           "differing_positions": 0,
           "symbol": "getObject@ObjectEvent",
           "source": "src/application.cpp"
+        },
+        {
+          "rva": "0x2b34a0",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@PlayerRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b23e0",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@GameRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b3410",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@OptionRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b2ed0",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@LoadInfoRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b23f0",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@ShopLineupRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b2f70",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@NetworkRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b30f0",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@ObjectRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b2400",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@EnemyRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b2410",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@GeneratorRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b2420",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@EventRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b2430",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@InventoryRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b2470",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@ItemPackRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2b2480",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@CollectedItemRecord",
+          "source": "src/save.cpp"
         }
       ],
       "compiler_version": "19.52.37032.0",
@@ -363,9 +495,10 @@
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
+        "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "e534760edcd2bfd13e537c819b34ebb64628f611ed6da18688e6f07fb05242e9",
-        "build/boundaries.json": "e3e7d28834e92622d4f9a2080ea2d419a874947e2fd68a4cd12c7bbdafa064bf"
+        "build/targets.json": "b006ddf8dfe6506cef45cff5fc37cece89c2b2bf28b218ada366bdb412da121a",
+        "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [
         "/nologo",
@@ -687,6 +820,136 @@
           "differing_positions": 0,
           "symbol": "getObject@ObjectEvent",
           "source": "src/application.cpp"
+        },
+        {
+          "rva": "0x2e5cc0",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@PlayerRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e4700",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@GameRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e5c20",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@OptionRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e5560",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@LoadInfoRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e4750",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@ShopLineupRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e5700",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@NetworkRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e5880",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@ObjectRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e46e0",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@EnemyRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e4710",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@GeneratorRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e46f0",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@EventRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e4730",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@InventoryRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e4740",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@ItemPackRecord",
+          "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x2e4720",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "extent@CollectedItemRecord",
+          "source": "src/save.cpp"
         }
       ],
       "compiler_version": "19.52.37032.0",

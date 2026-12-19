@@ -291,6 +291,128 @@
             "owner": "EventEzStateObjCtrl"
           }
         ]
+      },
+      {
+        "source": "src/save.cpp",
+        "functions": [
+          {
+            "rva": "0x2b34a0",
+            "vt": "0xd64460",
+            "slot": 1,
+            "owner": "SaveDataPlayer",
+            "symbol": "extent@PlayerRecord",
+            "label": "Player record extent (860)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b23e0",
+            "vt": "0xd64474",
+            "slot": 1,
+            "owner": "SaveDataGame",
+            "symbol": "extent@GameRecord",
+            "label": "Game record extent (1,136)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b3410",
+            "vt": "0xd64488",
+            "slot": 1,
+            "owner": "SaveDataOption",
+            "symbol": "extent@OptionRecord",
+            "label": "Option record extent (812)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b2ed0",
+            "vt": "0xd6449c",
+            "slot": 1,
+            "owner": "SaveDataLoadInfo",
+            "symbol": "extent@LoadInfoRecord",
+            "label": "LoadInfo record extent (4,976)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b23f0",
+            "vt": "0xd644b0",
+            "slot": 1,
+            "owner": "SaveDataShopLineup",
+            "symbol": "extent@ShopLineupRecord",
+            "label": "ShopLineup record extent (4,004)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b2f70",
+            "vt": "0xd644c4",
+            "slot": 1,
+            "owner": "SaveDataNetwork",
+            "symbol": "extent@NetworkRecord",
+            "label": "Network record extent (1,564)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b30f0",
+            "vt": "0xd644d8",
+            "slot": 1,
+            "owner": "SaveDataObj",
+            "symbol": "extent@ObjectRecord",
+            "label": "Object record extent (203,120)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b2400",
+            "vt": "0xd644ec",
+            "slot": 1,
+            "owner": "SaveDataEnemy",
+            "symbol": "extent@EnemyRecord",
+            "label": "Enemy record extent (39,984)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b2410",
+            "vt": "0xd64500",
+            "slot": 1,
+            "owner": "SaveDataGenerator",
+            "symbol": "extent@GeneratorRecord",
+            "label": "Generator record extent (118,944)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b2420",
+            "vt": "0xd64514",
+            "slot": 1,
+            "owner": "SaveDataEvent",
+            "symbol": "extent@EventRecord",
+            "label": "Event record extent (8,648)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b2430",
+            "vt": "0xd64528",
+            "slot": 1,
+            "owner": "SaveDataItemInventory2",
+            "symbol": "extent@InventoryRecord",
+            "label": "Inventory record extent (65,724)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b2470",
+            "vt": "0xd6453c",
+            "slot": 1,
+            "owner": "SaveDataItemPack",
+            "symbol": "extent@ItemPackRecord",
+            "label": "ItemPack record extent (5,012)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2b2480",
+            "vt": "0xd64550",
+            "slot": 1,
+            "owner": "SaveDataGetObjItem",
+            "symbol": "extent@CollectedItemRecord",
+            "label": "CollectedItem record extent (1,540)",
+            "status": "exact"
+          }
+        ]
       }
     ]
   },
@@ -300,7 +422,7 @@
     "sha256": "2668ee09666c0a6105c16dd3d65ed28f8fcf0400534b38e5f534da47d06d212c",
     "bytes": 28200992,
     "base": "0x140000000",
-    "index_sha256": "33bcfc01454b002a3ecef05bb61f3a5a10e40582e20c52415f6eda32407d5a92",
+    "index_sha256": "c3ae18f2488b69546ab09648f63e1ab54f276bff1c57b79ea373d3038b03ad3c",
     "linker": "11.0",
     "program": "File version 1.0.3.0",
     "units": [
@@ -594,6 +716,128 @@
             "vt": "0x10efda8",
             "slot": 18,
             "owner": "EventEzStateObjCtrl"
+          }
+        ]
+      },
+      {
+        "source": "src/save.cpp",
+        "functions": [
+          {
+            "rva": "0x2e5cc0",
+            "vt": "0x10da260",
+            "slot": 1,
+            "owner": "SaveDataPlayer",
+            "symbol": "extent@PlayerRecord",
+            "label": "Player record extent (860)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e4700",
+            "vt": "0x10da288",
+            "slot": 1,
+            "owner": "SaveDataGame",
+            "symbol": "extent@GameRecord",
+            "label": "Game record extent (1,136)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e5c20",
+            "vt": "0x10da2b0",
+            "slot": 1,
+            "owner": "SaveDataOption",
+            "symbol": "extent@OptionRecord",
+            "label": "Option record extent (812)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e5560",
+            "vt": "0x10da2d8",
+            "slot": 1,
+            "owner": "SaveDataLoadInfo",
+            "symbol": "extent@LoadInfoRecord",
+            "label": "LoadInfo record extent (4,976)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e4750",
+            "vt": "0x10da328",
+            "slot": 1,
+            "owner": "SaveDataShopLineup",
+            "symbol": "extent@ShopLineupRecord",
+            "label": "ShopLineup record extent (4,004)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e5700",
+            "vt": "0x10da350",
+            "slot": 1,
+            "owner": "SaveDataNetwork",
+            "symbol": "extent@NetworkRecord",
+            "label": "Network record extent (1,564)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e5880",
+            "vt": "0x10da378",
+            "slot": 1,
+            "owner": "SaveDataObj",
+            "symbol": "extent@ObjectRecord",
+            "label": "Object record extent (203,120)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e46e0",
+            "vt": "0x10da3a0",
+            "slot": 1,
+            "owner": "SaveDataEnemy",
+            "symbol": "extent@EnemyRecord",
+            "label": "Enemy record extent (39,984)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e4710",
+            "vt": "0x10da3c8",
+            "slot": 1,
+            "owner": "SaveDataGenerator",
+            "symbol": "extent@GeneratorRecord",
+            "label": "Generator record extent (118,944)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e46f0",
+            "vt": "0x10da3f0",
+            "slot": 1,
+            "owner": "SaveDataEvent",
+            "symbol": "extent@EventRecord",
+            "label": "Event record extent (8,648)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e4730",
+            "vt": "0x10da418",
+            "slot": 1,
+            "owner": "SaveDataItemInventory2",
+            "symbol": "extent@InventoryRecord",
+            "label": "Inventory record extent (65,724)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e4740",
+            "vt": "0x10da440",
+            "slot": 1,
+            "owner": "SaveDataItemPack",
+            "symbol": "extent@ItemPackRecord",
+            "label": "ItemPack record extent (5,012)",
+            "status": "exact"
+          },
+          {
+            "rva": "0x2e4720",
+            "vt": "0x10da468",
+            "slot": 1,
+            "owner": "SaveDataGetObjItem",
+            "symbol": "extent@CollectedItemRecord",
+            "label": "CollectedItem record extent (1,540)",
+            "status": "exact"
           }
         ]
       }
