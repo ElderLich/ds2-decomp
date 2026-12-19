@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Dark Souls II · Decompilation ledger</title>
-  <meta name="description" content="Compare the original and Scholar Windows editions of Dark Souls II. Search function addresses and follow byte-for-byte progress.">
+  <meta name="description" content="Explore the original and Scholar Windows function registers and the separate PS3 Network Test archive study for Dark Souls II.">
   <meta name="theme-color" content="#101616">
   <link rel="icon" href="mark.svg">
   <link rel="stylesheet" href="style.css">
@@ -16,10 +16,14 @@
   <nav class="wrap" aria-label="Main">
     <a class="brand" href="#overview"><img src="mark.svg" width="28" height="34" alt=""> DS2 <span>/</span> DECOMP</a>
     <div class="links">
-      <a href="#functions">Functions</a>
-      <a href="#compare">Compare</a>
-      <a href="#history">History</a>
-      <a href="#method">Method</a>
+      <a data-pc href="#functions">Functions</a>
+      <a data-pc href="#compare">Compare</a>
+      <a data-pc href="#history">History</a>
+      <a data-pc href="#method">Method</a>
+      <a data-ps3 hidden href="#archive">Archive</a>
+      <a data-ps3 hidden href="#bonfire">Bonfire</a>
+      <a data-ps3 hidden href="#items">Items</a>
+      <a data-ps3 hidden href="#identity">Build</a>
       <a class="gh" href="https://github.com/ElderLich/ds2-decomp">GitHub ↗</a>
     </div>
   </nav>
@@ -31,14 +35,16 @@
       <p class="eyebrow">Independent preservation project</p>
       <h1>Dark Souls <i>II</i></h1>
       <p class="subhead">Decompilation ledger</p>
-      <p class="lede">We write C++ for individual functions and compare the compiled code with two Windows editions. Every byte must match.</p>
+      <p class="lede" data-pc>We write C++ for individual functions and compare the compiled code with two Windows editions. Every byte must match.</p>
+      <p class="lede" data-ps3 hidden>Explore an early PlayStation 3 build through its archive, bonfire menu and item tables. Code coverage is still unmeasured.</p>
       <div class="tabs" role="group" aria-label="Game edition">
         <button data-key="original" aria-pressed="true">Original <em>x86</em></button>
         <button data-key="scholar" aria-pressed="false">Scholar <em>x64</em></button>
+        <button data-key="network-test" aria-pressed="false">Network Test <em>PS3</em></button>
       </div>
       <p class="kicker" id="version"></p>
     </div>
-    <div class="visual">
+    <div class="visual" data-pc>
       <svg id="map" viewBox="0 0 450 450" role="img" aria-label="Candidate bytes grouped by starting address. Use the sector filter below to select a region."></svg>
       <div class="dial">
         <span class="kicker" id="dialTitle">Exact matches</span>
@@ -47,9 +53,22 @@
       </div>
       <p class="legend"><span></span> Address map <b>·</b> select a sector to explore</p>
     </div>
+    <div class="visual" data-ps3 hidden>
+      <svg id="archiveMap" viewBox="0 0 450 450" role="img" aria-label="Distinct paths as a share of directory entries for the selected archive group."></svg>
+      <div class="dial" aria-live="polite">
+        <span class="kicker" id="archiveLabel"></span>
+        <strong id="archivePaths"></strong>
+        <small id="archiveEntries"></small>
+      </div>
+      <div class="legend" id="archiveChoices" role="group" aria-label="Archive group">
+        <button data-archive="all" aria-pressed="true">All paths</button>
+        <button data-archive="menu" aria-pressed="false">Menu</button>
+        <button data-archive="esd" aria-pressed="false">ESD</button>
+      </div>
+    </div>
   </div>
 </section>
-<div class="wrap">
+<div class="wrap" data-pc>
   <section class="stats" aria-label="Verification progress" aria-live="polite">
     <article><h3>Functions matched</h3><p><strong id="matches"></strong> <span id="candidateCount"></span></p><small id="rate"></small></article>
     <article><h3>Bytes verified</h3><p><strong id="bytes"></strong> <span id="candidateBytes"></span></p><small id="byteRate"></small></article>
@@ -97,8 +116,8 @@
     <div class="pager"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></div>
   </section>
   <section id="compare" class="block">
-    <div class="line"><h2>Edition comparison</h2><a href="#overview">Switch edition ↑</a></div>
-    <p>Each image has its own inventory. The original archive date leaves its retail status unresolved.</p>
+    <div class="line"><h2>Windows comparison</h2><a href="#overview">Switch edition ↑</a></div>
+    <p>Each image has its own inventory. The original archive date leaves its retail status unresolved. The <a href="?target=network-test#archive">PS3 Network Test</a> has a separate resource inventory.</p>
     <table>
       <thead><tr><th scope="col">Measurement</th><th scope="col">Original · x86</th><th scope="col">Scholar · x64</th></tr></thead>
       <tbody id="comparison"></tbody>
@@ -139,6 +158,37 @@
       <h2>Pick a function</h2>
       <p>Start with the original 32-bit Windows build. Choose an entry, check its boundaries and compile locally with a copy you own. Keep game files, extracted assets and disassembly private.</p>
       <a class="cta" href="https://github.com/ElderLich/ds2-decomp/blob/main/CONTRIBUTING.md">Read the matching rules ↗</a>
+    </div>
+  </section>
+</div>
+<div class="wrap" data-ps3 hidden>
+  <section class="stats" id="archive" aria-label="Network Test resource inventory">
+    <article><h3>Archive entries</h3><p><strong id="totalEntries"></strong></p><small id="pathCount"></small></article>
+    <article><h3>Repeated paths</h3><p><strong id="repeatedPaths"></strong></p><small>Identical contents</small></article>
+    <article><h3>Regulation files</h3><p><strong id="regulation"></strong></p><small id="unitTests"></small></article>
+    <article><h3>Item records</h3><p><strong id="itemCount"></strong></p><small id="itemSize"></small></article>
+  </section>
+  <p class="hint">The dial compares distinct paths with directory entries. A repeated path can appear more than twice. <a href="#identity">Verify this build ↓</a></p>
+  <section class="block" id="bonfire">
+    <div class="line"><h2>The missing bonfire position</h2><a href="https://github.com/ElderLich/ds2-decomp/blob/main/research/network-test.md">Research notes ↗</a></div>
+    <p>Five pairs of layout IDs appear in the Network Test. Only four pairs occur as direct numbers in the two Windows executables. Select a position to compare the evidence.</p>
+    <div id="positions" role="group" aria-label="Bonfire layout positions from left to right"></div>
+    <div class="reading" aria-live="polite"><h3 id="pairIds"></h3><p id="pairEvidence"></p></div>
+    <p class="hint">Inspect slot 41 of the top menu in <a href="?target=original&amp;rva=0x142780#functions">Original ↗</a> or <a href="?target=scholar&amp;rva=0xd1900#functions">Scholar ↗</a>. A missing literal leaves room for an ID computed at runtime.</p>
+  </section>
+  <section class="block notes">
+    <div id="items">
+      <h2>Smithbox records</h2>
+      <p id="smithItems"></p>
+      <p id="controlItem"></p>
+      <a href="https://github.com/ElderLich/ds2-decomp/blob/main/research/network-test.md#a-positive-control-for-the-smithboxes">Follow the item lookups ↗</a>
+    </div>
+    <div id="identity">
+      <h2>Build identity</h2>
+      <p id="ps3Version"></p>
+      <p>The console executable has no verified function inventory. Its files and record counts stay outside the Windows progress totals.</p>
+      <details><summary>File sizes and SHA-256</summary><div id="fileList"></div></details>
+      <p><a href="https://github.com/ElderLich/ds2-decomp/blob/main/research/network-test.md#reproduce-the-measurements">Reproduce the study ↗</a></p>
     </div>
   </section>
 </div>

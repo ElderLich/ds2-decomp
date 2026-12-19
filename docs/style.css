@@ -1,4 +1,5 @@
 * { box-sizing:border-box }
+[hidden] { display:none !important }
 :root {
   color-scheme:dark;
   --bg:#101616;
@@ -64,7 +65,7 @@ h1 i { color:var(--gold); font-style:normal }
 .tabs em { color:inherit; opacity:.8; font:12px var(--mono); margin-left:6px }
 #version { letter-spacing:.7px; margin:12px 0 0; text-transform:none; color:#bbc8c3; font-size:13px }
 .visual { width:100%; max-width:430px; justify-self:end; position:relative; padding-bottom:24px }
-#map {
+#map,#archiveMap {
   display:block; width:100%; overflow:visible;
   background:radial-gradient(circle,#111a1b 18%,#132221f2 32%,#0d1415ba 54%,#14231e00 69%);
 }
@@ -77,6 +78,22 @@ h1 i { color:var(--gold); font-style:normal }
 .dial strong { font:65px/1.16 var(--serif); color:var(--gold) }
 .dial small { font:13px var(--mono); color:#c6d0ca }
 .legend { position:absolute; bottom:0; justify-content:center; gap:8px; width:100%; font-size:11px; letter-spacing:.45px; text-transform:none }
+#archiveChoices button { font:12px var(--mono); padding:7px 13px; background:#101616 }
+#archiveChoices button[aria-pressed=true] { border-color:#81b49e; color:var(--teal); background:#192c28 }
+#archivePaths { color:var(--teal); font-size:clamp(44px,4.2vw,60px) }
+#bonfire { border-top:0; padding-top:30px }
+#positions { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin:24px 0 15px }
+#positions button { padding:14px 0; background:#15201f; border-color:#38544c; color:var(--teal) }
+#positions button[data-position="1"] { color:var(--gold); border-style:dashed; border-color:#876841 }
+#positions button[aria-pressed=true] { background:#283831; border:1px solid currentColor }
+#positions [data-position="1"][aria-pressed=true] { background:#392e20 }
+#positions button:hover { border-color:#ede1c5 }
+#positions strong { display:block; font:32px/1.3 var(--serif) }
+#positions small { font:12px var(--mono) }
+.reading { padding:15px 20px; border-left:2px solid #947346; background:#171e1d }
+.reading h3 { color:var(--gold); margin:0 }
+.reading p { margin:8px 0 0; max-width:860px }
+#fileList { font:12px/1.65 var(--mono); overflow-wrap:anywhere }
 .stats {
   display:grid; grid-template-columns:repeat(4,1fr);
   padding:27px 0; border-bottom:1px solid var(--line); border-top:1px solid #786242;
@@ -140,6 +157,7 @@ footer { border-top:1px solid var(--line); padding:26px 0; color:#aab8b4; font-s
 footer a { white-space:nowrap }
 
 @media(max-width:1050px) {
+  .intro .tabs button { min-width:0; padding:9px 10px }
   .filters input { flex:1 0 100% }
   .filters select { flex:1 }
   .stats { grid-template-columns:1fr 1fr; row-gap:24px }
@@ -201,6 +219,17 @@ footer a { white-space:nowrap }
   thead th { font-size:10px; letter-spacing:.35px }
   th:first-child { width:39% }
   table small { font-size:11px }
+}
+@media(max-width:510px) {
+  .intro .tabs { display:flex; max-width:380px; margin:auto }
+  .intro .tabs button { flex:1; padding:8px 2px; font-size:13px }
+  .intro .tabs button:last-child { flex:1.28 }
+  .intro .tabs em { display:block; margin:3px 0 0; font-size:11px }
+  #positions { gap:4px }
+  #positions strong { font-size:25px }
+  #positions small { font-size:10px }
+  .reading { padding:12px }
+  .reading h3 { font-size:10px; letter-spacing:.4px }
 }
 @media(max-width:375px) {
   .brand { gap:8px; font-size:13px }

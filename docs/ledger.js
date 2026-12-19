@@ -195,10 +195,91 @@ function scope() {
   }
 }
 
+function archiveDial(group) {
+  const inv = LEDGER.networkTest.inventory;
+  const [title, paths, count] = {
+    all: ['Distinct paths', inv.unique_paths, inv.archive_entries],
+    menu: ['Menu paths', inv.menu_paths, inv.menu_entries],
+    esd: ['ESD paths', inv.esd_paths, inv.esd_entries]
+  }[group];
+  buttonState('archive', group);
+  set('archiveLabel', title);
+  set('archivePaths', num(paths));
+  set('archiveEntries', 'of ' + num(count) + ' entries');
+  const svg = $('archiveMap');
+  svg.replaceChildren();
+  function draw(tag, attrs) {
+    const node = document.createElementNS(svg.namespaceURI, tag);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+    svg.append(node);
+  }
+  const circle = (r, stroke, width, extra = {}) => draw('circle',
+    {cx: 225, cy: 225, r, stroke, fill: 'none', 'stroke-width': width, ...extra});
+  circle(205, '#a98b59', 1);
+  circle(182, '#a98b59', 1);
+  circle(162, '#443e31', 18);
+  circle(162, '#91cbb3', 18, {pathLength: count, 'stroke-dasharray': paths + ' ' + count,
+    transform: 'rotate(-90 225 225)'});
+  circle(143, '#c6a674', 1);
+  circle(135, '#b39b74', 1, {'stroke-dasharray': '1 5'});
+  for (let i = 0; i < 120; i++) {
+    const transform = 'rotate(' + i * 3 + ' 225 225)';
+    draw('line', {x1: 225, x2: 225, y1: 25, y2: i % 5 ? 32 : 39, stroke: '#cba36c', transform});
+    if (i % 15 === 0) draw('path', {d: 'M225 9 231 21 225 33 219 21Z', fill: '#f4cd8a', transform});
+  }
+}
+
+function layoutPosition(index) {
+  const pairs = LEDGER.networkTest.bonfire.layout_pairs;
+  const ids = pairs[index];
+  buttonState('position', String(index));
+  set('pairIds', 'Position ' + (index + 1) + ' · ' + ids.join(' / '));
+  set('pairEvidence', index === 1
+    ? 'Neither ID appears directly in either Windows file. English and Japanese Network Test records 10101 and 19001 suggest spell attunement. The link to this position remains a hypothesis.'
+    : 'Both IDs occur exactly once in each Windows file, inside the top bonfire menu method. The nearby label ID is ' +
+      (10100 + index) + '. ' + (index > 1 ? 'Both Network Test languages store only whitespace at this label.' : 'Both Network Test languages contain visible text at this label.'));
+}
+
+function networkStudy() {
+  const nt = LEDGER.networkTest, inv = nt.inventory, item = nt.smithbox;
+  set('version', 'PlayStation 3 · ' + nt.title_id + ' · ' + nt.app_version);
+  set('totalEntries', num(inv.archive_entries));
+  set('pathCount', num(inv.unique_paths) + ' distinct paths');
+  set('repeatedPaths', num(inv.repeated_paths));
+  set('regulation', num(inv.regulation_entries));
+  set('unitTests', num(inv.unit_test_rows) + ' UnitTestParam rows');
+  set('itemCount', num(item.item_rows));
+  set('itemSize', num(item.item_size) + ' B per Smithbox row');
+  set('smithItems', 'Item IDs ' + item.item_ids.join(' and ') + ' belong to a group of ' +
+    item.same_tail_rows + ' records that agree after the first four bytes. Neither ID occurs directly in the four shop and loot tables checked.');
+  set('controlItem', 'One other ID in that group, ' + item.control_id + ', occurs in loot row ' +
+    item.control_lots_at_0x10.join(', ') + '. Whether players could obtain the Smithboxes remains open.');
+  set('ps3Version', nt.title_id + ' · version ' + nt.version + ' · ' + nt.format + ' · ' +
+    nt.architecture + ' · ' + nt.byte_order + ' endian');
+  $('fileList').replaceChildren();
+  for (const [name, file] of Object.entries(nt.files)) {
+    $('fileList').append(el('p', name + ' · ' + num(file.bytes) + ' B'), el('code', file.sha256));
+  }
+  $('positions').replaceChildren();
+  nt.bonfire.layout_pairs.forEach((pair, i) => {
+    const b = el('button');
+    b.dataset.position = i;
+    b.append(el('strong', '0' + (i + 1)), el('small', i === 1 ? 'PC gap' : 'PC pair'));
+    b.onclick = () => layoutPosition(i);
+    $('positions').append(b);
+  });
+  layoutPosition(1);
+  archiveDial('all');
+}
+
 function edition(target) {
+  const consoleBuild = target === 'network-test';
+  for (const node of document.querySelectorAll('[data-pc]')) node.hidden = consoleBuild;
+  for (const node of document.querySelectorAll('[data-ps3]')) node.hidden = !consoleBuild;
+  buttonState('key', target);
+  if (consoleBuild) return networkStudy();
   key = target;
   db = LEDGER.targets[key];
-  buttonState('key', key);
   const {matches, size} = totals[key];
   const pct = (n, total) => (100 * n / total).toFixed(5) + '%';
   set('version', db.program + '  ·  ' + db.arch.toUpperCase());
@@ -330,7 +411,12 @@ function update() {
   set('sort', bySize ? 'Sort by address ↑' : 'Sort by size ↓');
 }
 
-for (const b of document.querySelectorAll('[data-key]')) b.onclick = () => edition(b.dataset.key);
+for (const b of document.querySelectorAll('[data-archive]')) b.onclick = () => archiveDial(b.dataset.archive);
+for (const b of document.querySelectorAll('[data-key]')) b.onclick = () => {
+  edition(b.dataset.key);
+  // Local file URLs have stricter history rules. Keep offline switching independent.
+  if (location.protocol !== 'file:') history.replaceState(null, '', '?target=' + b.dataset.key);
+};
 for (const b of document.querySelectorAll('[data-show]')) b.onclick = () => reset(b.dataset.show);
 $('q').oninput = () => { page = 0; update(); };
 $('state').onchange = () => {
@@ -371,13 +457,15 @@ for (const [id, delta] of [['prev', -1], ['next', 1]]) {
 }
 comparison();
 const params = new URLSearchParams(location.search);
-edition(editions.includes(params.get('target')) ? params.get('target') : 'original');
-if (Object.hasOwn(LEDGER.systems, params.get('system'))) {
+const initial = params.get('target');
+const isNetwork = initial === 'network-test' || initial === LEDGER.networkTest.target;
+edition(isNetwork ? 'network-test' : editions.includes(initial) ? initial : 'original');
+if (!isNetwork && Object.hasOwn(LEDGER.systems, params.get('system'))) {
   show = 'classified';
   $('system').value = params.get('system');
   update();
 }
-if (/^0x[0-9a-f]+$/i.test(params.get('rva'))) {
+if (!isNetwork && /^0x[0-9a-f]+$/i.test(params.get('rva'))) {
   const rva = Number(params.get('rva'));
   reset('all');
   $('q').value = 'rva:' + hex(rva);
