@@ -195,6 +195,29 @@
             "status": "work"
           }
         ]
+      },
+      {
+        "source": "src/ai.cpp",
+        "functions": [
+          {
+            "rva": "0x2dfbf0",
+            "symbol": "nestedValue@PlayerParamCalculator",
+            "label": "Read a nested player parameter",
+            "status": "work",
+            "vt": "0xd5d2bc",
+            "slot": 8,
+            "owner": "AiPlayerGameParamCalculator"
+          },
+          {
+            "rva": "0x2e08c0",
+            "symbol": "directValue@PlayerParamCalculator",
+            "label": "Read a direct player parameter",
+            "status": "exact",
+            "vt": "0xd5d2bc",
+            "slot": 25,
+            "owner": "AiPlayerGameParamCalculator"
+          }
+        ]
       }
     ]
   },
@@ -420,6 +443,29 @@
             "symbol": "setSecond@SubAction",
             "label": "Set the second sub-action flag",
             "status": "exact"
+          }
+        ]
+      },
+      {
+        "source": "src/ai.cpp",
+        "functions": [
+          {
+            "rva": "0x31ef90",
+            "symbol": "nestedValue@PlayerParamCalculator",
+            "label": "Read a nested player parameter",
+            "status": "work",
+            "vt": "0x10c9f58",
+            "slot": 8,
+            "owner": "AiPlayerGameParamCalculator"
+          },
+          {
+            "rva": "0x31fb60",
+            "symbol": "directValue@PlayerParamCalculator",
+            "label": "Read a direct player parameter",
+            "status": "exact",
+            "vt": "0x10c9f58",
+            "slot": 25,
+            "owner": "AiPlayerGameParamCalculator"
           }
         ]
       }
