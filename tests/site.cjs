@@ -97,6 +97,7 @@ async function check(browser) {
   await page.click('[data-key="original"]');
   await page.fill('#q', 'rowAt@TopGroup');
   await page.click('#rows button');
+  assert.match(await page.innerText('#rows'), /Every byte/);
   await page.locator('#functions').evaluate(section => section.scrollIntoView());
   await shot('register');
   await fits(1440, 1260);
@@ -124,8 +125,54 @@ async function check(browser) {
   await page.locator('#compare summary').first().click();
   await page.locator('#pairs a').first().click();
   await page.waitForSelector('.extra:visible');
+  const nt = read('network-test.json');
+  const inv = nt.inventory;
+  await page.click('[data-key="network-test"]');
+  await page.locator('#overview').evaluate(node => node.scrollIntoView());
+  await fits(1440, 1000);
+  assert.match(await page.innerText('#version'), new RegExp(nt.title_id));
+  assert.equal(await page.textContent('#totalEntries'), num(inv.archive_entries));
+  assert.equal(await page.textContent('#archivePaths'), num(inv.unique_paths));
+  assert.equal(await page.textContent('#repeatedPaths'), num(inv.repeated_paths));
+  assert.equal(await page.textContent('#itemCount'), num(nt.smithbox.item_rows));
+  assert.equal(await page.isVisible('#functions'), false);
+  assert.equal(await page.isVisible('#matches'), false);
+  assert.doesNotMatch(await page.innerText('body'), /%|Exact matches|Functions matched/i);
+  await shot('network-test');
+  for (const width of [1440, 1150, 1060, 1024, 801, 800, 740, 412, 390, 375, 320]) {
+    await fits(width, 1000);
+    if (width === 390) await shot('network-mobile');
+  }
+  for (const group of ['menu', 'esd']) {
+    await page.click('[data-archive="' + group + '"]');
+    assert.equal(await page.textContent('#archivePaths'), num(inv[group + '_paths']));
+    assert.equal(await page.textContent('#archiveEntries'), 'of ' + num(inv[group + '_entries']) + ' entries');
+  }
+  await page.click('#identity summary');
+  for (const file of Object.values(nt.files)) assert((await page.innerText('#fileList')).includes(file.sha256));
+  await fits(320, 900);
+  await fits(1440, 1000);
+  await page.locator('#bonfire').evaluate(node => node.scrollIntoView());
+  await shot('network-evidence');
+  for (const [i, pair] of nt.bonfire.layout_pairs.entries()) {
+    await page.click('[data-position="' + i + '"]');
+    assert((await page.textContent('#pairIds')).includes(pair.join(' / ')));
+    assert.equal((await page.textContent('#pairEvidence')).includes('hypothesis'), i === 1);
+  }
+  await page.click('[data-key="scholar"]');
+  assert(await page.isVisible('#functions'));
+  assert.equal(await page.isVisible('#archive'), false);
+  const ntURL = new URL(site);
+  ntURL.searchParams.set('target', 'network-test');
+  ntURL.searchParams.set('rva', '0x142780');
+  await page.goto(ntURL.href);
+  await page.waitForSelector('#archive');
+  assert.equal(await page.getAttribute('[data-position="1"]', 'aria-pressed'), 'true');
+  await page.locator('#bonfire a[href*="target=original"]').click();
+  await page.waitForSelector('.extra:visible');
+  assert.match(await page.innerText('#rows'), /0x142780/);
   assert.deepEqual(errors, []);
-  console.log('Passed both editions, progress, historical checkpoints, filters, links and responsive layouts.');
+  console.log('Passed both PC editions and Network Test, progress, history, filters, links and responsive layouts.');
 }
 
 (async () => {
