@@ -6,10 +6,10 @@
     "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
-    "src/level_up.cpp": "17c7ee563f74e798eaae22a7d7d10831f462b364147f8407eaa18b935fa8098a",
+    "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
     "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
     "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-    "build/targets.json": "d4e05db752d7c783253b301a987272ff8049139cc55ca657a1bf7ff6534d9e71",
+    "build/targets.json": "634d0c4366986c7d1f4ff51ad97bbf2c77f0a699ba9a884315444cb899f12e7f",
     "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
   },
   "reports": {
@@ -23,10 +23,10 @@
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
-        "src/level_up.cpp": "17c7ee563f74e798eaae22a7d7d10831f462b364147f8407eaa18b935fa8098a",
+        "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "d4e05db752d7c783253b301a987272ff8049139cc55ca657a1bf7ff6534d9e71",
+        "build/targets.json": "634d0c4366986c7d1f4ff51ad97bbf2c77f0a699ba9a884315444cb899f12e7f",
         "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [
@@ -516,10 +516,10 @@
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
-        "src/level_up.cpp": "17c7ee563f74e798eaae22a7d7d10831f462b364147f8407eaa18b935fa8098a",
+        "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "d4e05db752d7c783253b301a987272ff8049139cc55ca657a1bf7ff6534d9e71",
+        "build/targets.json": "634d0c4366986c7d1f4ff51ad97bbf2c77f0a699ba9a884315444cb899f12e7f",
         "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [
@@ -575,11 +575,11 @@
         },
         {
           "rva": "0x13eed0",
-          "status": "length",
+          "status": "exact",
           "size": 15,
-          "compiled": 13,
-          "first_difference": 6,
-          "differing_positions": null,
+          "compiled": 15,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "actionMask@KindleController",
           "source": "src/bonfire.cpp"
         },
@@ -775,11 +775,11 @@
         },
         {
           "rva": "0x31ef90",
-          "status": "different",
+          "status": "exact",
           "size": 12,
           "compiled": 12,
-          "first_difference": 6,
-          "differing_positions": 2,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "nestedValue@PlayerParamCalculator",
           "source": "src/ai.cpp"
         },
@@ -994,10 +994,10 @@
           "source": "src/level_up.cpp"
         }
       ],
-      "compiler_version": "19.52.37032.0",
-      "compiler_sha256": "d8c46a127d398eba987caecda686ec54f8563774535d364a784aaffac7daadee",
-      "frontend_sha256": "b81dee743af12f5447d091b132a15613e3ab28aeae69b3c16c708101a7926691",
-      "backend_sha256": "edec5bd39cd78cf31137e7a387f94753dc69b5a1ed5a16725a61aa1bfbe67580"
+      "compiler_version": "17.0.61030.0",
+      "compiler_sha256": "a9de754da92f18c998037d90352587ce67d8a8200ef646b29cfffa4c1b6994bc",
+      "frontend_sha256": "3e7583e8f17d51dfca47a57596e20995bc6cdd8636989ca4ea3c686a1f9f3221",
+      "backend_sha256": "0108f8b0d13bcf2b61295faca9d4bf6c1b87ec288c7862438263a9491cb1e1fa"
     }
   }
 }

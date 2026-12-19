@@ -23,15 +23,17 @@ struct LevelUpAction {
 
 unsigned LevelUpAction::select10(void*, const LevelActionArgs* args) {
     const LevelState* state = args->actor->state;
-    const bool flag24 = (state->flags & (1u << 24)) != 0;
-    const bool flag25 = (state->flags & (1u << 25)) != 0;
-    if (flag24) return 4;
-    if (flag25) return 5;
-    // Both editions return 2 or 3. Scholar inserts bit 23 into the low bit.
+    // VC11 uses direct bit tests. VC10 matches after Boolean conversion.
 #ifdef _WIN64
+    if (state->flags & (1u << 24)) return 4;
+    if (state->flags & (1u << 25)) return 5;
     return 2u | ((state->flags >> 23) & 1u);
 #else
+    const bool flag24 = (state->flags & (1u << 24)) != 0;
+    const bool flag25 = (state->flags & (1u << 25)) != 0;
     const bool flag23 = (state->flags & (1u << 23)) != 0;
+    if (flag24) return 4;
+    if (flag25) return 5;
     if (flag23) return 3;
     return 2;
 #endif
@@ -39,8 +41,13 @@ unsigned LevelUpAction::select10(void*, const LevelActionArgs* args) {
 
 unsigned LevelUpAction::select13(void*, const LevelActionArgs* args) {
     const LevelState* state = args->actor->state;
+#ifdef _WIN64
+    if (state->flags & (1u << 24)) return 4;
+    return (state->flags & (1u << 25)) ? 5 : 2;
+#else
     const bool flag24 = (state->flags & (1u << 24)) != 0;
     const bool flag25 = (state->flags & (1u << 25)) != 0;
     if (flag24) return 4;
     return flag25 ? 5 : 2;
+#endif
 }

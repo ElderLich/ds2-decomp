@@ -455,10 +455,10 @@
     "linker": "11.0",
     "program": "File version 1.0.3.0",
     "toolchain": {
-      "compiler_version": "19.52.37032.0",
-      "compiler_sha256": "d8c46a127d398eba987caecda686ec54f8563774535d364a784aaffac7daadee",
-      "frontend_sha256": "b81dee743af12f5447d091b132a15613e3ab28aeae69b3c16c708101a7926691",
-      "backend_sha256": "edec5bd39cd78cf31137e7a387f94753dc69b5a1ed5a16725a61aa1bfbe67580"
+      "compiler_version": "17.0.61030.0",
+      "compiler_sha256": "a9de754da92f18c998037d90352587ce67d8a8200ef646b29cfffa4c1b6994bc",
+      "frontend_sha256": "3e7583e8f17d51dfca47a57596e20995bc6cdd8636989ca4ea3c686a1f9f3221",
+      "backend_sha256": "0108f8b0d13bcf2b61295faca9d4bf6c1b87ec288c7862438263a9491cb1e1fa"
     },
     "units": [
       {
@@ -504,7 +504,7 @@
             "rva": "0x13eed0",
             "symbol": "actionMask@KindleController",
             "label": "Kindle action 13 selector",
-            "status": "work",
+            "status": "exact",
             "vt": "0x10bf628",
             "slot": 1,
             "owner": "ChrEventKindleBonfireActionCtrl"
@@ -683,7 +683,7 @@
             "rva": "0x31ef90",
             "symbol": "nestedValue@PlayerParamCalculator",
             "label": "Read a nested player parameter",
-            "status": "work",
+            "status": "exact",
             "vt": "0x10c9f58",
             "slot": 8,
             "owner": "AiPlayerGameParamCalculator"
