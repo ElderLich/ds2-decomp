@@ -250,6 +250,47 @@
             "owner": "DemoSkeletalAnimationContainer"
           }
         ]
+      },
+      {
+        "source": "src/application.cpp",
+        "functions": [
+          {
+            "rva": "0x2b7b40",
+            "symbol": "getService@MainApp",
+            "label": "Application service pointer",
+            "status": "exact",
+            "vt": "0xd64e84",
+            "slot": 2,
+            "owner": "KatanaMainApp"
+          },
+          {
+            "rva": "0x2b7b60",
+            "symbol": "getStartupValue@MainApp",
+            "label": "Read the value initialized to 2 at startup",
+            "status": "exact",
+            "vt": "0xd64e84",
+            "slot": 7,
+            "owner": "KatanaMainApp"
+          },
+          {
+            "rva": "0x2b7ba0",
+            "symbol": "configure@MainApp",
+            "label": "Set the option at offset 0x44 to 29",
+            "status": "exact",
+            "vt": "0xd64e84",
+            "slot": 12,
+            "owner": "KatanaMainApp"
+          },
+          {
+            "rva": "0x3f9230",
+            "symbol": "getObject@ObjectEvent",
+            "label": "Object pointer passed by the event controller",
+            "status": "exact",
+            "vt": "0xd744fc",
+            "slot": 18,
+            "owner": "EventEzStateObjCtrl"
+          }
+        ]
       }
     ]
   },
@@ -259,7 +300,7 @@
     "sha256": "2668ee09666c0a6105c16dd3d65ed28f8fcf0400534b38e5f534da47d06d212c",
     "bytes": 28200992,
     "base": "0x140000000",
-    "index_sha256": "822e6ee39cf490ef193dae82bde355800f3541fa1b8b07d258740bb0595c2518",
+    "index_sha256": "33bcfc01454b002a3ecef05bb61f3a5a10e40582e20c52415f6eda32407d5a92",
     "linker": "11.0",
     "program": "File version 1.0.3.0",
     "units": [
@@ -512,6 +553,47 @@
             "vt": "0x10c24a8",
             "slot": 5,
             "owner": "DemoTimeLineFade"
+          }
+        ]
+      },
+      {
+        "source": "src/application.cpp",
+        "functions": [
+          {
+            "rva": "0x2ee6d0",
+            "symbol": "getService@MainApp",
+            "label": "Application service pointer",
+            "status": "exact",
+            "vt": "0x10db028",
+            "slot": 2,
+            "owner": "KatanaMainApp"
+          },
+          {
+            "rva": "0x2ee6e0",
+            "symbol": "getStartupValue@MainApp",
+            "label": "Read the value initialized to 2 at startup",
+            "status": "exact",
+            "vt": "0x10db028",
+            "slot": 8,
+            "owner": "KatanaMainApp"
+          },
+          {
+            "rva": "0x2efa90",
+            "symbol": "configure@MainApp",
+            "label": "Set the option at offset 0x4c to 31",
+            "status": "exact",
+            "vt": "0x10db028",
+            "slot": 15,
+            "owner": "KatanaMainApp"
+          },
+          {
+            "rva": "0x4739e0",
+            "symbol": "getObject@ObjectEvent",
+            "label": "Object pointer passed by the event controller",
+            "status": "exact",
+            "vt": "0x10efda8",
+            "slot": 18,
+            "owner": "EventEzStateObjCtrl"
           }
         ]
       }

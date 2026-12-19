@@ -2,12 +2,13 @@
   "asOf": "2026-12-19",
   "inputs": {
     "src/ai.cpp": "ecd387b64d9d5ef2127cfe69d916c133a3ca852976e3becb56017aba76e9024f",
+    "src/application.cpp": "1ad05ebbf3035e0afcd7d72fe6eec0ffe03f117042ac0db2bc76ae8ceb7137a0",
     "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
     "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-    "build/targets.json": "6521250afa47eeb58453709a82a94f1c6e574c5c2f1a3929bafca29ab0c1f81c",
-    "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
+    "build/targets.json": "e534760edcd2bfd13e537c819b34ebb64628f611ed6da18688e6f07fb05242e9",
+    "build/boundaries.json": "e3e7d28834e92622d4f9a2080ea2d419a874947e2fd68a4cd12c7bbdafa064bf"
   },
   "reports": {
     "original": {
@@ -16,12 +17,13 @@
       "arch": "x86",
       "inputs": {
         "src/ai.cpp": "ecd387b64d9d5ef2127cfe69d916c133a3ca852976e3becb56017aba76e9024f",
+        "src/application.cpp": "1ad05ebbf3035e0afcd7d72fe6eec0ffe03f117042ac0db2bc76ae8ceb7137a0",
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "6521250afa47eeb58453709a82a94f1c6e574c5c2f1a3929bafca29ab0c1f81c",
-        "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
+        "build/targets.json": "e534760edcd2bfd13e537c819b34ebb64628f611ed6da18688e6f07fb05242e9",
+        "build/boundaries.json": "e3e7d28834e92622d4f9a2080ea2d419a874947e2fd68a4cd12c7bbdafa064bf"
       },
       "flags": [
         "/nologo",
@@ -304,6 +306,46 @@
           "differing_positions": 7,
           "symbol": "getEntry@AnimationContainer",
           "source": "src/demo.cpp"
+        },
+        {
+          "rva": "0x2b7b40",
+          "status": "exact",
+          "size": 7,
+          "compiled": 7,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getService@MainApp",
+          "source": "src/application.cpp"
+        },
+        {
+          "rva": "0x2b7b60",
+          "status": "exact",
+          "size": 7,
+          "compiled": 7,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getStartupValue@MainApp",
+          "source": "src/application.cpp"
+        },
+        {
+          "rva": "0x2b7ba0",
+          "status": "exact",
+          "size": 19,
+          "compiled": 19,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "configure@MainApp",
+          "source": "src/application.cpp"
+        },
+        {
+          "rva": "0x3f9230",
+          "status": "exact",
+          "size": 7,
+          "compiled": 7,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getObject@ObjectEvent",
+          "source": "src/application.cpp"
         }
       ],
       "compiler_version": "19.52.37032.0",
@@ -317,12 +359,13 @@
       "arch": "x64",
       "inputs": {
         "src/ai.cpp": "ecd387b64d9d5ef2127cfe69d916c133a3ca852976e3becb56017aba76e9024f",
+        "src/application.cpp": "1ad05ebbf3035e0afcd7d72fe6eec0ffe03f117042ac0db2bc76ae8ceb7137a0",
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "6521250afa47eeb58453709a82a94f1c6e574c5c2f1a3929bafca29ab0c1f81c",
-        "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
+        "build/targets.json": "e534760edcd2bfd13e537c819b34ebb64628f611ed6da18688e6f07fb05242e9",
+        "build/boundaries.json": "e3e7d28834e92622d4f9a2080ea2d419a874947e2fd68a4cd12c7bbdafa064bf"
       },
       "flags": [
         "/nologo",
@@ -604,6 +647,46 @@
           "differing_positions": 0,
           "symbol": "clear@TimelineFade",
           "source": "src/demo.cpp"
+        },
+        {
+          "rva": "0x2ee6d0",
+          "status": "exact",
+          "size": 8,
+          "compiled": 8,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getService@MainApp",
+          "source": "src/application.cpp"
+        },
+        {
+          "rva": "0x2ee6e0",
+          "status": "exact",
+          "size": 7,
+          "compiled": 7,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getStartupValue@MainApp",
+          "source": "src/application.cpp"
+        },
+        {
+          "rva": "0x2efa90",
+          "status": "exact",
+          "size": 10,
+          "compiled": 10,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "configure@MainApp",
+          "source": "src/application.cpp"
+        },
+        {
+          "rva": "0x4739e0",
+          "status": "exact",
+          "size": 8,
+          "compiled": 8,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getObject@ObjectEvent",
+          "source": "src/application.cpp"
         }
       ],
       "compiler_version": "19.52.37032.0",
