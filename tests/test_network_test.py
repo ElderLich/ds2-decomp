@@ -92,6 +92,9 @@ class TestNetworkTest(unittest.TestCase):
         struct.pack_into('>IIIIII', data, 28, 0, 20, 22, 0, 52, 54)
         data[55] = 65
         self.assertEqual(nt.text_ids(data), {22})
+        data[54:] = '\u3000\0'.encode('utf-16-be')
+        self.assertEqual(nt.text_ids(data), {22})
+        self.assertEqual(nt.text_ids(data, visible=True), set())
 
     def test_pair_rank_and_whole_file_control(self):
         data = bytearray(512)
@@ -105,10 +108,15 @@ class TestNetworkTest(unittest.TestCase):
         pairs = nt.bonfire(data)['layout_pairs']
         self.assertEqual(pairs[1], [3010005, 3010019])
         ids = [k for i, pair in enumerate(pairs) if i != 1 for k in pair]
-        blob = b''.join(struct.pack('<I', k) for k in ids + [10100, 10102, 10103, 10104])
+        labels = [10100, 10102, 10103, 10104, 19004, 19000, 19002, 19003]
+        blob = b''.join(struct.pack('<I', k) for k in ids + labels)
         image = Mock(b=blob)
         image.at.return_value = blob
         nt.check_pc(image, 20, 40, len(blob), pairs)
+        image.at.return_value = blob + struct.pack('<I', 19001)
+        with self.assertRaisesRegex(ValueError, 'text ID'):
+            nt.check_pc(image, 20, 40, len(blob), pairs)
+        image.at.return_value = blob
         image.b += struct.pack('<I', 3010005)
         with self.assertRaisesRegex(ValueError, 'layout ID'):
             nt.check_pc(image, 20, 40, len(blob), pairs)

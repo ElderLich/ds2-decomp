@@ -135,8 +135,8 @@ def item_rows(data):
     return records
 
 
-def text_ids(data):
-    """Return only IDs of nonempty FMG entries, without copying strings."""
+def text_ids(data, *, visible=False):
+    """Keep only IDs. A nonempty field may consist entirely of whitespace."""
     groups, count, table = struct.unpack_from('>III', data, 12)
     result = set()
     for i in range(groups):
@@ -144,8 +144,13 @@ def text_ids(data):
         require(first <= last and index + last - first < count, 'bad FMG range')
         for key in range(first, last + 1):
             offset = struct.unpack_from('>I', data, table + 4 * (index + key - first))[0]
-            if offset and struct.unpack_from('>H', data, offset)[0]:
-                result.add(key)
+            if not offset:
+                continue
+            while (unit := struct.unpack_from('>H', data, offset)[0]):
+                if not visible or not chr(unit).isspace():
+                    result.add(key)
+                    break
+                offset += 2
     return result
 
 
@@ -210,6 +215,14 @@ def measure(root, expected):
         index, inventory = archive((root / 'USRDIR/GameData.bhd').read_bytes(), stream)
         menu = members(read_member(stream, *index['menu/03.febnd.dcx']))
         layout = bonfire(menu['l03_01_Bonfire.flo'])
+        layout['locales'] = {}
+        selected = set(range(10100, 10105)) | set(range(19000, 19005))
+        for language in ('English', 'Japanese'):
+            table = read_member(stream, *index[f'menu/Text/{language}/bofire.fmg'])
+            present = text_ids(table) & selected
+            visible = text_ids(table, visible=True) & selected
+            layout['locales'][language] = dict(visible=sorted(visible),
+                                                whitespace=sorted(present - visible))
         named = text_ids(read_member(stream, *index['menu/Text/English/ItemName.fmg']))
     regulation = members((root / 'USRDIR/regulation.bnd.dcx').read_bytes())
     inventory['regulation_entries'] = len(regulation)
@@ -229,8 +242,10 @@ def check_pc(image, table, entry, size, pairs):
             expected = 0 if position == 2 else 1
             require(block.count(literal) == expected and image.b.count(literal) == expected,
                     'unexpected layout ID count')
-    for key in range(10100, 10105):
-        require(block.count(struct.pack('<I', key)) == (key != 10101), 'unexpected text ID count')
+    for base in (10100, 19000):
+        for key in range(base, base + 5):
+            require(block.count(struct.pack('<I', key)) == (key != base + 1),
+                    'unexpected text ID count')
 
 
 def compare_pc(target, path, pairs):
