@@ -1532,6 +1532,24 @@
     "label": "Resource management",
     "original": [
       {
+        "rva": "0x1f6180",
+        "owner": "ItemParam",
+        "evidence": "Direct call at 0x1f694f supplies the ItemParam lookup table.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1f61a0",
+        "owner": "ItemTypeParam",
+        "evidence": "Direct call at 0x1f6958 supplies the ItemTypeParam lookup table.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1f61c0",
+        "owner": "ItemUsageParam",
+        "evidence": "Direct call at 0x1f6962 supplies the ItemUsageParam lookup table.",
+        "confidence": "high"
+      },
+      {
         "rva": "0x2ad720",
         "owner": "AppResourceManagerBase",
         "evidence": "References RTTI table 0xd63acc at 0x2ad751.",
@@ -1551,6 +1569,24 @@
       }
     ],
     "scholar": [
+      {
+        "rva": "0x1ba720",
+        "owner": "ItemParam",
+        "evidence": "Direct call at 0x1bae68 supplies the ItemParam lookup table.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1ba740",
+        "owner": "ItemTypeParam",
+        "evidence": "Direct call at 0x1bae73 supplies the ItemTypeParam lookup table.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1ba760",
+        "owner": "ItemUsageParam",
+        "evidence": "Direct call at 0x1bae7f supplies the ItemUsageParam lookup table.",
+        "confidence": "high"
+      },
       {
         "rva": "0x2dcfc0",
         "owner": "AppResourceManagerBase",

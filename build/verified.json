@@ -7,11 +7,12 @@
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
     "src/group_control.cpp": "c39e6f17aa6421ef2e43639152aff2bc5cb18f3bf3c3db7bf0d6e9e590b4e4d9",
+    "src/item_tables.cpp": "ca162012fe286206061ab92bfac6cb5689550f283bfa3887a45e723d87f32ee9",
     "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
     "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
     "src/test_menus.cpp": "4e5f94296e82b2bd71d51d9a52bc8c06aa4943a70490f993c7d034592c13ac22",
     "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-    "build/targets.json": "ad87a7a22bd6c2140820dd5f6f5b86abf1241eb6e8dd1b295bb5cc6d5ab1d521",
+    "build/targets.json": "7ecb346bbb1e6ff38350b6226928169b08bf4d9bfab72d550a03abfd203c59fd",
     "build/boundaries.json": "2d3b11e2d97f44d0eb41dbb0a56fbad427385e2f3c30d53c66a38632ab6abbd1"
   },
   "reports": {
@@ -26,11 +27,12 @@
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
         "src/group_control.cpp": "c39e6f17aa6421ef2e43639152aff2bc5cb18f3bf3c3db7bf0d6e9e590b4e4d9",
+        "src/item_tables.cpp": "ca162012fe286206061ab92bfac6cb5689550f283bfa3887a45e723d87f32ee9",
         "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "src/test_menus.cpp": "4e5f94296e82b2bd71d51d9a52bc8c06aa4943a70490f993c7d034592c13ac22",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "ad87a7a22bd6c2140820dd5f6f5b86abf1241eb6e8dd1b295bb5cc6d5ab1d521",
+        "build/targets.json": "7ecb346bbb1e6ff38350b6226928169b08bf4d9bfab72d550a03abfd203c59fd",
         "build/boundaries.json": "2d3b11e2d97f44d0eb41dbb0a56fbad427385e2f3c30d53c66a38632ab6abbd1"
       },
       "flags": [
@@ -623,6 +625,36 @@
           "differing_positions": 0,
           "symbol": "childClear@LevelUpDispatcher",
           "source": "src/test_menus.cpp"
+        },
+        {
+          "rva": "0x1f6180",
+          "status": "exact",
+          "size": 21,
+          "compiled": 21,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "itemTable@ItemTables",
+          "source": "src/item_tables.cpp"
+        },
+        {
+          "rva": "0x1f61a0",
+          "status": "exact",
+          "size": 21,
+          "compiled": 21,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "typeTable@ItemTables",
+          "source": "src/item_tables.cpp"
+        },
+        {
+          "rva": "0x1f61c0",
+          "status": "exact",
+          "size": 21,
+          "compiled": 21,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "usageTable@ItemTables",
+          "source": "src/item_tables.cpp"
         }
       ],
       "compiler_version": "16.0.40219.1",
@@ -641,11 +673,12 @@
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
         "src/group_control.cpp": "c39e6f17aa6421ef2e43639152aff2bc5cb18f3bf3c3db7bf0d6e9e590b4e4d9",
+        "src/item_tables.cpp": "ca162012fe286206061ab92bfac6cb5689550f283bfa3887a45e723d87f32ee9",
         "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "src/test_menus.cpp": "4e5f94296e82b2bd71d51d9a52bc8c06aa4943a70490f993c7d034592c13ac22",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "ad87a7a22bd6c2140820dd5f6f5b86abf1241eb6e8dd1b295bb5cc6d5ab1d521",
+        "build/targets.json": "7ecb346bbb1e6ff38350b6226928169b08bf4d9bfab72d550a03abfd203c59fd",
         "build/boundaries.json": "2d3b11e2d97f44d0eb41dbb0a56fbad427385e2f3c30d53c66a38632ab6abbd1"
       },
       "flags": [
@@ -1228,6 +1261,36 @@
           "differing_positions": 0,
           "symbol": "childClear@LevelUpDispatcher",
           "source": "src/test_menus.cpp"
+        },
+        {
+          "rva": "0x1ba720",
+          "status": "exact",
+          "size": 24,
+          "compiled": 24,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "itemTable@ItemTables",
+          "source": "src/item_tables.cpp"
+        },
+        {
+          "rva": "0x1ba740",
+          "status": "exact",
+          "size": 24,
+          "compiled": 24,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "typeTable@ItemTables",
+          "source": "src/item_tables.cpp"
+        },
+        {
+          "rva": "0x1ba760",
+          "status": "exact",
+          "size": 24,
+          "compiled": 24,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "usageTable@ItemTables",
+          "source": "src/item_tables.cpp"
         }
       ],
       "compiler_version": "17.0.61030.0",

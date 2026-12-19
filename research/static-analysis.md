@@ -165,6 +165,18 @@ Scholar primary slot 1 at `0xc8730` also reproduces 15 bytes in an experiment. I
 
 In `FeTestBonfireSpellBookItemSelectMenu`, slot 19 at `0x1400d0` / `0xd1030` submits the child only when the parent gate is nonzero and the same child byte is clear. This establishes a common dispatch condition. The names alone cannot determine whether these screens were available to players.
 
+## Item parameter tables
+
+The [three accessors](../src/item_tables.cpp) read handles at `+4`, `+0xc`, `+0x14` / `+8`, `+0x18`, `+0x28`. Each assumes a resource exists. It returns the embedded table at resource offset `+0x8c` / `+0xc8` only when the pointer at `+0x94` / `+0xd8` is nonzero. The three original methods are 21 bytes each and their Scholar counterparts are 24 bytes each. The order follows the parameter filename references and the three consecutive inputs to the resolver.
+
+| Resource | Original accessor | Direct caller RVA | Scholar accessor | Direct caller RVA |
+|---|---|---|---|---|
+| ItemParam | 0x1f6180 | 0x1f694f | 0x1ba720 | 0x1bae68 |
+| ItemTypeParam | 0x1f61a0 | 0x1f6958 | 0x1ba740 | 0x1bae73 |
+| ItemUsageParam | 0x1f61c0 | 0x1f6962 | 0x1ba760 | 0x1bae7f |
+
+Both Windows resolvers read the next two keys at item offset `+0x40` and `+0x44`. The original reads at `0x1f6e80` and `0x1f6e8c`. Scholar reads at `0x1bb147` and `0x1bb16a`. Distinguish the in-memory item from the resource handle and the embedded table.
+
 ## Shared menu group operations
 
 The [group controller](../src/group_control.cpp) uses slot 33 to obtain an array of pointers and slot 34 to obtain its signed count. Slot 35 separately computes a row address. An entry has a state at `+4` / `+8` and a key at `+0xc` / `+0x10`. The group key is at `+0x18` / `+0x28`. These names describe the observed comparisons. The meanings of states 1 through 4 in the interface are still open.

@@ -560,6 +560,29 @@
             "owner": "FeGroupTestBonfireLevelUp"
           }
         ]
+      },
+      {
+        "source": "src/item_tables.cpp",
+        "functions": [
+          {
+            "rva": "0x1f6180",
+            "symbol": "itemTable@ItemTables",
+            "label": "Get the ItemParam table if populated",
+            "status": "exact"
+          },
+          {
+            "rva": "0x1f61a0",
+            "symbol": "typeTable@ItemTables",
+            "label": "Get the ItemTypeParam table if populated",
+            "status": "exact"
+          },
+          {
+            "rva": "0x1f61c0",
+            "symbol": "usageTable@ItemTables",
+            "label": "Get the ItemUsageParam table if populated",
+            "status": "exact"
+          }
+        ]
       }
     ]
   },
@@ -1123,6 +1146,29 @@
             "vt": "0x10b9ec8",
             "slot": 7,
             "owner": "FeGroupTestBonfireLevelUp"
+          }
+        ]
+      },
+      {
+        "source": "src/item_tables.cpp",
+        "functions": [
+          {
+            "rva": "0x1ba720",
+            "symbol": "itemTable@ItemTables",
+            "label": "Get the ItemParam table if populated",
+            "status": "exact"
+          },
+          {
+            "rva": "0x1ba740",
+            "symbol": "typeTable@ItemTables",
+            "label": "Get the ItemTypeParam table if populated",
+            "status": "exact"
+          },
+          {
+            "rva": "0x1ba760",
+            "symbol": "usageTable@ItemTables",
+            "label": "Get the ItemUsageParam table if populated",
+            "status": "exact"
           }
         ]
       }
