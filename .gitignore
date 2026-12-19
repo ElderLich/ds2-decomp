@@ -1,4 +1,5 @@
 # Local reference images, IDE settings, output and analysis state
+/DECOMP-HANDOFF.md
 local/
 private/
 out/
