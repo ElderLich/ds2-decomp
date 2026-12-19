@@ -1,0 +1,182 @@
+{
+  "asOf": "2026-12-19",
+  "inputs": {
+    "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
+    "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
+    "tools/match.py": "a675511b43d806658457061a4414df506875bbcddb33a4100b30d8ea5c90f1b4",
+    "build/targets.json": "ed7d773032f48994b3e8b3f6063bd6a4b75b2acec4587f0cfc0c607a76c7d9c4"
+  },
+  "reports": {
+    "original": {
+      "target": "original",
+      "sha256": "b56845bd419980809005fb3c6b7e32a2ff34395b9fb6b794d8acce8e8961cd6b",
+      "compiler_sha256": "8747851e3afb79a932371cd1ef967997428c76af22bc76391ef5c05ef8322846",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Gy",
+        "/GS-",
+        "/Zl",
+        "/GR-",
+        "/Oy-",
+        "/arch:IA32"
+      ],
+      "rows": [
+        {
+          "rva": "0x131e0",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "symbol": "getContext@TopGroup",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x25f50",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "symbol": "getCount@TopGroup",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0xe9f90",
+          "status": "different",
+          "size": 30,
+          "compiled": 30,
+          "symbol": "rowAt@TopGroup",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x144680",
+          "status": "exact",
+          "size": 10,
+          "compiled": 10,
+          "symbol": "pending@BonfireOperator",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x1978d0",
+          "status": "exact",
+          "size": 22,
+          "compiled": 22,
+          "symbol": "actionMask@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x198460",
+          "status": "exact",
+          "size": 14,
+          "compiled": 14,
+          "symbol": "clearFlag@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x198470",
+          "status": "different",
+          "size": 7,
+          "compiled": 7,
+          "symbol": "reset@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0xd3250",
+          "status": "different",
+          "size": 25,
+          "compiled": 25,
+          "symbol": "setKeep@Choices",
+          "source": "src/choices.cpp"
+        },
+        {
+          "rva": "0xd3270",
+          "status": "different",
+          "size": 25,
+          "compiled": 25,
+          "symbol": "setSecondary@Choices",
+          "source": "src/choices.cpp"
+        },
+        {
+          "rva": "0xd3290",
+          "status": "different",
+          "size": 31,
+          "compiled": 31,
+          "symbol": "setPair@Choices",
+          "source": "src/choices.cpp"
+        }
+      ]
+    },
+    "scholar": {
+      "target": "scholar",
+      "sha256": "2668ee09666c0a6105c16dd3d65ed28f8fcf0400534b38e5f534da47d06d212c",
+      "compiler_sha256": "d8c46a127d398eba987caecda686ec54f8563774535d364a784aaffac7daadee",
+      "flags": [
+        "/nologo",
+        "/c",
+        "/O2",
+        "/Gy",
+        "/GS-",
+        "/Zl",
+        "/GR-",
+        "/Oy-"
+      ],
+      "rows": [
+        {
+          "rva": "0x4c720",
+          "status": "exact",
+          "size": 5,
+          "compiled": 5,
+          "symbol": "getContext@TopGroup",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x4c710",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "symbol": "getCount@TopGroup",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x4c730",
+          "status": "exact",
+          "size": 24,
+          "compiled": 24,
+          "symbol": "rowAt@TopGroup",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0xd5d30",
+          "status": "exact",
+          "size": 8,
+          "compiled": 8,
+          "symbol": "pending@BonfireOperator",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x13eed0",
+          "status": "length",
+          "size": 15,
+          "compiled": 13,
+          "symbol": "actionMask@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x140450",
+          "status": "review",
+          "size": 5,
+          "compiled": 5,
+          "symbol": "clearFlag@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x140320",
+          "status": "different",
+          "size": 7,
+          "compiled": 7,
+          "symbol": "reset@KindleController",
+          "source": "src/bonfire.cpp"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "original": {
+    "label": "Original Windows",
+    "arch": "x86",
+    "sha256": "b56845bd419980809005fb3c6b7e32a2ff34395b9fb6b794d8acce8e8961cd6b",
+    "bytes": 18010112,
+    "base": "0x400000",
+    "index_sha256": "2fef355054c6d4b61bc900fe70459d44b3dc2ff064d6580bc230a82d6896da7c",
+    "linker": "10.0",
+    "program": "March archive · 2014-03-06",
+    "units": [
+      {
+        "source": "src/bonfire.cpp",
+        "functions": [
+          {
+            "rva": "0x131e0",
+            "symbol": "getContext@TopGroup",
+            "label": "Group context pointer",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 33,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x25f50",
+            "symbol": "getCount@TopGroup",
+            "label": "Menu row count",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 34,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0xe9f90",
+            "symbol": "rowAt@TopGroup",
+            "label": "Row address with a signed upper-bound check",
+            "status": "work",
+            "vt": "0xd54ecc",
+            "slot": 35,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x144680",
+            "symbol": "pending@BonfireOperator",
+            "label": "Bonfire operator phase check",
+            "status": "exact",
+            "vt": "0xd5522c",
+            "slot": 5,
+            "owner": "FeOperatorTestBonfire"
+          },
+          {
+            "rva": "0x1978d0",
+            "symbol": "actionMask@KindleController",
+            "label": "Kindle action 13 selector",
+            "status": "exact",
+            "vt": "0xd57754",
+            "slot": 1,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x198460",
+            "symbol": "clearFlag@KindleController",
+            "label": "Action context flag clear",
+            "status": "exact",
+            "vt": "0xd57754",
+            "slot": 5,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x198470",
+            "symbol": "reset@KindleController",
+            "label": "Controller state reset",
+            "status": "work",
+            "vt": "0xd57754",
+            "slot": 8,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          }
+        ]
+      },
+      {
+        "source": "src/choices.cpp",
+        "functions": [
+          {
+            "rva": "0xd3250",
+            "symbol": "setKeep@Choices",
+            "label": "Keep or drop the current menu row",
+            "status": "work"
+          },
+          {
+            "rva": "0xd3270",
+            "symbol": "setSecondary@Choices",
+            "label": "Set the adjacent row flag",
+            "status": "work"
+          },
+          {
+            "rva": "0xd3290",
+            "symbol": "setPair@Choices",
+            "label": "Store a pair on the current row",
+            "status": "work"
+          }
+        ]
+      }
+    ]
+  },
+  "scholar": {
+    "label": "Scholar of the First Sin",
+    "arch": "x64",
+    "sha256": "2668ee09666c0a6105c16dd3d65ed28f8fcf0400534b38e5f534da47d06d212c",
+    "bytes": 28200992,
+    "base": "0x140000000",
+    "index_sha256": "da4bfa868c791986195819e60d01eaceb69d9aa3f41794298bec41b53589c375",
+    "linker": "11.0",
+    "program": "File version 1.0.3.0",
+    "units": [
+      {
+        "source": "src/bonfire.cpp",
+        "functions": [
+          {
+            "rva": "0x4c720",
+            "symbol": "getContext@TopGroup",
+            "label": "Group context pointer",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 33,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x4c710",
+            "symbol": "getCount@TopGroup",
+            "label": "Menu row count",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 34,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x4c730",
+            "symbol": "rowAt@TopGroup",
+            "label": "Row address with a signed upper-bound check",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 35,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0xd5d30",
+            "symbol": "pending@BonfireOperator",
+            "label": "Bonfire operator phase check",
+            "status": "exact",
+            "vt": "0x10babc8",
+            "slot": 5,
+            "owner": "FeOperatorTestBonfire"
+          },
+          {
+            "rva": "0x13eed0",
+            "symbol": "actionMask@KindleController",
+            "label": "Kindle action 13 selector",
+            "status": "work",
+            "vt": "0x10bf628",
+            "slot": 1,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x140450",
+            "symbol": "clearFlag@KindleController",
+            "label": "Action context flag clear",
+            "status": "review",
+            "vt": "0x10bf628",
+            "slot": 5,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x140320",
+            "symbol": "reset@KindleController",
+            "label": "Controller state reset",
+            "status": "work",
+            "vt": "0x10bf628",
+            "slot": 8,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          }
+        ]
+      }
+    ]
+  }
+}
