@@ -17,7 +17,7 @@ The denominators are provisional candidate spans and their summed lengths. They 
 
 ## Try a local comparison
 
-Use a Windows machine, Python 3.10 or later, Visual C++ build tools with the x86 and x64 compilers and your own matching reference image. Keep the executable outside the repository. No third-party Python packages are needed.
+Use a Windows machine, Python 3.10 or later, the appropriate [historical C++ compiler](TOOLCHAINS.md) and your own matching reference image. The setup guide covers private compiler folders without running either installer. Keep the executable outside the repository. No third-party Python packages are needed.
 
 ~~~powershell
 $env:DS2_ORIGINAL = Read-Host "Path to your original research copy"
