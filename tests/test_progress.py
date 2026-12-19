@@ -8,7 +8,8 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import history
 from match import manifest, manual_rvas
-from progress import RECORD, generate, classify
+from progress import RECORD, generate, classify, console_study
+import network_test
 
 
 class ProgressTests(unittest.TestCase):
@@ -23,6 +24,8 @@ class ProgressTests(unittest.TestCase):
     def test_inventory_and_coverage(self):
         record = json.loads(RECORD.read_bytes())
         payload = json.loads(generate(record).removeprefix('window.LEDGER=').removesuffix(';\n'))
+        self.assertEqual(set(payload['targets']), {'original', 'scholar'})
+        self.assertEqual(payload['networkTest'], json.loads(network_test.RECORD.read_bytes()))
         for key, dataset in payload['targets'].items():
             _, index = manifest(key)
             self.assertEqual(dataset['ida'], len(index) - len(manual_rvas(key)))
@@ -34,6 +37,16 @@ class ProgressTests(unittest.TestCase):
             for t in dataset['tracked']:
                 if t['result'] == 'exact':
                     self.assertEqual(index[int(t['rva'], 16)], (t['compiled'], 'candidate'))
+
+    def test_console_resources_cannot_award_matches(self):
+        record = json.loads(network_test.RECORD.read_bytes())
+        with self.assertRaisesRegex(ValueError, 'unexpected console fields'):
+            console_study(dict(record, matched_bytes=10))
+        with self.assertRaisesRegex(ValueError, 'wrong Network Test build'):
+            console_study(dict(record, title_id='OTHER'))
+        record['inventory']['unique_paths'] = record['inventory']['archive_entries'] + 1
+        with self.assertRaisesRegex(ValueError, 'archive counts'):
+            console_study(record)
 
     def test_associations_cannot_award_credit(self):
         row = dict(rva='0x20', confidence='high', owner='Menu', evidence='Call site', status='exact')

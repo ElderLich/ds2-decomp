@@ -1,4 +1,4 @@
-"""Generate the Pages data exclusively from checked metadata and the two reports."""
+"""Generate the Pages data from the PC reports and a separate console inventory."""
 from collections import Counter
 import argparse
 from datetime import date
@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 
 import history
+import network_test
 from match import ROOT, BUILD, manifest, input_hashes, manual_rvas, require, validate_report
 
 OUT = ROOT / 'docs'
@@ -16,6 +17,36 @@ SYSTEMS = BUILD / 'subsystems.json'
 
 def inputs():
     return input_hashes()
+
+
+def console_study(record):
+    """Keep resource counts and code coverage in separate namespaces."""
+    require(set(record) == {'schema', 'target', 'app_version', 'system_version', 'title_id',
+                            'version', 'format', 'architecture', 'byte_order', 'files',
+                            'inventory', 'bonfire', 'smithbox'}, 'unexpected console fields')
+    require((record['schema'], record['target'], record['title_id'], record['architecture'],
+             record['byte_order']) == (1, 'network-test-ps3', 'NPJB90625', 'PowerPC64', 'big'),
+            'wrong Network Test build')
+    files = record['files']
+    require(set(files) == set(network_test.INPUTS) and all(
+        set(f) == {'bytes', 'sha256'} and type(f['bytes']) is int and f['bytes'] > 0
+        and re.fullmatch('[a-f0-9]{64}', f['sha256']) for f in files.values()),
+        'invalid console file identity')
+    stats = record['inventory']
+    require(set(stats) == {'archive_entries', 'unique_paths', 'repeated_paths', 'menu_entries',
+                           'menu_paths', 'esd_entries', 'esd_paths', 'regulation_entries',
+                           'unit_test_rows'} and all(type(n) is int and n >= 0 for n in stats.values()),
+            'invalid archive measurements')
+    total, paths = stats['archive_entries'], stats['unique_paths']
+    require(0 < paths <= total and stats['repeated_paths'] <= min(paths, total - paths),
+            'inconsistent archive counts')
+    for kind in ('menu', 'esd'):
+        require(0 < stats[kind + '_paths'] <= stats[kind + '_entries'] <= total and
+                stats[kind + '_paths'] <= paths, 'invalid archive subset')
+    pairs = record['bonfire']['layout_pairs']
+    require(pairs == [[n, n + 14] for n in range(3010006, 3010001, -1)],
+            'review changed layout positions before publishing')
+    return record
 
 
 def classify(groups, key, index):
@@ -81,6 +112,7 @@ def generate(record):
                                                      'frontend_sha256', 'backend_sha256')})
         datasets[key] = stats
     payload = dict(asOf=record['asOf'], targets=datasets, history=history.publish(checkpoints),
+                   networkTest=console_study(json.loads(network_test.RECORD.read_bytes())),
                    systems={g['id']: g['label'] for g in groups})
     return 'window.LEDGER='+json.dumps(payload, ensure_ascii=False, separators=(',', ':'))+';\n'
 
@@ -115,7 +147,7 @@ def main():
         (OUT/'data.js').write_bytes(text.encode())
     else:
         require((OUT/'data.js').read_bytes() == text.encode(), 'stale site data')
-    print('Both inventories, source fingerprints, classifications and Pages data agree.')
+    print('Both PC inventories, source fingerprints, console metadata and Pages data agree.')
 
 
 if __name__ == '__main__':
