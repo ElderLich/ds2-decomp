@@ -258,9 +258,33 @@
         "confidence": "high"
       },
       {
+        "rva": "0x13bd70",
+        "owner": "FeGroupTestBonfireLevelUp",
+        "evidence": "RTTI table 0xd54ba4, slot 1. Set mode 1 and store an argument.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13bfd0",
+        "owner": "FeGroupTestBonfireLevelUp",
+        "evidence": "RTTI table 0xd54ba4, slot 19. Initialize and submit the level-up child.",
+        "confidence": "high"
+      },
+      {
         "rva": "0x13ebc0",
         "owner": "FeGroupTestBonfireLevelUpIconHelp",
         "evidence": "References RTTI table 0xd54ac4 at 0x13ec71.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13ed10",
+        "owner": "FeGroupTestBonfireLevelUp",
+        "evidence": "RTTI table 0xd54b7c, slot 7. Check whether the child flag is clear.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1400d0",
+        "owner": "FeTestBonfireSpellBookItemSelectMenu",
+        "evidence": "RTTI table 0xd54ddc, slot 19. Conditionally submit the spell selection child.",
         "confidence": "high"
       },
       {
@@ -596,9 +620,27 @@
         "confidence": "high"
       },
       {
+        "rva": "0xc8220",
+        "owner": "FeGroupTestBonfireLevelUp",
+        "evidence": "RTTI table 0x10b9ec8, slot 7. Check whether the child flag is clear.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xcd8d0",
+        "owner": "FeGroupTestBonfireLevelUp",
+        "evidence": "RTTI table 0x10b9d78, slot 19. Initialize and submit the level-up child.",
+        "confidence": "high"
+      },
+      {
         "rva": "0xce8c0",
         "owner": "FeGroupTestBonfireSpellbookComponent",
         "evidence": "References RTTI table 0x10b9fd8 at 0xcea40.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd1030",
+        "owner": "FeTestBonfireSpellBookItemSelectMenu",
+        "evidence": "RTTI table 0x10ba1d8, slot 19. Conditionally submit the spell selection child.",
         "confidence": "high"
       },
       {

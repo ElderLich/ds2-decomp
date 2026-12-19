@@ -519,6 +519,47 @@
             "owner": "FeGroupTestBonfireTop"
           }
         ]
+      },
+      {
+        "source": "src/test_menus.cpp",
+        "functions": [
+          {
+            "rva": "0x13bd70",
+            "symbol": "setMode@LevelUpMenu",
+            "label": "Set mode 1 and store an argument",
+            "status": "exact",
+            "vt": "0xd54ba4",
+            "slot": 1,
+            "owner": "FeGroupTestBonfireLevelUp"
+          },
+          {
+            "rva": "0x13bfd0",
+            "symbol": "submitChild@LevelUpMenu",
+            "label": "Initialize and submit the level-up child",
+            "status": "exact",
+            "vt": "0xd54ba4",
+            "slot": 19,
+            "owner": "FeGroupTestBonfireLevelUp"
+          },
+          {
+            "rva": "0x1400d0",
+            "symbol": "submitChild@SpellBookSelectMenu",
+            "label": "Conditionally submit the spell selection child",
+            "status": "exact",
+            "vt": "0xd54ddc",
+            "slot": 19,
+            "owner": "FeTestBonfireSpellBookItemSelectMenu"
+          },
+          {
+            "rva": "0x13ed10",
+            "symbol": "childClear@LevelUpDispatcher",
+            "label": "Check whether the child flag is clear",
+            "status": "exact",
+            "vt": "0xd54b7c",
+            "slot": 7,
+            "owner": "FeGroupTestBonfireLevelUp"
+          }
+        ]
       }
     ]
   },
@@ -528,7 +569,7 @@
     "sha256": "2668ee09666c0a6105c16dd3d65ed28f8fcf0400534b38e5f534da47d06d212c",
     "bytes": 28200992,
     "base": "0x140000000",
-    "index_sha256": "c3ae18f2488b69546ab09648f63e1ab54f276bff1c57b79ea373d3038b03ad3c",
+    "index_sha256": "c061c94b7e977805dc8fa43b72370e72e1fca47c229bd0f22a9224b3b3a2e8bd",
     "linker": "11.0",
     "program": "File version 1.0.3.0",
     "toolchain": {
@@ -1050,6 +1091,38 @@
             "vt": "0x10ba4b8",
             "slot": 23,
             "owner": "FeGroupTestBonfireTop"
+          }
+        ]
+      },
+      {
+        "source": "src/test_menus.cpp",
+        "functions": [
+          {
+            "rva": "0xcd8d0",
+            "symbol": "submitChild@LevelUpMenu",
+            "label": "Initialize and submit the level-up child",
+            "status": "exact",
+            "vt": "0x10b9d78",
+            "slot": 19,
+            "owner": "FeGroupTestBonfireLevelUp"
+          },
+          {
+            "rva": "0xd1030",
+            "symbol": "submitChild@SpellBookSelectMenu",
+            "label": "Conditionally submit the spell selection child",
+            "status": "exact",
+            "vt": "0x10ba1d8",
+            "slot": 19,
+            "owner": "FeTestBonfireSpellBookItemSelectMenu"
+          },
+          {
+            "rva": "0xc8220",
+            "symbol": "childClear@LevelUpDispatcher",
+            "label": "Check whether the child flag is clear",
+            "status": "exact",
+            "vt": "0x10b9ec8",
+            "slot": 7,
+            "owner": "FeGroupTestBonfireLevelUp"
           }
         ]
       }

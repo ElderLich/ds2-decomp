@@ -7,17 +7,17 @@ The project measures verified code at distinct addresses in two pinned images. E
 | Measurement | Original x86 | Scholar x64 |
 |---|---:|---:|
 | IDA 9.2 entries in executable segments | 68,547 | 98,560 |
-| Supplemental entry points | 0 | 12 |
-| Total inventory records | 68,547 | 98,572 |
-| Candidate spans | 60,813 | 89,778 |
-| Candidate bytes | 10,316,342 | 16,270,601 |
+| Supplemental entry points | 0 | 13 |
+| Total inventory records | 68,547 | 98,573 |
+| Candidate spans | 60,813 | 89,779 |
+| Candidate bytes | 10,316,342 | 16,270,613 |
 | Held for boundary review | 5 | 756 |
 | Bytes in held spans | 337 | 13,096 |
 | Rejected boundaries retained for audit | 0 | 1 |
 
 A candidate is a contiguous main chunk in the first file-backed `.text` section. Split functions, recognized library routines, thunks, ranges outside that section, disputed spans and rejected entries stay outside the denominator. The two TSV files keep these rows so that researchers can recover the original decisions. Unknown runtime, compiler and middleware code can remain in the candidates. Small shared bodies earn credit once per address, regardless of how many classes reference them.
 
-[Initial checkpoint](https://github.com/ElderLich/ds2-decomp/commit/9a54373) counts were 60,818 original and 90,522 Scholar candidates. One proposed Scholar start and its virtual entry were under review. The [boundary record](build/boundaries.json) now rejects the old start at `0x140447` and admits the five-byte leaf at `0x140450` after [independent corroboration](research/static-analysis.md). The other 11 added Scholar leaves occupy previously empty gaps and contribute 72 bytes. The audit separately moved five original and 756 Scholar spans to review. These changes explain the denominator shifts independently of matching progress.
+[Initial checkpoint](https://github.com/ElderLich/ds2-decomp/commit/9a54373) counts were 60,818 original and 90,522 Scholar candidates. One proposed Scholar start and its virtual entry were under review. The [boundary record](build/boundaries.json) now rejects the old start at `0x140447` and admits the five-byte leaf at `0x140450` after [independent corroboration](research/static-analysis.md). The other 12 added Scholar leaves occupy previously empty gaps and contribute 84 bytes, including the [12-byte menu check](research/static-analysis.md#level-up-and-spell-selection-menus). The audit separately moved five original and 756 Scholar spans to review. These changes explain the denominator shifts independently of matching progress.
 
 ## Virtual-entry audit
 
@@ -34,7 +34,7 @@ python -B tools/audit.py scholar --image $env:DS2_SCHOLAR --examples 10
 | Virtual slots in these runs | 46,918 | 53,749 |
 | Distinct targets | 16,765 | 30,373 |
 | Targets inside another recorded span | 6 | 769 |
-| Targets in unindexed gaps | 31 | 9,883 |
+| Targets in unindexed gaps | 31 | 9,882 |
 
 The scanner follows contiguous relocated pointers into primary code after a relocated RTTI locator. Requiring relocations filters out stray words that resemble pointers. A run can still include adjacent data, and an interior target can represent shared code. Treat these numbers as leads. Only candidate spans containing a different virtual entry move to review. Multiple entries can land inside one span. On Scholar another eight interior targets fall in ranges already excluded as thunks or split functions.
 

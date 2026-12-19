@@ -9,9 +9,10 @@
     "src/group_control.cpp": "c39e6f17aa6421ef2e43639152aff2bc5cb18f3bf3c3db7bf0d6e9e590b4e4d9",
     "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
     "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
+    "src/test_menus.cpp": "4e5f94296e82b2bd71d51d9a52bc8c06aa4943a70490f993c7d034592c13ac22",
     "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-    "build/targets.json": "7569ee812fd6283b2c8b32e60377c3f7b5b951be0127468e39a45035957f71ed",
-    "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
+    "build/targets.json": "ad87a7a22bd6c2140820dd5f6f5b86abf1241eb6e8dd1b295bb5cc6d5ab1d521",
+    "build/boundaries.json": "2d3b11e2d97f44d0eb41dbb0a56fbad427385e2f3c30d53c66a38632ab6abbd1"
   },
   "reports": {
     "original": {
@@ -27,9 +28,10 @@
         "src/group_control.cpp": "c39e6f17aa6421ef2e43639152aff2bc5cb18f3bf3c3db7bf0d6e9e590b4e4d9",
         "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
+        "src/test_menus.cpp": "4e5f94296e82b2bd71d51d9a52bc8c06aa4943a70490f993c7d034592c13ac22",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "7569ee812fd6283b2c8b32e60377c3f7b5b951be0127468e39a45035957f71ed",
-        "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
+        "build/targets.json": "ad87a7a22bd6c2140820dd5f6f5b86abf1241eb6e8dd1b295bb5cc6d5ab1d521",
+        "build/boundaries.json": "2d3b11e2d97f44d0eb41dbb0a56fbad427385e2f3c30d53c66a38632ab6abbd1"
       },
       "flags": [
         "/nologo",
@@ -581,6 +583,46 @@
           "differing_positions": 0,
           "symbol": "processKeys@GroupControl",
           "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x13bd70",
+          "status": "exact",
+          "size": 23,
+          "compiled": 23,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "setMode@LevelUpMenu",
+          "source": "src/test_menus.cpp"
+        },
+        {
+          "rva": "0x13bfd0",
+          "status": "exact",
+          "size": 51,
+          "compiled": 51,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "submitChild@LevelUpMenu",
+          "source": "src/test_menus.cpp"
+        },
+        {
+          "rva": "0x1400d0",
+          "status": "exact",
+          "size": 37,
+          "compiled": 37,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "submitChild@SpellBookSelectMenu",
+          "source": "src/test_menus.cpp"
+        },
+        {
+          "rva": "0x13ed10",
+          "status": "exact",
+          "size": 9,
+          "compiled": 9,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "childClear@LevelUpDispatcher",
+          "source": "src/test_menus.cpp"
         }
       ],
       "compiler_version": "16.0.40219.1",
@@ -601,9 +643,10 @@
         "src/group_control.cpp": "c39e6f17aa6421ef2e43639152aff2bc5cb18f3bf3c3db7bf0d6e9e590b4e4d9",
         "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
+        "src/test_menus.cpp": "4e5f94296e82b2bd71d51d9a52bc8c06aa4943a70490f993c7d034592c13ac22",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "7569ee812fd6283b2c8b32e60377c3f7b5b951be0127468e39a45035957f71ed",
-        "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
+        "build/targets.json": "ad87a7a22bd6c2140820dd5f6f5b86abf1241eb6e8dd1b295bb5cc6d5ab1d521",
+        "build/boundaries.json": "2d3b11e2d97f44d0eb41dbb0a56fbad427385e2f3c30d53c66a38632ab6abbd1"
       },
       "flags": [
         "/nologo",
@@ -1155,6 +1198,36 @@
           "differing_positions": 0,
           "symbol": "processKeys@GroupControl",
           "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0xcd8d0",
+          "status": "exact",
+          "size": 85,
+          "compiled": 85,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "submitChild@LevelUpMenu",
+          "source": "src/test_menus.cpp"
+        },
+        {
+          "rva": "0xd1030",
+          "status": "exact",
+          "size": 41,
+          "compiled": 41,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "submitChild@SpellBookSelectMenu",
+          "source": "src/test_menus.cpp"
+        },
+        {
+          "rva": "0xc8220",
+          "status": "exact",
+          "size": 12,
+          "compiled": 12,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "childClear@LevelUpDispatcher",
+          "source": "src/test_menus.cpp"
         }
       ],
       "compiler_version": "17.0.61030.0",

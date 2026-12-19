@@ -155,6 +155,16 @@ A named debug manager participates in the same static initialization sequence th
 
 The base method passes an embedded object at `+4` / `+8` to the helper. Look for its references to the shader directory and `.fxo` suffix. The original selects a `Simple` subdirectory and Scholar selects `Simple_SM5`. The later `ModelTestScene` setup reaches `GameManagerImp`. Similarly, `FeSceneTestBonfire` is constructed in the action 14 path. A test name alone cannot establish developer access, a separate viewer or an unused feature.
 
+## Level-up and spell selection menus
+
+The [test menu views](../src/test_menus.cpp) separate a dispatch subobject from its embedded child. In `FeGroupTestBonfireLevelUp`, slot 19 at `0x13bfd0` / `0xcd8d0` adds either 2 or 3 to the parent value, writes the result in the child, invokes child slot 8 and submits the child through dispatcher slot 0. The child starts at `+0x70` / `+0xd0`. Original slot 1 at `0x13bd70` saves a pointer-sized argument and sets mode 1.
+
+The secondary table is at `0xd54b7c` / `0x10b9ec8`. Its complete object locator places the dispatcher at `+0x34` / `+0x50`. Slot 7 at `0x13ed10` / `0xc8220` checks whether the child's byte at `+0x12` / `+0x1e` is clear. The Scholar constructor at `0xc7a80` references the two tables at `0xc7a91` and `0xc7ade`. It initializes the child at `+0xd0`. This yields the observed displacement of `0x9e` from the secondary base. The relocated pointer at `0x10b9f00` targets a 12-byte leaf ending at the return at `0xc822b`. Neither the IDA entry inventory nor the unwind directory covers it. The next distinct virtual target is at `0xc8230`. This is the basis for adding a single manual boundary.
+
+Scholar primary slot 1 at `0xc8730` also reproduces 15 bytes in an experiment. It falls inside the held 25-byte span starting at `0xc8726`. The ten preceding bytes could lead into the same tail. We leave the span under review with no credit.
+
+In `FeTestBonfireSpellBookItemSelectMenu`, slot 19 at `0x1400d0` / `0xd1030` submits the child only when the parent gate is nonzero and the same child byte is clear. This establishes a common dispatch condition. The names alone cannot determine whether these screens were available to players.
+
 ## Shared menu group operations
 
 The [group controller](../src/group_control.cpp) uses slot 33 to obtain an array of pointers and slot 34 to obtain its signed count. Slot 35 separately computes a row address. An entry has a state at `+4` / `+8` and a key at `+0xc` / `+0x10`. The group key is at `+0x18` / `+0x28`. These names describe the observed comparisons. The meanings of states 1 through 4 in the interface are still open.
