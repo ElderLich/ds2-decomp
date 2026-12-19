@@ -3,15 +3,14 @@ from collections import Counter
 import argparse
 import json
 from pathlib import Path
-from match import ROOT, BUILD, manifest, sha, require
+from match import ROOT, BUILD, manifest, input_hashes, validate_report, require
 
 OUT = ROOT / 'docs'
 RECORD = BUILD / 'verified.json'
 
 
 def inputs():
-    files = sorted((ROOT/'src').glob('*.cpp')) + [ROOT/'tools/match.py', BUILD/'targets.json']
-    return {f.relative_to(ROOT).as_posix():sha(f.read_bytes()) for f in files}
+    return input_hashes()
 
 
 def generate(record):
@@ -21,6 +20,7 @@ def generate(record):
         spec, index = manifest(key)
         report = record['reports'][key]
         require(key == report['target'] and spec['sha256'] == report['sha256'], 'wrong target report')
+        validate_report(report, key, spec, index)
         assignments = [(u['source'], r) for u in spec['units'] for r in u['functions']]
         require(len(report['rows']) == len(assignments), 'report row count')
         entries = []

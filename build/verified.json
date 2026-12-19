@@ -3,14 +3,22 @@
   "inputs": {
     "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
     "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
-    "tools/match.py": "a675511b43d806658457061a4414df506875bbcddb33a4100b30d8ea5c90f1b4",
-    "build/targets.json": "ed7d773032f48994b3e8b3f6063bd6a4b75b2acec4587f0cfc0c607a76c7d9c4"
+    "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
+    "build/targets.json": "ed7d773032f48994b3e8b3f6063bd6a4b75b2acec4587f0cfc0c607a76c7d9c4",
+    "build/boundaries.json": "8db20fe3d05dc5a54dd7f0636161d3c2e32f475af20d3f85c95aa4454014f21c"
   },
   "reports": {
     "original": {
       "target": "original",
       "sha256": "b56845bd419980809005fb3c6b7e32a2ff34395b9fb6b794d8acce8e8961cd6b",
-      "compiler_sha256": "8747851e3afb79a932371cd1ef967997428c76af22bc76391ef5c05ef8322846",
+      "arch": "x86",
+      "inputs": {
+        "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
+        "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
+        "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
+        "build/targets.json": "ed7d773032f48994b3e8b3f6063bd6a4b75b2acec4587f0cfc0c607a76c7d9c4",
+        "build/boundaries.json": "8db20fe3d05dc5a54dd7f0636161d3c2e32f475af20d3f85c95aa4454014f21c"
+      },
       "flags": [
         "/nologo",
         "/c",
@@ -28,6 +36,8 @@
           "status": "exact",
           "size": 4,
           "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "getContext@TopGroup",
           "source": "src/bonfire.cpp"
         },
@@ -36,6 +46,8 @@
           "status": "exact",
           "size": 4,
           "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "getCount@TopGroup",
           "source": "src/bonfire.cpp"
         },
@@ -44,6 +56,8 @@
           "status": "different",
           "size": 30,
           "compiled": 30,
+          "first_difference": 11,
+          "differing_positions": 7,
           "symbol": "rowAt@TopGroup",
           "source": "src/bonfire.cpp"
         },
@@ -52,6 +66,8 @@
           "status": "exact",
           "size": 10,
           "compiled": 10,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "pending@BonfireOperator",
           "source": "src/bonfire.cpp"
         },
@@ -60,6 +76,8 @@
           "status": "exact",
           "size": 22,
           "compiled": 22,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "actionMask@KindleController",
           "source": "src/bonfire.cpp"
         },
@@ -68,6 +86,8 @@
           "status": "exact",
           "size": 14,
           "compiled": 14,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "clearFlag@KindleController",
           "source": "src/bonfire.cpp"
         },
@@ -76,6 +96,8 @@
           "status": "different",
           "size": 7,
           "compiled": 7,
+          "first_difference": 0,
+          "differing_positions": 6,
           "symbol": "reset@KindleController",
           "source": "src/bonfire.cpp"
         },
@@ -84,6 +106,8 @@
           "status": "different",
           "size": 25,
           "compiled": 25,
+          "first_difference": 4,
+          "differing_positions": 17,
           "symbol": "setKeep@Choices",
           "source": "src/choices.cpp"
         },
@@ -92,6 +116,8 @@
           "status": "different",
           "size": 25,
           "compiled": 25,
+          "first_difference": 4,
+          "differing_positions": 17,
           "symbol": "setSecondary@Choices",
           "source": "src/choices.cpp"
         },
@@ -100,15 +126,28 @@
           "status": "different",
           "size": 31,
           "compiled": 31,
+          "first_difference": 4,
+          "differing_positions": 23,
           "symbol": "setPair@Choices",
           "source": "src/choices.cpp"
         }
-      ]
+      ],
+      "compiler_version": "19.52.37032.0",
+      "compiler_sha256": "8747851e3afb79a932371cd1ef967997428c76af22bc76391ef5c05ef8322846",
+      "frontend_sha256": "3f9d76ca7452635b481cbc17a678f95da42f0722e6c645442876a4234806b8ac",
+      "backend_sha256": "950269808e2831f7922addc3d1922511aaf5fd90bf7d4c8e94de314b529c4dda"
     },
     "scholar": {
       "target": "scholar",
       "sha256": "2668ee09666c0a6105c16dd3d65ed28f8fcf0400534b38e5f534da47d06d212c",
-      "compiler_sha256": "d8c46a127d398eba987caecda686ec54f8563774535d364a784aaffac7daadee",
+      "arch": "x64",
+      "inputs": {
+        "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
+        "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
+        "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
+        "build/targets.json": "ed7d773032f48994b3e8b3f6063bd6a4b75b2acec4587f0cfc0c607a76c7d9c4",
+        "build/boundaries.json": "8db20fe3d05dc5a54dd7f0636161d3c2e32f475af20d3f85c95aa4454014f21c"
+      },
       "flags": [
         "/nologo",
         "/c",
@@ -125,6 +164,8 @@
           "status": "exact",
           "size": 5,
           "compiled": 5,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "getContext@TopGroup",
           "source": "src/bonfire.cpp"
         },
@@ -133,6 +174,8 @@
           "status": "exact",
           "size": 4,
           "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "getCount@TopGroup",
           "source": "src/bonfire.cpp"
         },
@@ -141,6 +184,8 @@
           "status": "exact",
           "size": 24,
           "compiled": 24,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "rowAt@TopGroup",
           "source": "src/bonfire.cpp"
         },
@@ -149,6 +194,8 @@
           "status": "exact",
           "size": 8,
           "compiled": 8,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "pending@BonfireOperator",
           "source": "src/bonfire.cpp"
         },
@@ -157,6 +204,8 @@
           "status": "length",
           "size": 15,
           "compiled": 13,
+          "first_difference": 6,
+          "differing_positions": null,
           "symbol": "actionMask@KindleController",
           "source": "src/bonfire.cpp"
         },
@@ -165,6 +214,8 @@
           "status": "review",
           "size": 5,
           "compiled": 5,
+          "first_difference": null,
+          "differing_positions": null,
           "symbol": "clearFlag@KindleController",
           "source": "src/bonfire.cpp"
         },
@@ -173,10 +224,16 @@
           "status": "different",
           "size": 7,
           "compiled": 7,
+          "first_difference": 0,
+          "differing_positions": 6,
           "symbol": "reset@KindleController",
           "source": "src/bonfire.cpp"
         }
-      ]
+      ],
+      "compiler_version": "19.52.37032.0",
+      "compiler_sha256": "d8c46a127d398eba987caecda686ec54f8563774535d364a784aaffac7daadee",
+      "frontend_sha256": "b81dee743af12f5447d091b132a15613e3ab28aeae69b3c16c708101a7926691",
+      "backend_sha256": "edec5bd39cd78cf31137e7a387f94753dc69b5a1ed5a16725a61aa1bfbe67580"
     }
   }
 }
