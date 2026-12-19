@@ -35,6 +35,12 @@ python -B tools/match.py original --image $env:DS2_ORIGINAL
 python -B tools/match.py scholar --image $env:DS2_SCHOLAR
 ~~~
 
+## Contribute a Network Test observation
+
+Follow [the PS3 verification steps](research/network-test.md#reproduce-the-measurements). Start with an unmodified private copy of the supported build outside the checkout. Use the optional PC arguments to check shared identifiers when you have those images. Report the title ID, build version, affected tables, counts and confidence. Compare fields by their references before assuming that offsets carry over across platforms.
+
+Use synthetic fixtures to test any new parser behavior. Publish only reviewed metadata and independently written tools. Keep console packages, executables, resources and localized strings private. A different Network Test revision needs a separate identity. Never put console rows in the PC inventories or count archive records as functions.
+
 ## Establish a function
 
 1. Check both ends of a proposed function using control flow, callers, virtual slots or unwind information. Record the evidence in words. Follow [the scope rules](SCOPE.md) for conflicting boundaries.
