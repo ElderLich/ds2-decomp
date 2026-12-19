@@ -76,6 +76,51 @@
             "owner": "ChrEventKindleBonfireActionCtrl"
           },
           {
+            "rva": "0x399480",
+            "symbol": "secondExtent@TopGroup",
+            "label": "Top list fixed second extent",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 37,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0xed1f0",
+            "symbol": "rowAt@IconHelp",
+            "label": "Index icon help by the second coordinate",
+            "status": "work",
+            "vt": "0xd54ac4",
+            "slot": 35,
+            "owner": "FeGroupTestBonfireLevelUpIconHelp"
+          },
+          {
+            "rva": "0xc8c50",
+            "symbol": "cellAt@TransitionList",
+            "label": "Check both coordinates and find a grid entry",
+            "status": "work",
+            "vt": "0xd54fd4",
+            "slot": 35,
+            "owner": "FeGroupTestBonfireTransitionList"
+          },
+          {
+            "rva": "0x24b2e0",
+            "symbol": "firstExtent@TransitionList",
+            "label": "Transition list first extent",
+            "status": "exact",
+            "vt": "0xd54fd4",
+            "slot": 36,
+            "owner": "FeGroupTestBonfireTransitionList"
+          },
+          {
+            "rva": "0x220d0",
+            "symbol": "secondExtent@TransitionList",
+            "label": "Transition list second extent",
+            "status": "exact",
+            "vt": "0xd54fd4",
+            "slot": 37,
+            "owner": "FeGroupTestBonfireTransitionList"
+          },
+          {
             "rva": "0x2dfbb0",
             "symbol": "unitValue@KindleController",
             "label": "Shared slot returning 1.0",
@@ -228,6 +273,114 @@
             "vt": "0x10bf628",
             "slot": 8,
             "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x4c750",
+            "symbol": "firstExtent@TopGroup",
+            "label": "Top list first extent",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 36,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x4c700",
+            "symbol": "secondExtent@TopGroup",
+            "label": "Top list fixed second extent",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 37,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x514d0",
+            "symbol": "getContext@IconHelp",
+            "label": "Icon help context",
+            "status": "exact",
+            "vt": "0x10b9c28",
+            "slot": 33,
+            "owner": "FeGroupTestBonfireLevelUpIconHelp"
+          },
+          {
+            "rva": "0x514c0",
+            "symbol": "getCount@IconHelp",
+            "label": "Icon help count",
+            "status": "exact",
+            "vt": "0x10b9c28",
+            "slot": 34,
+            "owner": "FeGroupTestBonfireLevelUpIconHelp"
+          },
+          {
+            "rva": "0x514e0",
+            "symbol": "rowAt@IconHelp",
+            "label": "Index icon help by the second coordinate",
+            "status": "exact",
+            "vt": "0x10b9c28",
+            "slot": 35,
+            "owner": "FeGroupTestBonfireLevelUpIconHelp"
+          },
+          {
+            "rva": "0x51500",
+            "symbol": "firstExtent@IconHelp",
+            "label": "Icon help first extent",
+            "status": "exact",
+            "vt": "0x10b9c28",
+            "slot": 36,
+            "owner": "FeGroupTestBonfireLevelUpIconHelp"
+          },
+          {
+            "rva": "0x514b0",
+            "symbol": "secondExtent@IconHelp",
+            "label": "Icon help second extent",
+            "status": "exact",
+            "vt": "0x10b9c28",
+            "slot": 37,
+            "owner": "FeGroupTestBonfireLevelUpIconHelp"
+          },
+          {
+            "rva": "0x1c020",
+            "symbol": "getContext@TransitionList",
+            "label": "Transition list context",
+            "status": "exact",
+            "vt": "0x10ba868",
+            "slot": 33,
+            "owner": "FeGroupTestBonfireTransitionList"
+          },
+          {
+            "rva": "0x1c010",
+            "symbol": "getCount@TransitionList",
+            "label": "Transition list count",
+            "status": "exact",
+            "vt": "0x10ba868",
+            "slot": 34,
+            "owner": "FeGroupTestBonfireTransitionList"
+          },
+          {
+            "rva": "0x1c030",
+            "symbol": "cellAt@TransitionList",
+            "label": "Check both coordinates and find a grid entry",
+            "status": "exact",
+            "vt": "0x10ba868",
+            "slot": 35,
+            "owner": "FeGroupTestBonfireTransitionList"
+          },
+          {
+            "rva": "0x1c060",
+            "symbol": "firstExtent@TransitionList",
+            "label": "Transition list first extent",
+            "status": "exact",
+            "vt": "0x10ba868",
+            "slot": 36,
+            "owner": "FeGroupTestBonfireTransitionList"
+          },
+          {
+            "rva": "0x1c000",
+            "symbol": "secondExtent@TransitionList",
+            "label": "Transition list second extent",
+            "status": "exact",
+            "vt": "0x10ba868",
+            "slot": 37,
+            "owner": "FeGroupTestBonfireTransitionList"
           },
           {
             "rva": "0x13fbe0",

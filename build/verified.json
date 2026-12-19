@@ -1,10 +1,10 @@
 {
   "asOf": "2026-12-19",
   "inputs": {
-    "src/bonfire.cpp": "30203828b48ce61bb095d91f77fdda62faa8a2431294125301ea5e6c62e65578",
+    "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-    "build/targets.json": "fce4ae16c67db380d05a17709937b3a68863cc9297007491b540c306cf22e739",
+    "build/targets.json": "d65cb9ef9d2f082978a3aa7f0f05e959e57829a6979d3dbc690dfe22ffd52d7a",
     "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
   },
   "reports": {
@@ -13,10 +13,10 @@
       "sha256": "b56845bd419980809005fb3c6b7e32a2ff34395b9fb6b794d8acce8e8961cd6b",
       "arch": "x86",
       "inputs": {
-        "src/bonfire.cpp": "30203828b48ce61bb095d91f77fdda62faa8a2431294125301ea5e6c62e65578",
+        "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "fce4ae16c67db380d05a17709937b3a68863cc9297007491b540c306cf22e739",
+        "build/targets.json": "d65cb9ef9d2f082978a3aa7f0f05e959e57829a6979d3dbc690dfe22ffd52d7a",
         "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
       },
       "flags": [
@@ -99,6 +99,56 @@
           "first_difference": null,
           "differing_positions": 0,
           "symbol": "reset@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x399480",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "secondExtent@TopGroup",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0xed1f0",
+          "status": "different",
+          "size": 30,
+          "compiled": 30,
+          "first_difference": 11,
+          "differing_positions": 7,
+          "symbol": "rowAt@IconHelp",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0xc8c50",
+          "status": "length",
+          "size": 41,
+          "compiled": 44,
+          "first_difference": 3,
+          "differing_positions": null,
+          "symbol": "cellAt@TransitionList",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x24b2e0",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "firstExtent@TransitionList",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x220d0",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "secondExtent@TransitionList",
           "source": "src/bonfire.cpp"
         },
         {
@@ -212,10 +262,10 @@
       "sha256": "2668ee09666c0a6105c16dd3d65ed28f8fcf0400534b38e5f534da47d06d212c",
       "arch": "x64",
       "inputs": {
-        "src/bonfire.cpp": "30203828b48ce61bb095d91f77fdda62faa8a2431294125301ea5e6c62e65578",
+        "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "fce4ae16c67db380d05a17709937b3a68863cc9297007491b540c306cf22e739",
+        "build/targets.json": "d65cb9ef9d2f082978a3aa7f0f05e959e57829a6979d3dbc690dfe22ffd52d7a",
         "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
       },
       "flags": [
@@ -297,6 +347,126 @@
           "first_difference": null,
           "differing_positions": 0,
           "symbol": "reset@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x4c750",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "firstExtent@TopGroup",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x4c700",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "secondExtent@TopGroup",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x514d0",
+          "status": "exact",
+          "size": 5,
+          "compiled": 5,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getContext@IconHelp",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x514c0",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getCount@IconHelp",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x514e0",
+          "status": "exact",
+          "size": 25,
+          "compiled": 25,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "rowAt@IconHelp",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x51500",
+          "status": "exact",
+          "size": 6,
+          "compiled": 6,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "firstExtent@IconHelp",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x514b0",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "secondExtent@IconHelp",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x1c020",
+          "status": "exact",
+          "size": 5,
+          "compiled": 5,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getContext@TransitionList",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x1c010",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getCount@TransitionList",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x1c030",
+          "status": "exact",
+          "size": 37,
+          "compiled": 37,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "cellAt@TransitionList",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x1c060",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "firstExtent@TransitionList",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x1c000",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "secondExtent@TransitionList",
           "source": "src/bonfire.cpp"
         },
         {
