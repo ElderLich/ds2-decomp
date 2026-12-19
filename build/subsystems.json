@@ -378,6 +378,54 @@
         "confidence": "medium"
       },
       {
+        "rva": "0x165bc0",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 3. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x165c00",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 4. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x165c50",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 5. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x165ca0",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 6. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x165ce0",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 7. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x165d30",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 8. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x165d90",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 9. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1661e0",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 23. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
         "rva": "0x24b2e0",
         "owner": "FeGroupTestBonfireTransitionList",
         "evidence": "RTTI table 0xd54fd4, slot 36.",
@@ -641,6 +689,54 @@
         "rva": "0xd87c0",
         "owner": "FeTestBonfireWarehouse",
         "evidence": "Group factory slot 1 calls the mode selector at 0xd73f1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x106030",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 9. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x106140",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 7. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x106190",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 4. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1061f0",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 6. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x106240",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 3. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x106290",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 5. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x106bb0",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 8. Shared by 84 relocated tables in this build. Count once per address.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x108160",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 23. Shared by 84 relocated tables in this build. Count once per address.",
         "confidence": "high"
       }
     ]

@@ -155,6 +155,23 @@ A named debug manager participates in the same static initialization sequence th
 
 The base method passes an embedded object at `+4` / `+8` to the helper. Look for its references to the shader directory and `.fxo` suffix. The original selects a `Simple` subdirectory and Scholar selects `Simple_SM5`. The later `ModelTestScene` setup reaches `GameManagerImp`. Similarly, `FeSceneTestBonfire` is constructed in the action 14 path. A test name alone cannot establish developer access, a separate viewer or an unused feature.
 
+## Shared menu group operations
+
+The [group controller](../src/group_control.cpp) uses slot 33 to obtain an array of pointers and slot 34 to obtain its signed count. Slot 35 separately computes a row address. An entry has a state at `+4` / `+8` and a key at `+0xc` / `+0x10`. The group key is at `+0x18` / `+0x28`. These names describe the observed comparisons. The meanings of states 1 through 4 in the interface are still open.
+
+| Slot | Original RVA | Scholar RVA | Observed operation |
+|---:|---|---|---|
+| 3 | 0x165bc0 | 0x106240 | Set all states to 2 |
+| 4 | 0x165c00 | 0x106190 | Change 4 to 3 |
+| 5 | 0x165c50 | 0x106290 | Change 2 to 3 |
+| 6 | 0x165ca0 | 0x1061f0 | Set all states to 1 |
+| 7 | 0x165ce0 | 0x106140 | Call slot 4, then assign 4 at an index passing an unsigned bounds check |
+| 8 | 0x165d30 | 0x106bb0 | Assign 4 at every matching key, then dispatch slot 38 even if the array is absent |
+| 9 | 0x165d90 | 0x106030 | Stop on the first true result from entry slot 1 |
+| 23 | 0x1661e0 | 0x108160 | Dispatch entry slot 17, remembering the last key that passed entry slot 1 |
+
+Slot 23 skips only the last successful key. A failed predicate leaves the remembered key unchanged. To check code sharing, group the output of `tools/audit.py`'s `slot_targets` by slot and target. For every row, the same set of 84 tables within each edition uses that address in that slot. `FeGroupTestBonfireTop` supplies one reproducible binding. Counting all 84 aliases would overstate progress.
+
 ## Level-up action selectors
 
 The two [level-up methods](../src/level_up.cpp) belong to `ChrEventLevelUpActionCtrl`. The table addresses are `0xd57804` and `0x10bf788`. Both methods follow the first pointer in the second explicit argument, then a state pointer at `+0x9c` / `+0xc8`. They read a 32-bit field at state offset `+0xbc` / `+0xfc`. The unused argument and pointer type names are provisional.

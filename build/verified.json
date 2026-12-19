@@ -6,10 +6,11 @@
     "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
+    "src/group_control.cpp": "c39e6f17aa6421ef2e43639152aff2bc5cb18f3bf3c3db7bf0d6e9e590b4e4d9",
     "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
     "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
     "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-    "build/targets.json": "634d0c4366986c7d1f4ff51ad97bbf2c77f0a699ba9a884315444cb899f12e7f",
+    "build/targets.json": "7569ee812fd6283b2c8b32e60377c3f7b5b951be0127468e39a45035957f71ed",
     "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
   },
   "reports": {
@@ -23,10 +24,11 @@
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
+        "src/group_control.cpp": "c39e6f17aa6421ef2e43639152aff2bc5cb18f3bf3c3db7bf0d6e9e590b4e4d9",
         "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "634d0c4366986c7d1f4ff51ad97bbf2c77f0a699ba9a884315444cb899f12e7f",
+        "build/targets.json": "7569ee812fd6283b2c8b32e60377c3f7b5b951be0127468e39a45035957f71ed",
         "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [
@@ -499,6 +501,86 @@
           "differing_positions": 0,
           "symbol": "select13@LevelUpAction",
           "source": "src/level_up.cpp"
+        },
+        {
+          "rva": "0x165bc0",
+          "status": "exact",
+          "size": 62,
+          "compiled": 62,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "setAll2@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x165c00",
+          "status": "exact",
+          "size": 66,
+          "compiled": 66,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "clear4@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x165c50",
+          "status": "exact",
+          "size": 67,
+          "compiled": 67,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "clear2@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x165ca0",
+          "status": "exact",
+          "size": 63,
+          "compiled": 63,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "setAll1@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x165ce0",
+          "status": "exact",
+          "size": 65,
+          "compiled": 65,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "select@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x165d30",
+          "status": "exact",
+          "size": 81,
+          "compiled": 81,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "selectKey@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x165d90",
+          "status": "exact",
+          "size": 81,
+          "compiled": 81,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "anyActive@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x1661e0",
+          "status": "exact",
+          "size": 111,
+          "compiled": 111,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "processKeys@GroupControl",
+          "source": "src/group_control.cpp"
         }
       ],
       "compiler_version": "16.0.40219.1",
@@ -516,10 +598,11 @@
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
+        "src/group_control.cpp": "c39e6f17aa6421ef2e43639152aff2bc5cb18f3bf3c3db7bf0d6e9e590b4e4d9",
         "src/level_up.cpp": "e49da1e4fa994ac35c4bd4ba18912580a5a98ee34712eee6fa62dbd09fa93700",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "634d0c4366986c7d1f4ff51ad97bbf2c77f0a699ba9a884315444cb899f12e7f",
+        "build/targets.json": "7569ee812fd6283b2c8b32e60377c3f7b5b951be0127468e39a45035957f71ed",
         "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [
@@ -992,6 +1075,86 @@
           "differing_positions": 0,
           "symbol": "select13@LevelUpAction",
           "source": "src/level_up.cpp"
+        },
+        {
+          "rva": "0x106240",
+          "status": "exact",
+          "size": 78,
+          "compiled": 78,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "setAll2@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x106190",
+          "status": "exact",
+          "size": 84,
+          "compiled": 84,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "clear4@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x106290",
+          "status": "exact",
+          "size": 84,
+          "compiled": 84,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "clear2@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x1061f0",
+          "status": "exact",
+          "size": 78,
+          "compiled": 78,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "setAll1@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x106140",
+          "status": "exact",
+          "size": 76,
+          "compiled": 76,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "select@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x106bb0",
+          "status": "exact",
+          "size": 98,
+          "compiled": 98,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "selectKey@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x106030",
+          "status": "exact",
+          "size": 114,
+          "compiled": 114,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "anyActive@GroupControl",
+          "source": "src/group_control.cpp"
+        },
+        {
+          "rva": "0x108160",
+          "status": "exact",
+          "size": 141,
+          "compiled": 141,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "processKeys@GroupControl",
+          "source": "src/group_control.cpp"
         }
       ],
       "compiler_version": "17.0.61030.0",

@@ -442,6 +442,83 @@
             "owner": "ChrEventLevelUpActionCtrl"
           }
         ]
+      },
+      {
+        "source": "src/group_control.cpp",
+        "functions": [
+          {
+            "rva": "0x165bc0",
+            "symbol": "setAll2@GroupControl",
+            "label": "Set every item state to 2",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 3,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x165c00",
+            "symbol": "clear4@GroupControl",
+            "label": "Change state 4 to 3",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 4,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x165c50",
+            "symbol": "clear2@GroupControl",
+            "label": "Change state 2 to 3",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 5,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x165ca0",
+            "symbol": "setAll1@GroupControl",
+            "label": "Set every item state to 1",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 6,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x165ce0",
+            "symbol": "select@GroupControl",
+            "label": "Select by unsigned index",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 7,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x165d30",
+            "symbol": "selectKey@GroupControl",
+            "label": "Select matching keys",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 8,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x165d90",
+            "symbol": "anyActive@GroupControl",
+            "label": "Test for an active item",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 9,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x1661e0",
+            "symbol": "processKeys@GroupControl",
+            "label": "Process by last active key",
+            "status": "exact",
+            "vt": "0xd54ecc",
+            "slot": 23,
+            "owner": "FeGroupTestBonfireTop"
+          }
+        ]
       }
     ]
   },
@@ -896,6 +973,83 @@
             "vt": "0x10bf788",
             "slot": 13,
             "owner": "ChrEventLevelUpActionCtrl"
+          }
+        ]
+      },
+      {
+        "source": "src/group_control.cpp",
+        "functions": [
+          {
+            "rva": "0x106240",
+            "symbol": "setAll2@GroupControl",
+            "label": "Set every item state to 2",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 3,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x106190",
+            "symbol": "clear4@GroupControl",
+            "label": "Change state 4 to 3",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 4,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x106290",
+            "symbol": "clear2@GroupControl",
+            "label": "Change state 2 to 3",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 5,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x1061f0",
+            "symbol": "setAll1@GroupControl",
+            "label": "Set every item state to 1",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 6,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x106140",
+            "symbol": "select@GroupControl",
+            "label": "Select by unsigned index",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 7,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x106bb0",
+            "symbol": "selectKey@GroupControl",
+            "label": "Select matching keys",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 8,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x106030",
+            "symbol": "anyActive@GroupControl",
+            "label": "Test for an active item",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 9,
+            "owner": "FeGroupTestBonfireTop"
+          },
+          {
+            "rva": "0x108160",
+            "symbol": "processKeys@GroupControl",
+            "label": "Process by last active key",
+            "status": "exact",
+            "vt": "0x10ba4b8",
+            "slot": 23,
+            "owner": "FeGroupTestBonfireTop"
           }
         ]
       }
