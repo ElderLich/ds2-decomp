@@ -8,8 +8,8 @@ An independent PC preservation project. We write C++ for individual functions an
 
 | Target | Reference | CPU | Tracked | Exact functions | Matched bytes |
 |---|---|---|---:|---:|---:|
-| `original` | Windows archive dated 6 March 2014 | x86 | 44 | 44 / 60,813 | 459 / 10,316,342 |
-| `scholar` | Scholar of the First Sin, file version 1.0.3.0 | x64 | 44 | 41 / 89,778 | 308 / 16,270,601 |
+| `original` | Windows archive dated 6 March 2014 | x86 | 46 | 46 / 60,813 | 594 / 10,316,342 |
+| `scholar` | Scholar of the First Sin, file version 1.0.3.0 | x64 | 46 | 43 / 89,778 | 407 / 16,270,601 |
 
 The 32-bit build is our primary target. Its label and PE timestamp agree. Its relationship to the initial retail release is unresolved. A different executable needs a new fingerprint and its own inventory. The two totals never merge.
 

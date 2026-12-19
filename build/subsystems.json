@@ -1214,6 +1214,18 @@
     "label": "Character management",
     "original": [
       {
+        "rva": "0x197f40",
+        "owner": "ChrEventLevelUpActionCtrl",
+        "evidence": "RTTI table 0xd57804, slot 10. Bits 24 and 25 select codes 4 and 5. Only slot 10 tests bit 23.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x197f90",
+        "owner": "ChrEventLevelUpActionCtrl",
+        "evidence": "RTTI table 0xd57804, slot 13. Bits 24 and 25 select codes 4 and 5. Only slot 10 tests bit 23.",
+        "confidence": "high"
+      },
+      {
         "rva": "0x1b9a90",
         "owner": "ChrTextureManager",
         "evidence": "References RTTI table 0xd58ec8 at 0x1b9a9d.",
@@ -1239,6 +1251,18 @@
       }
     ],
     "scholar": [
+      {
+        "rva": "0x13f420",
+        "owner": "ChrEventLevelUpActionCtrl",
+        "evidence": "RTTI table 0x10bf788, slot 10. Bits 24 and 25 select codes 4 and 5. Only slot 10 tests bit 23.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13f4a0",
+        "owner": "ChrEventLevelUpActionCtrl",
+        "evidence": "RTTI table 0x10bf788, slot 13. Bits 24 and 25 select codes 4 and 5. Only slot 10 tests bit 23.",
+        "confidence": "high"
+      },
       {
         "rva": "0x16aae0",
         "owner": "ChrTextureManager",

@@ -6,9 +6,10 @@
     "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
+    "src/level_up.cpp": "17c7ee563f74e798eaae22a7d7d10831f462b364147f8407eaa18b935fa8098a",
     "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
     "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-    "build/targets.json": "e31eb98725c7e6cd1fc56a87bfa8aaa0c2ff37e4c9ac0a58bdedadba0199bf26",
+    "build/targets.json": "d4e05db752d7c783253b301a987272ff8049139cc55ca657a1bf7ff6534d9e71",
     "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
   },
   "reports": {
@@ -22,9 +23,10 @@
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
+        "src/level_up.cpp": "17c7ee563f74e798eaae22a7d7d10831f462b364147f8407eaa18b935fa8098a",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "e31eb98725c7e6cd1fc56a87bfa8aaa0c2ff37e4c9ac0a58bdedadba0199bf26",
+        "build/targets.json": "d4e05db752d7c783253b301a987272ff8049139cc55ca657a1bf7ff6534d9e71",
         "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [
@@ -477,6 +479,26 @@
           "differing_positions": 0,
           "symbol": "extent@CollectedItemRecord",
           "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x197f40",
+          "status": "exact",
+          "size": 74,
+          "compiled": 74,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "select10@LevelUpAction",
+          "source": "src/level_up.cpp"
+        },
+        {
+          "rva": "0x197f90",
+          "status": "exact",
+          "size": 61,
+          "compiled": 61,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "select13@LevelUpAction",
+          "source": "src/level_up.cpp"
         }
       ],
       "compiler_version": "16.0.40219.1",
@@ -494,9 +516,10 @@
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
+        "src/level_up.cpp": "17c7ee563f74e798eaae22a7d7d10831f462b364147f8407eaa18b935fa8098a",
         "src/save.cpp": "1a7060fd4f925c08d86c9c737fa9651560c88aad64a84662c703d03bbd393203",
         "tools/match.py": "c8a54d4f9fe7909f3c447d110165dc372913bbd2c28d4de3e7937d2ac81153a5",
-        "build/targets.json": "e31eb98725c7e6cd1fc56a87bfa8aaa0c2ff37e4c9ac0a58bdedadba0199bf26",
+        "build/targets.json": "d4e05db752d7c783253b301a987272ff8049139cc55ca657a1bf7ff6534d9e71",
         "build/boundaries.json": "9c6aa0ad08bc7c239ebb356ec3294927207a398d40fcc549d7406de2e8adf1dc"
       },
       "flags": [
@@ -949,6 +972,26 @@
           "differing_positions": 0,
           "symbol": "extent@CollectedItemRecord",
           "source": "src/save.cpp"
+        },
+        {
+          "rva": "0x13f420",
+          "status": "exact",
+          "size": 53,
+          "compiled": 53,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "select10@LevelUpAction",
+          "source": "src/level_up.cpp"
+        },
+        {
+          "rva": "0x13f4a0",
+          "status": "exact",
+          "size": 46,
+          "compiled": 46,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "select13@LevelUpAction",
+          "source": "src/level_up.cpp"
         }
       ],
       "compiler_version": "19.52.37032.0",

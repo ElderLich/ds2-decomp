@@ -419,6 +419,29 @@
             "status": "exact"
           }
         ]
+      },
+      {
+        "source": "src/level_up.cpp",
+        "functions": [
+          {
+            "rva": "0x197f40",
+            "symbol": "select10@LevelUpAction",
+            "label": "Select a level-up code using three flags",
+            "status": "exact",
+            "vt": "0xd57804",
+            "slot": 10,
+            "owner": "ChrEventLevelUpActionCtrl"
+          },
+          {
+            "rva": "0x197f90",
+            "symbol": "select13@LevelUpAction",
+            "label": "Select a level-up code using two flags",
+            "status": "exact",
+            "vt": "0xd57804",
+            "slot": 13,
+            "owner": "ChrEventLevelUpActionCtrl"
+          }
+        ]
       }
     ]
   },
@@ -850,6 +873,29 @@
             "symbol": "extent@CollectedItemRecord",
             "label": "CollectedItem record extent (1,540)",
             "status": "exact"
+          }
+        ]
+      },
+      {
+        "source": "src/level_up.cpp",
+        "functions": [
+          {
+            "rva": "0x13f420",
+            "symbol": "select10@LevelUpAction",
+            "label": "Select a level-up code using three flags",
+            "status": "exact",
+            "vt": "0x10bf788",
+            "slot": 10,
+            "owner": "ChrEventLevelUpActionCtrl"
+          },
+          {
+            "rva": "0x13f4a0",
+            "symbol": "select13@LevelUpAction",
+            "label": "Select a level-up code using two flags",
+            "status": "exact",
+            "vt": "0x10bf788",
+            "slot": 13,
+            "owner": "ChrEventLevelUpActionCtrl"
           }
         ]
       }

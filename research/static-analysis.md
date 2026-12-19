@@ -155,6 +155,17 @@ A named debug manager participates in the same static initialization sequence th
 
 The base method passes an embedded object at `+4` / `+8` to the helper. Look for its references to the shader directory and `.fxo` suffix. The original selects a `Simple` subdirectory and Scholar selects `Simple_SM5`. The later `ModelTestScene` setup reaches `GameManagerImp`. Similarly, `FeSceneTestBonfire` is constructed in the action 14 path. A test name alone cannot establish developer access, a separate viewer or an unused feature.
 
+## Level-up action selectors
+
+The two [level-up methods](../src/level_up.cpp) belong to `ChrEventLevelUpActionCtrl`. The table addresses are `0xd57804` and `0x10bf788`. Both methods follow the first pointer in the second explicit argument, then a state pointer at `+0x9c` / `+0xc8`. They read a 32-bit field at state offset `+0xbc` / `+0xfc`. The unused argument and pointer type names are provisional.
+
+| Virtual slot | Original RVA and bytes | Scholar RVA and bytes | Return value in priority order |
+|---|---|---|---|
+| 10 | `0x197f40` · 74 | `0x13f420` · 53 | Bit 24 gives 4, bit 25 gives 5, bit 23 gives 3, otherwise 2 |
+| 13 | `0x197f90` · 61 | `0x13f4a0` · 46 | Bit 24 gives 4, bit 25 gives 5, otherwise 2 |
+
+Bits are zero-based. Only when both higher flags are clear and bit 23 is set do these methods disagree. The short branch and the bitwise form of slot 10's fallback express the same choice. The compiler for each target reproduces its own complete span. The callers still need to establish the gameplay meaning of each code.
+
 ## Rechecking another subsystem
 
 1. Choose an entry from the [inventory](../build/subsystems.json) and verify its edition and extent in the corresponding TSV. Confirm the file identity using [the local comparison](../README.md).
