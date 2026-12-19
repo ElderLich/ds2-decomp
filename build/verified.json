@@ -4,8 +4,9 @@
     "src/ai.cpp": "ecd387b64d9d5ef2127cfe69d916c133a3ca852976e3becb56017aba76e9024f",
     "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
+    "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
     "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-    "build/targets.json": "d6502398228b0ba66bfe4a3969bc6123f616f8792b6dead099aab3053610169b",
+    "build/targets.json": "6521250afa47eeb58453709a82a94f1c6e574c5c2f1a3929bafca29ab0c1f81c",
     "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
   },
   "reports": {
@@ -17,8 +18,9 @@
         "src/ai.cpp": "ecd387b64d9d5ef2127cfe69d916c133a3ca852976e3becb56017aba76e9024f",
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
+        "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "d6502398228b0ba66bfe4a3969bc6123f616f8792b6dead099aab3053610169b",
+        "build/targets.json": "6521250afa47eeb58453709a82a94f1c6e574c5c2f1a3929bafca29ab0c1f81c",
         "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
       },
       "flags": [
@@ -272,6 +274,36 @@
           "differing_positions": 0,
           "symbol": "directValue@PlayerParamCalculator",
           "source": "src/ai.cpp"
+        },
+        {
+          "rva": "0x1c2ab0",
+          "status": "exact",
+          "size": 10,
+          "compiled": 10,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "clear@TimelineFade",
+          "source": "src/demo.cpp"
+        },
+        {
+          "rva": "0x9217e0",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getCount@AnimationContainer",
+          "source": "src/demo.cpp"
+        },
+        {
+          "rva": "0x2cc940",
+          "status": "different",
+          "size": 19,
+          "compiled": 19,
+          "first_difference": 6,
+          "differing_positions": 7,
+          "symbol": "getEntry@AnimationContainer",
+          "source": "src/demo.cpp"
         }
       ],
       "compiler_version": "19.52.37032.0",
@@ -287,8 +319,9 @@
         "src/ai.cpp": "ecd387b64d9d5ef2127cfe69d916c133a3ca852976e3becb56017aba76e9024f",
         "src/bonfire.cpp": "eeb0e2065893b6b9924d4e583d08fa2844236095491c4b1b3a2fd0030d6ca87e",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
+        "src/demo.cpp": "3e653f7442841d045d58faa52212458b8fb00a578dd97c6d738829fe9621b0b3",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "d6502398228b0ba66bfe4a3969bc6123f616f8792b6dead099aab3053610169b",
+        "build/targets.json": "6521250afa47eeb58453709a82a94f1c6e574c5c2f1a3929bafca29ab0c1f81c",
         "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
       },
       "flags": [
@@ -561,6 +594,16 @@
           "differing_positions": 0,
           "symbol": "directValue@PlayerParamCalculator",
           "source": "src/ai.cpp"
+        },
+        {
+          "rva": "0x175010",
+          "status": "exact",
+          "size": 9,
+          "compiled": 9,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "clear@TimelineFade",
+          "source": "src/demo.cpp"
         }
       ],
       "compiler_version": "19.52.37032.0",

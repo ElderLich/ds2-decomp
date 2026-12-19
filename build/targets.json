@@ -218,6 +218,38 @@
             "owner": "AiPlayerGameParamCalculator"
           }
         ]
+      },
+      {
+        "source": "src/demo.cpp",
+        "functions": [
+          {
+            "rva": "0x1c2ab0",
+            "symbol": "clear@TimelineFade",
+            "label": "Clear a pointer-sized fade field",
+            "status": "exact",
+            "vt": "0xd5913c",
+            "slot": 5,
+            "owner": "DemoTimeLineFade"
+          },
+          {
+            "rva": "0x9217e0",
+            "symbol": "getCount@AnimationContainer",
+            "label": "Skeletal animation entry count",
+            "status": "exact",
+            "vt": "0xd680e4",
+            "slot": 3,
+            "owner": "DemoSkeletalAnimationContainer"
+          },
+          {
+            "rva": "0x2cc940",
+            "symbol": "getEntry@AnimationContainer",
+            "label": "Read a 20-byte animation record by index",
+            "status": "work",
+            "vt": "0xd680e4",
+            "slot": 4,
+            "owner": "DemoSkeletalAnimationContainer"
+          }
+        ]
       }
     ]
   },
@@ -466,6 +498,20 @@
             "vt": "0x10c9f58",
             "slot": 25,
             "owner": "AiPlayerGameParamCalculator"
+          }
+        ]
+      },
+      {
+        "source": "src/demo.cpp",
+        "functions": [
+          {
+            "rva": "0x175010",
+            "symbol": "clear@TimelineFade",
+            "label": "Clear a pointer-sized fade field",
+            "status": "exact",
+            "vt": "0x10c24a8",
+            "slot": 5,
+            "owner": "DemoTimeLineFade"
           }
         ]
       }
