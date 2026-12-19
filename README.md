@@ -2,20 +2,30 @@
 
 [Function register](https://elderlich.github.io/ds2-decomp/) · [Contributing](CONTRIBUTING.md) · [Scope](SCOPE.md) · [Compiler study](COMPILER.md) · [Static evidence](research/static-analysis.md)
 
-An independent PC preservation project. We write C++ for individual functions and check whether a local compiler reproduces every byte at a verified address. Studies span bonfire menus, application setup, events, animation, AI and save data. The project produces comparison reports. It does not build a playable game.
+An independent preservation project. We write C++ for individual Windows functions and check whether a local compiler reproduces every byte at a verified address. We also study an earlier PlayStation 3 Network Test. The project produces comparison reports. It does not build a playable game.
 
-## Two separate targets
+## Three independent targets
 
 | Target | Reference | CPU | Tracked | Exact functions | Matched bytes |
 |---|---|---|---:|---:|---:|
 | `original` | Windows archive dated 6 March 2014 | x86 | 61 | 61 / 60,813 | 1,373 / 10,316,342 |
 | `scholar` | Scholar of the First Sin, file version 1.0.3.0 | x64 | 60 | 59 / 89,779 | 1,397 / 16,270,613 |
+| `network-test-ps3` | PlayStation 3, NPJB90625, 01.00 | PowerPC64 | Data study | Unmeasured | Unmeasured |
 
 The 32-bit build is our primary target. Its label and PE timestamp agree. Its relationship to the initial retail release is unresolved. A different executable needs a new fingerprint and its own inventory. The two totals never merge.
 
 The denominators are provisional candidate spans and their summed lengths. They can include runtime code and misidentified fragments. We hold conflicting boundaries outside the totals. A virtual function shared by several classes counts once per address. See [image fingerprints and function assignments](build/targets.json), the [verification record](build/verified.json) and [inventory audit](SCOPE.md).
 
-## Try a local comparison
+## Identify the PS3 Network Test
+
+The [separate build record](build/network-test.json) fingerprints five files. It tracks resource paths, bonfire layout positions and Smithbox item records. There is no verified console function inventory. Read [the Network Test findings](research/network-test.md) for cross-edition checks and what the missing second position may mean.
+
+~~~powershell
+$env:DS2_NETWORK_TEST = Read-Host "Private research directory containing PARAM.SFO and USRDIR"
+python -B tools/network_test.py --root $env:DS2_NETWORK_TEST
+~~~
+
+## Try a local Windows comparison
 
 Use a Windows machine, Python 3.10 or later, the appropriate [historical C++ compiler](TOOLCHAINS.md) and your own matching reference image. The setup guide covers private compiler folders without running either installer. Keep the executable outside the repository. No third-party Python packages are needed.
 

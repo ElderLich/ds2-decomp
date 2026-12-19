@@ -1,6 +1,8 @@
 # Counting functions and bytes
 
-The project measures verified code at distinct addresses in two pinned images. Each target has its own image base, input SHA-256, inventory fingerprint and compiled reports. The original executable's timestamp is consistent with the March archive date. Its retail identity is unresolved.
+The project measures verified code at distinct addresses in two pinned Windows images. Each has its own image base, input SHA-256, inventory fingerprint and compiled reports. The original executable's timestamp is consistent with the March archive date. Its retail identity is unresolved.
+
+The [PS3 Network Test](research/network-test.md) has its own five-file identity, archive measurements and research findings. Its PowerPC64 executable lacks a verified code inventory. The Windows comparison tools cannot score this target. Archive entries, parameter records and menu positions never enter a function or byte denominator.
 
 ## Inventory reconciliation
 
