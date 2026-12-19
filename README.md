@@ -1,30 +1,32 @@
 # Dark Souls II · Decompilation
 
-[Progress and function register](https://elderlich.github.io/ds2-decomp/) · [Contributing](CONTRIBUTING.md) · [Scope](SCOPE.md)
+[Function register](https://elderlich.github.io/ds2-decomp/) · [Contributing](CONTRIBUTING.md) · [Scope](SCOPE.md) · [Compiler study](COMPILER.md) · [Static evidence](research/static-analysis.md)
 
-A small, independent PC preservation project. We write C++ for individual functions and test whether a local compiler reproduces the machine code of a specific executable. The first study focuses on the bonfire interface. It produces comparison results and no playable build.
+An independent PC preservation project. We write C++ for individual functions and check whether a local compiler reproduces every byte at a verified address. Studies span bonfire menus, application setup, events, animation, AI and save data. The project produces comparison reports. It does not build a playable game.
 
 ## Two separate targets
 
-| Target | Reference | Architecture | Exact functions | Matched bytes |
-|---|---|---|---:|---:|
-| `original` | Windows archive dated 6 March 2014 | x86 | 5 | 54 |
-| `scholar` | Scholar of the First Sin, file version 1.0.3.0 | x64 | 4 | 41 |
+| Target | Reference | CPU | Tracked | Exact functions | Matched bytes |
+|---|---|---|---:|---:|---:|
+| `original` | Windows archive dated 6 March 2014 | x86 | 44 | 36 / 60,813 | 248 / 10,316,342 |
+| `scholar` | Scholar of the First Sin, file version 1.0.3.0 | x64 | 44 | 41 / 89,778 | 308 / 16,270,601 |
 
 The 32-bit build is our primary target. Its label and PE timestamp agree. Its relationship to the initial retail release is unresolved. A different executable needs a new fingerprint and its own inventory. The two totals never merge.
 
-There are 60,818 original and 90,522 Scholar candidate spans. These are provisional boundaries from static analysis. They can include runtime code and misidentified fragments. Only manually associated functions with an independently compiled byte match count toward progress. See [the two image fingerprints and function assignments](build/targets.json) and [the verification record](build/verified.json).
+The denominators are provisional candidate spans and their summed lengths. They can include runtime code and misidentified fragments. We hold conflicting boundaries outside the totals. A virtual function shared by several classes counts once per address. See [image fingerprints and function assignments](build/targets.json), the [verification record](build/verified.json) and [inventory audit](SCOPE.md).
 
 ## Try a local comparison
 
 Use a Windows machine, Python 3.10 or later, Visual C++ build tools with the x86 and x64 compilers and your own matching reference image. Keep the executable outside the repository. No third-party Python packages are needed.
 
 ~~~powershell
-python -B tools/match.py original --image "D:\YourCopy\DarkSoulsII.exe"
-python -B tools/match.py scholar --image "D:\YourOtherCopy\DarkSoulsII.exe"
+$env:DS2_ORIGINAL = Read-Host "Path to your original research copy"
+$env:DS2_SCHOLAR = Read-Host "Path to your Scholar research copy"
+python -B tools/match.py original --image $env:DS2_ORIGINAL
+python -B tools/match.py scholar --image $env:DS2_SCHOLAR
 ~~~
 
-The matcher checks the entire file's SHA-256 and architecture before compiling. It can discover the latest local MSVC installation using vswhere. Override it with `--cl` or `DS2_CL_X86` and `DS2_CL_X64`. The current comparison used the 14.52.37025 tools directory. Other compilers may choose different instruction sequences. No solver, disassembler or IDA installation is needed for these checks.
+Run either command independently. The matcher checks the entire file's SHA-256 and architecture before compiling. It can discover MSVC using vswhere. Override it with `--cl` or `DS2_CL_X86` and `DS2_CL_X64`. The current compiler reports file version 19.52.37032.0 in the 14.52.37025 tools directory. Other compilers may choose different instructions. No disassembler or IDA installation is needed for these checks.
 
 Use `--report` with a **new** file path to keep a metadata-only report. Each run builds in a temporary directory, reads object files and checks complete function spans in the file-backed code section. The reference executable and the generated code are never run. Open rows may differ. The command exits unsuccessfully if an accepted match regresses, an assigned symbol disappears, or an input fails verification.
 
@@ -33,15 +35,20 @@ Use `--report` with a **new** file path to keep a metadata-only report. Each run
 ~~~powershell
 python -B -m unittest discover -s tests
 python -B tools/progress.py
+python -B tools/progress.py --check-history
 ~~~
 
-These checks validate the target inventory, synthetic fixtures, source fingerprints and generated site. Only a separate local comparison with an owned image establishes a new byte match. Open `docs/index.html` directly for the same interactive register as GitHub Pages.
+These checks validate the target inventory, synthetic fixtures, source fingerprints and generated site. The last command needs a full Git clone to replay historical checkpoints. Only a separate local comparison with an owned image establishes a new byte match. Open `docs/index.html` directly for the same interactive register as GitHub Pages.
 
 ## How to read the tree
 
 - `src/` contains partial C++ views with descriptive names. Unknown fields are left opaque.
 - `build/*.tsv` records the relative virtual address in hexadecimal, span in decimal bytes and analysis classification. No instruction bytes are stored.
 - `tools/match.py` reads PE images and Microsoft COFF objects. It refuses to award credit for an unresolved relocation.
+- `tools/audit.py` checks virtual targets against the inventory and optionally reconstructs it from a private IDA export.
+- `tools/provenance.py` reads compiler and unwind metadata. `tools/probe.py` explores flags without awarding credit.
+- [Subsystem notes](build/subsystems.json) associate selected addresses with 14 areas of the game. Use their evidence and confidence to choose a study.
+- [Save records and startup fields](research/save-and-startup.md) traces a shared family of 13 virtual methods and the extra Scholar leaves.
 - `tools/progress.py` builds the two-edition register and the address map in `docs/`.
 - [Matching rules](CONTRIBUTING.md) describe game-free checks, proof of new matches, and how to keep private inputs out of the project.
 
