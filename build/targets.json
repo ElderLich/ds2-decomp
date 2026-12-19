@@ -69,11 +69,62 @@
           {
             "rva": "0x198470",
             "symbol": "reset@KindleController",
-            "label": "Controller state reset",
-            "status": "work",
+            "label": "Clear both sub-action flags",
+            "status": "exact",
             "vt": "0xd57754",
             "slot": 8,
             "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x2dfbb0",
+            "symbol": "unitValue@KindleController",
+            "label": "Shared slot returning 1.0",
+            "status": "exact",
+            "vt": "0xd57754",
+            "slot": 2,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x999ec0",
+            "symbol": "slot6@KindleController",
+            "label": "Shared slot returning false",
+            "status": "exact",
+            "vt": "0xd57754",
+            "slot": 6,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x8d4e70",
+            "symbol": "slot7@KindleController",
+            "label": "Shared slot returning true",
+            "status": "exact",
+            "vt": "0xd57754",
+            "slot": 7,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x25a1f0",
+            "symbol": "setFirst@SubAction",
+            "label": "Set the first sub-action flag",
+            "status": "exact"
+          },
+          {
+            "rva": "0x198490",
+            "symbol": "setSecond@SubAction",
+            "label": "Set the second sub-action flag",
+            "status": "exact"
+          },
+          {
+            "rva": "0x198480",
+            "symbol": "getFirst@SubAction",
+            "label": "Read the first sub-action flag",
+            "status": "exact"
+          },
+          {
+            "rva": "0x1984a0",
+            "symbol": "getSecond@SubAction",
+            "label": "Read the second sub-action flag",
+            "status": "exact"
           }
         ]
       },
@@ -172,11 +223,50 @@
           {
             "rva": "0x140320",
             "symbol": "reset@KindleController",
-            "label": "Controller state reset",
-            "status": "work",
+            "label": "Clear both sub-action flags",
+            "status": "exact",
             "vt": "0x10bf628",
             "slot": 8,
             "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x13fbe0",
+            "symbol": "unitValue@KindleController",
+            "label": "Shared slot returning 1.0",
+            "status": "work",
+            "vt": "0x10bf628",
+            "slot": 2,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x13ff60",
+            "symbol": "slot6@KindleController",
+            "label": "Shared slot returning false",
+            "status": "exact",
+            "vt": "0x10bf628",
+            "slot": 6,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x13ff30",
+            "symbol": "slot7@KindleController",
+            "label": "Shared slot returning true",
+            "status": "exact",
+            "vt": "0x10bf628",
+            "slot": 7,
+            "owner": "ChrEventKindleBonfireActionCtrl"
+          },
+          {
+            "rva": "0x140340",
+            "symbol": "setFirst@SubAction",
+            "label": "Set the first sub-action flag",
+            "status": "exact"
+          },
+          {
+            "rva": "0x140330",
+            "symbol": "setSecond@SubAction",
+            "label": "Set the second sub-action flag",
+            "status": "exact"
           }
         ]
       }

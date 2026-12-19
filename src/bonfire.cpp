@@ -45,14 +45,39 @@ int BonfireOperator::pending() { return phase != 2; }
 #endif
 
 struct ActionContext { u8 unknown[32]; u8 flag; };
-struct KindleController {
+struct SubAction {
     void* dispatch;
-    u16 state;
+    // Independent byte tests and setters in the sub-action interface.
+    bool first, second;
+    void setFirst();
+    void setSecond();
+#ifndef _WIN64
+    bool getFirst();
+    bool getSecond();
+#endif
+};
+struct KindleController : SubAction {
+    // Slots 2, 6 and 7 are shared constants. Their roles are unresolved.
+    float unitValue(void*);
+    bool slot6(void*, void*);
+    bool slot7();
     void reset();
     unsigned actionMask(void*, const u32* kind);
     void clearFlag(ActionContext* ctx, void*);
 };
-void KindleController::reset() { state = 0; }
+void KindleController::reset() {
+    first = false;
+    second = false;
+}
+void SubAction::setFirst() { first = true; }
+void SubAction::setSecond() { second = true; }
+#ifndef _WIN64
+bool SubAction::getFirst() { return first; }
+bool SubAction::getSecond() { return second; }
+#endif
+float KindleController::unitValue(void*) { return 1.0f; }
+bool KindleController::slot6(void*, void*) { return false; }
+bool KindleController::slot7() { return true; }
 unsigned KindleController::actionMask(void*, const u32* kind) {
     return *kind == 13 ? 8u : 0u;
 }

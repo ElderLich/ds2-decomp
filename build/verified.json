@@ -1,10 +1,10 @@
 {
   "asOf": "2026-12-19",
   "inputs": {
-    "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
+    "src/bonfire.cpp": "30203828b48ce61bb095d91f77fdda62faa8a2431294125301ea5e6c62e65578",
     "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-    "build/targets.json": "8cf6548164401e36c388615c819b650ef985b10ac43f5c5e45173f7b153842cb",
+    "build/targets.json": "fce4ae16c67db380d05a17709937b3a68863cc9297007491b540c306cf22e739",
     "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
   },
   "reports": {
@@ -13,10 +13,10 @@
       "sha256": "b56845bd419980809005fb3c6b7e32a2ff34395b9fb6b794d8acce8e8961cd6b",
       "arch": "x86",
       "inputs": {
-        "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
+        "src/bonfire.cpp": "30203828b48ce61bb095d91f77fdda62faa8a2431294125301ea5e6c62e65578",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "8cf6548164401e36c388615c819b650ef985b10ac43f5c5e45173f7b153842cb",
+        "build/targets.json": "fce4ae16c67db380d05a17709937b3a68863cc9297007491b540c306cf22e739",
         "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
       },
       "flags": [
@@ -93,12 +93,82 @@
         },
         {
           "rva": "0x198470",
-          "status": "different",
+          "status": "exact",
           "size": 7,
           "compiled": 7,
-          "first_difference": 0,
-          "differing_positions": 6,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "reset@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x2dfbb0",
+          "status": "exact",
+          "size": 5,
+          "compiled": 5,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "unitValue@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x999ec0",
+          "status": "exact",
+          "size": 5,
+          "compiled": 5,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "slot6@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x8d4e70",
+          "status": "exact",
+          "size": 3,
+          "compiled": 3,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "slot7@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x25a1f0",
+          "status": "exact",
+          "size": 5,
+          "compiled": 5,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "setFirst@SubAction",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x198490",
+          "status": "exact",
+          "size": 5,
+          "compiled": 5,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "setSecond@SubAction",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x198480",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getFirst@SubAction",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x1984a0",
+          "status": "exact",
+          "size": 4,
+          "compiled": 4,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "getSecond@SubAction",
           "source": "src/bonfire.cpp"
         },
         {
@@ -142,10 +212,10 @@
       "sha256": "2668ee09666c0a6105c16dd3d65ed28f8fcf0400534b38e5f534da47d06d212c",
       "arch": "x64",
       "inputs": {
-        "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
+        "src/bonfire.cpp": "30203828b48ce61bb095d91f77fdda62faa8a2431294125301ea5e6c62e65578",
         "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
-        "build/targets.json": "8cf6548164401e36c388615c819b650ef985b10ac43f5c5e45173f7b153842cb",
+        "build/targets.json": "fce4ae16c67db380d05a17709937b3a68863cc9297007491b540c306cf22e739",
         "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
       },
       "flags": [
@@ -221,12 +291,62 @@
         },
         {
           "rva": "0x140320",
-          "status": "different",
+          "status": "exact",
           "size": 7,
           "compiled": 7,
-          "first_difference": 0,
-          "differing_positions": 6,
+          "first_difference": null,
+          "differing_positions": 0,
           "symbol": "reset@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x13fbe0",
+          "status": "relocations",
+          "size": 9,
+          "compiled": 9,
+          "first_difference": null,
+          "differing_positions": null,
+          "symbol": "unitValue@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x13ff60",
+          "status": "exact",
+          "size": 3,
+          "compiled": 3,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "slot6@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x13ff30",
+          "status": "exact",
+          "size": 3,
+          "compiled": 3,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "slot7@KindleController",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x140340",
+          "status": "exact",
+          "size": 5,
+          "compiled": 5,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "setFirst@SubAction",
+          "source": "src/bonfire.cpp"
+        },
+        {
+          "rva": "0x140330",
+          "status": "exact",
+          "size": 5,
+          "compiled": 5,
+          "first_difference": null,
+          "differing_positions": 0,
+          "symbol": "setSecond@SubAction",
           "source": "src/bonfire.cpp"
         }
       ],
