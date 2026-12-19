@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "target": "network-test-ps3",
+  "app_version": "01.00",
+  "system_version": "04.4000",
+  "title_id": "NPJB90625",
+  "version": "01.00",
+  "format": "SCE / ELF64",
+  "architecture": "PowerPC64",
+  "byte_order": "big",
+  "files": {
+    "PARAM.SFO": {
+      "bytes": 1040,
+      "sha256": "5a385c3b96fa76db1bf94cd4b83047b20b0211436d511254ac54472ab0c73139"
+    },
+    "USRDIR/EBOOT.BIN": {
+      "bytes": 28026752,
+      "sha256": "7a28e1c824e13f1fea03a1134aca794e641932bea6239d7930455089b23a63d6"
+    },
+    "USRDIR/GameData.bhd": {
+      "bytes": 194035,
+      "sha256": "6a98d2bbe499eceae9a1a693a9e01dce3a039e68cfc8ae2e809aba1a05184529"
+    },
+    "USRDIR/GameData.bdt": {
+      "bytes": 986598676,
+      "sha256": "968ad7673804f0377e8ce657ec17ff9df2f9adb5f027f5e4b30d460837fa9184"
+    },
+    "USRDIR/regulation.bnd.dcx": {
+      "bytes": 474453,
+      "sha256": "a2067d972a9a6edd8002fc17fe7eace7a647092dd22ae5fedcc80f6b357e99d3"
+    }
+  },
+  "inventory": {
+    "archive_entries": 3706,
+    "unique_paths": 3442,
+    "repeated_paths": 221,
+    "esd_entries": 634,
+    "esd_paths": 633,
+    "menu_entries": 1062,
+    "menu_paths": 799,
+    "regulation_entries": 231,
+    "unit_test_rows": 14
+  },
+  "bonfire": {
+    "layout_pairs": [
+      [
+        3010006,
+        3010020
+      ],
+      [
+        3010005,
+        3010019
+      ],
+      [
+        3010004,
+        3010018
+      ],
+      [
+        3010003,
+        3010017
+      ],
+      [
+        3010002,
+        3010016
+      ]
+    ],
+    "layout_records": 434
+  },
+  "smithbox": {
+    "item_ids": [
+      50640000,
+      50650000
+    ],
+    "item_rows": 1254,
+    "item_size": 88,
+    "same_tail_rows": 26,
+    "type_id": 9000,
+    "usage_id": 2700,
+    "type_byte_at_0x18": 1,
+    "type_3000_rows": 20,
+    "usage_3000_rows": 0,
+    "acquisition_hits_within_group": [
+      50970000
+    ],
+    "english_names_within_group": [
+      50970000
+    ],
+    "lot_rows": 306,
+    "lot_0x10_item_ids": 240,
+    "control_id": 50970000,
+    "control_lots_at_0x10": [
+      110235820
+    ]
+  }
+}
