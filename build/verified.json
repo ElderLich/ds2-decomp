@@ -2,7 +2,7 @@
   "asOf": "2026-12-19",
   "inputs": {
     "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
-    "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
+    "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
     "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
     "build/targets.json": "8cf6548164401e36c388615c819b650ef985b10ac43f5c5e45173f7b153842cb",
     "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
@@ -14,7 +14,7 @@
       "arch": "x86",
       "inputs": {
         "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
-        "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
+        "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
         "build/targets.json": "8cf6548164401e36c388615c819b650ef985b10ac43f5c5e45173f7b153842cb",
         "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
@@ -143,7 +143,7 @@
       "arch": "x64",
       "inputs": {
         "src/bonfire.cpp": "ab69b8a8837e35b720499532214302121b3fb3e759be762c5a1989d351730bf2",
-        "src/choices.cpp": "49a4332f2d37e0cbfb4ce7e89dfa69988b0592c31dcbcd038d8e5de44ac33e56",
+        "src/choices.cpp": "221b883647a32380e447b79696c524a594a3dee06fcbd10f6e7214ad3828bab9",
         "tools/match.py": "e077307819e43a4b7d256b10991520732521630c8e508e322423b92fb3f5c9c4",
         "build/targets.json": "8cf6548164401e36c388615c819b650ef985b10ac43f5c5e45173f7b153842cb",
         "build/boundaries.json": "157175d19df5ac7989e976e3eb86b89373f5c56d278d5a8791b9e17bd83299a5"
