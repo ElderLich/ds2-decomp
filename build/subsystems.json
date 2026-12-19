@@ -1,0 +1,1656 @@
+[
+  {
+    "id": "startup",
+    "label": "Application startup",
+    "original": [
+      {
+        "rva": "0x1f9a30",
+        "owner": "GameManagerImp",
+        "evidence": "References RTTI table 0xd5a414 at 0x1f9a7b.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1fbcd0",
+        "owner": "GameManagerImp",
+        "evidence": "RTTI table 0xd5a414, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b7af0",
+        "owner": "KatanaMainApp",
+        "evidence": "References RTTI table 0xd64e84 at 0x2b7b30.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b7b40",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0xd64e84, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b7b60",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0xd64e84, slot 7.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b7ba0",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0xd64e84, slot 12.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b7f00",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0xd64e84, slot 6.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b8490",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0xd64e84, slot 18.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2cf180",
+        "owner": "ModelTestScene",
+        "evidence": "RTTI table 0xd68ea4, slot 3.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2cf1c0",
+        "owner": "ModelTestScene",
+        "evidence": "RTTI table 0xd68ea4, slot 6.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2cf260",
+        "owner": "ModelTestScene",
+        "evidence": "RTTI table 0xd68ea4, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2cf3d0",
+        "owner": "ModelTestScene",
+        "evidence": "References RTTI table 0xd68ea4 at 0x2cf3d9.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2cffa0",
+        "owner": "ModelTestSceneImpl",
+        "evidence": "References RTTI table 0xd69054 at 0x2cffad.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x1c03c0",
+        "owner": "GameManagerImp",
+        "evidence": "References RTTI table 0x10c4c68 at 0x1c03f7.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1c1ab0",
+        "owner": "GameManagerImp",
+        "evidence": "RTTI table 0x10c4c68, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2ec180",
+        "owner": "KatanaMainApp",
+        "evidence": "References RTTI table 0x10db028 at 0x2ec18e.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2ee6d0",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0x10db028, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2ee6e0",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0x10db028, slot 8.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2eed00",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0x10db028, slot 21.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2efa90",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0x10db028, slot 15.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x30bc10",
+        "owner": "ModelTestScene",
+        "evidence": "References RTTI table 0x10dec78 at 0x30bc31.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x30bd70",
+        "owner": "ModelTestScene",
+        "evidence": "RTTI table 0x10dec78, slot 6.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x30bf10",
+        "owner": "ModelTestScene",
+        "evidence": "RTTI table 0x10dec78, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x30c1c0",
+        "owner": "ModelTestSceneImpl",
+        "evidence": "References RTTI table 0x10ded80 at 0x30c1ca.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "menus",
+    "label": "Menus",
+    "original": [
+      {
+        "rva": "0x131e0",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 33.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x220d0",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "RTTI table 0xd54fd4, slot 37.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x25f50",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 34.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xc80d0",
+        "owner": "FexCommandSelectDialog",
+        "evidence": "The dialog passes a pair of row fields to this helper at 0xc9aed.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xc8c50",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "RTTI table 0xd54fd4, slot 35.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xc9900",
+        "owner": "FexCommandSelectDialog",
+        "evidence": "Dialog slot 40 forwards to the row presentation helper at 0xc9f40.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xc9f50",
+        "owner": "FexCommandSelectDialog@FrontendEx",
+        "evidence": "RTTI table 0xd4eb8c, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xca010",
+        "owner": "FexCommandSelectDialog@FrontendEx",
+        "evidence": "RTTI table 0xd4eb8c, slot 25.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd3250",
+        "owner": "Choices",
+        "evidence": "Opening list calls the row retention setter at 0x146a07.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0xd3270",
+        "owner": "Choices",
+        "evidence": "Secondary flag setter called at 0x12bdd7.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0xd3290",
+        "owner": "Choices",
+        "evidence": "Pair setter called at 0x146653.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0xd4200",
+        "owner": "Choices",
+        "evidence": "Opening list invokes row filtering at 0x146a31.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0xe9f90",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 35.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xed1f0",
+        "owner": "FeGroupTestBonfireLevelUpIconHelp",
+        "evidence": "RTTI table 0xd54ac4, slot 35.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x12b4b0",
+        "owner": "FeGroupNpcMenuReinforce",
+        "evidence": "References RTTI table 0xd538d4 at 0x12b586.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x12b630",
+        "owner": "FeGroupNpcMenuReinforce",
+        "evidence": "Mode 1 selects the weapon wrapper at 0x144d15.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x12b690",
+        "owner": "FeGroupNpcMenuReinforce",
+        "evidence": "Mode 2 selects the armor wrapper at 0x144d2d.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13ebc0",
+        "owner": "FeGroupTestBonfireLevelUpIconHelp",
+        "evidence": "References RTTI table 0xd54ac4 at 0x13ec71.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1419e0",
+        "owner": "FeGroupTestBonfireSpellbookComponent",
+        "evidence": "References RTTI table 0xd54c54 at 0x141b78.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x142220",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "References RTTI table 0xd54ecc at 0x142263.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1425e0",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x142780",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 41.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x143e60",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "References RTTI table 0xd54fd4 at 0x143e9d.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1444c0",
+        "owner": "FeGroupTestBonfireTransitionTop",
+        "evidence": "References RTTI table 0xd550ac at 0x144538.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x144660",
+        "owner": "FeOperatorTestBonfire",
+        "evidence": "References RTTI table 0xd5522c at 0x144667.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x144680",
+        "owner": "FeOperatorTestBonfire",
+        "evidence": "RTTI table 0xd5522c, slot 5.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x144970",
+        "owner": "FeSceneTestBonfire",
+        "evidence": "References RTTI table 0xd5528c at 0x144980.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x144aa0",
+        "owner": "FeOperatorTestBonfire",
+        "evidence": "RTTI table 0xd5522c, slot 4.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x144b00",
+        "owner": "FeSceneTestBonfire",
+        "evidence": "RTTI table 0xd5528c, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x144b30",
+        "owner": "FeSceneTestBonfire",
+        "evidence": "RTTI table 0xd5528c, slot 3.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x144cf0",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "Group factory slot 1 calls the mode selector at 0x144e0f.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x144de0",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "RTTI table 0xd55324, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1451b0",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "Creates a dynamic group job for mode 1 at 0x1451db.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x1451f0",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "Creates a dynamic group job for mode 2 at 0x14521b.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x145230",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "Creates a dynamic group job for mode 3 at 0x14525b.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x145ee0",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "References RTTI table 0xd55338 at 0x145f60.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1466d0",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "Opening menu checks both Smithbox items at 0x146722 and 0x146739.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x24b2e0",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "RTTI table 0xd54fd4, slot 36.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x399480",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0xd54ecc, slot 37.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x1ba00",
+        "owner": "FexCommandSelectDialog@FrontendEx",
+        "evidence": "RTTI table 0x10ae118, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1c000",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "RTTI table 0x10ba868, slot 37.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1c010",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "RTTI table 0x10ba868, slot 34.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1c020",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "RTTI table 0x10ba868, slot 33.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1c030",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "RTTI table 0x10ba868, slot 35.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1c060",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "RTTI table 0x10ba868, slot 36.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1cc70",
+        "owner": "FexCommandSelectDialog",
+        "evidence": "The dialog passes a pair of row fields to this helper at 0x1d3d8.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1cd60",
+        "owner": "FexCommandSelectDialog@FrontendEx",
+        "evidence": "RTTI table 0x10ae118, slot 25.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1d180",
+        "owner": "FexCommandSelectDialog",
+        "evidence": "Dialog slot 40 forwards to the row presentation helper at 0x1c170.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b670",
+        "owner": "Choices",
+        "evidence": "Opening list invokes row filtering at 0xd731f.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x2baf0",
+        "owner": "Choices",
+        "evidence": "Secondary flag setter called at 0xabeaf.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x2c680",
+        "owner": "Choices",
+        "evidence": "Opening list calls the row retention setter at 0xd72e7.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x4c700",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 37.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4c710",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 34.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4c720",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 33.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4c730",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 35.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4c750",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 36.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x514b0",
+        "owner": "FeGroupTestBonfireLevelUpIconHelp",
+        "evidence": "RTTI table 0x10b9c28, slot 37.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x514c0",
+        "owner": "FeGroupTestBonfireLevelUpIconHelp",
+        "evidence": "RTTI table 0x10b9c28, slot 34.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x514d0",
+        "owner": "FeGroupTestBonfireLevelUpIconHelp",
+        "evidence": "RTTI table 0x10b9c28, slot 33.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x514e0",
+        "owner": "FeGroupTestBonfireLevelUpIconHelp",
+        "evidence": "RTTI table 0x10b9c28, slot 35.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x51500",
+        "owner": "FeGroupTestBonfireLevelUpIconHelp",
+        "evidence": "RTTI table 0x10b9c28, slot 36.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xaacc0",
+        "owner": "FeGroupNpcMenuReinforce",
+        "evidence": "References RTTI table 0x10b73c8 at 0xaad87.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xacde0",
+        "owner": "FeGroupNpcMenuReinforce",
+        "evidence": "Mode 2 selects the armor wrapper at 0xd8851.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xace70",
+        "owner": "FeGroupNpcMenuReinforce",
+        "evidence": "Mode 1 selects the weapon wrapper at 0xd8865.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xc7a80",
+        "owner": "FeGroupTestBonfireLevelUpIconHelp",
+        "evidence": "References RTTI table 0x10b9c28 at 0xc7b4c.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xce8c0",
+        "owner": "FeGroupTestBonfireSpellbookComponent",
+        "evidence": "References RTTI table 0x10b9fd8 at 0xcea40.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd1650",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "References RTTI table 0x10ba4b8 at 0xd165c.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd1900",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 41.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd2090",
+        "owner": "FeGroupTestBonfireTop",
+        "evidence": "RTTI table 0x10ba4b8, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd3360",
+        "owner": "FeGroupTestBonfireTransitionList",
+        "evidence": "References RTTI table 0x10ba868 at 0xd3423.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd34b0",
+        "owner": "FeGroupTestBonfireTransitionTop",
+        "evidence": "References RTTI table 0x10baa18 at 0xd361f.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd5a30",
+        "owner": "FeOperatorTestBonfire",
+        "evidence": "References RTTI table 0x10babc8 at 0xd5a34.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd5a80",
+        "owner": "FeSceneTestBonfire",
+        "evidence": "References RTTI table 0x10bac28 at 0xd5a99.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd5d30",
+        "owner": "FeOperatorTestBonfire",
+        "evidence": "RTTI table 0x10babc8, slot 5.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd5d70",
+        "owner": "FeOperatorTestBonfire",
+        "evidence": "RTTI table 0x10babc8, slot 4.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd5f30",
+        "owner": "FeSceneTestBonfire",
+        "evidence": "RTTI table 0x10bac28, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd5f70",
+        "owner": "FeSceneTestBonfire",
+        "evidence": "RTTI table 0x10bac28, slot 3.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd6a00",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "References RTTI table 0x10bacc0 at 0xd6a61.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd6dc0",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "Opening menu checks both Smithbox items at 0xd6e1c and 0xd6e29.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0xd73b0",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "RTTI table 0x10bace8, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xd87c0",
+        "owner": "FeTestBonfireWarehouse",
+        "evidence": "Group factory slot 1 calls the mode selector at 0xd73f1.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "events",
+    "label": "Events",
+    "original": [
+      {
+        "rva": "0x196e30",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 4.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x197820",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 3.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1978b0",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "References RTTI table 0xd57754 at 0x1978b8.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1978d0",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1978f0",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 9.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x197910",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 10.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x197960",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 0.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x198410",
+        "owner": "ChrEventSubActionCtrl",
+        "evidence": "References RTTI table 0xd57914 at 0x198412.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x198460",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 5.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x198470",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 8.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x198480",
+        "owner": "ChrEventSubActionCtrl",
+        "evidence": "Door slot 10 reads the first flag at 0x1970e9.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x198490",
+        "owner": "ChrEventSubActionCtrl",
+        "evidence": "Door slot 9 sets the second flag at 0x1970be.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x1984a0",
+        "owner": "ChrEventSubActionCtrl",
+        "evidence": "Door slot 10 reads the second flag at 0x1970d6.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x1c9890",
+        "owner": "EventBonfireManager",
+        "evidence": "References RTTI table 0xd59578 at 0x1c98bd.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1ccd80",
+        "owner": "EventBossBattleManager",
+        "evidence": "References RTTI table 0xd59584 at 0x1ccd8c.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x25a1f0",
+        "owner": "ChrEventSubActionCtrl",
+        "evidence": "Kindle slot 10 sets the first flag at 0x197934.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x2dfbb0",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3e98e0",
+        "owner": "EventEzStateCtrl",
+        "evidence": "References RTTI table 0xd74484 at 0x3e98ef.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3ed210",
+        "owner": "EventEzStateCtrl",
+        "evidence": "RTTI table 0xd74484, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3f9180",
+        "owner": "EventEzStateObjCtrl",
+        "evidence": "References RTTI table 0xd744fc at 0x3f919d.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3f9230",
+        "owner": "EventEzStateObjCtrl",
+        "evidence": "RTTI table 0xd744fc, slot 18.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x8d4e70",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 7.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x999ec0",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0xd57754, slot 6.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x13ee60",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "References RTTI table 0x10bf628 at 0x13ee6e.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13ee90",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 0.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13eed0",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13eee0",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 3.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13eef0",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 9.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13ef00",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 10.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13ef50",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 4.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13fb80",
+        "owner": "ChrEventSubActionCtrl",
+        "evidence": "References RTTI table 0x10bf9a8 at 0x13fb80.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13fbe0",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13ff30",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 7.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x13ff60",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 6.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x140320",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 8.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x140330",
+        "owner": "ChrEventSubActionCtrl",
+        "evidence": "Door slot 9 sets the second flag at 0x13e80e.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x140340",
+        "owner": "ChrEventSubActionCtrl",
+        "evidence": "Kindle slot 10 sets the first flag at 0x13ef27.",
+        "confidence": "medium"
+      },
+      {
+        "rva": "0x140450",
+        "owner": "ChrEventKindleBonfireActionCtrl",
+        "evidence": "RTTI table 0x10bf628, slot 5.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x17daa0",
+        "owner": "EventBonfireManager",
+        "evidence": "References RTTI table 0x10c2d40 at 0x17daa3.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x180890",
+        "owner": "EventBossBattleManager",
+        "evidence": "References RTTI table 0x10c2e48 at 0x1808a4.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x45ada0",
+        "owner": "EventEzStateCtrl",
+        "evidence": "References RTTI table 0x10ef4f8 at 0x45adae.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x461f20",
+        "owner": "EventEzStateCtrl",
+        "evidence": "RTTI table 0x10ef4f8, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x471920",
+        "owner": "EventEzStateObjCtrl",
+        "evidence": "References RTTI table 0x10efda8 at 0x47192e.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4739e0",
+        "owner": "EventEzStateObjCtrl",
+        "evidence": "RTTI table 0x10efda8, slot 18.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "cutscenes",
+    "label": "Cutscenes",
+    "original": [
+      {
+        "rva": "0x1c29f0",
+        "owner": "DemoTimeLineFade",
+        "evidence": "References RTTI table 0xd5913c at 0x1c2a0d.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1c2ab0",
+        "owner": "DemoTimeLineFade",
+        "evidence": "RTTI table 0xd5913c, slot 5.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x403290",
+        "owner": "DemoManager",
+        "evidence": "References RTTI table 0xd74710 at 0x4032a0.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x406350",
+        "owner": "DemoTimeLineCamera",
+        "evidence": "References RTTI table 0xd747fc at 0x406369.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x408f50",
+        "owner": "DemoTimeLineSkeleton",
+        "evidence": "References RTTI table 0xd748dc at 0x408f8b.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x40a160",
+        "owner": "DemoTimeLineSound",
+        "evidence": "References RTTI table 0xd74914 at 0x40a187.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x174f90",
+        "owner": "DemoTimeLineFade",
+        "evidence": "References RTTI table 0x10c24a8 at 0x174fa6.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x175010",
+        "owner": "DemoTimeLineFade",
+        "evidence": "RTTI table 0x10c24a8, slot 5.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x481070",
+        "owner": "DemoManager",
+        "evidence": "References RTTI table 0x10f0680 at 0x481074.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x485170",
+        "owner": "DemoTimeLineCamera",
+        "evidence": "References RTTI table 0x10f0828 at 0x48517e.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x486ed0",
+        "owner": "DemoTimeLineSkeleton",
+        "evidence": "References RTTI table 0x10f0908 at 0x486ef7.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x488850",
+        "owner": "DemoTimeLineSound",
+        "evidence": "References RTTI table 0x10f0998 at 0x48887b.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "maps",
+    "label": "Maps",
+    "original": [
+      {
+        "rva": "0x2032d0",
+        "owner": "MapObjBonfireComponent",
+        "evidence": "References RTTI table 0xd5a99c at 0x2032e5.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x203350",
+        "owner": "MapObjBonfireComponent",
+        "evidence": "RTTI table 0xd5a99c, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x21f710",
+        "owner": "MapStateActManager",
+        "evidence": "References RTTI table 0xd5d0e4 at 0x21f71e.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3a5970",
+        "owner": "MapWindManager",
+        "evidence": "References RTTI table 0xd72a94 at 0x3a597f.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x1cad10",
+        "owner": "MapObjBonfireComponent",
+        "evidence": "References RTTI table 0x10c5848 at 0x1cad2b.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1cb310",
+        "owner": "MapObjBonfireComponent",
+        "evidence": "RTTI table 0x10c5848, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x1f21c0",
+        "owner": "MapStateActManager",
+        "evidence": "References RTTI table 0x10c9bf8 at 0x1f21c0.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4076f0",
+        "owner": "MapWindManager",
+        "evidence": "References RTTI table 0x10ecf08 at 0x4076f0.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "collision",
+    "label": "Collision",
+    "original": [
+      {
+        "rva": "0x21a730",
+        "owner": "MapPhysicsManager",
+        "evidence": "References RTTI table 0xd5bdf0 at 0x21a738.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x370890",
+        "owner": "MapHitWaterContactListener",
+        "evidence": "References RTTI table 0xd6f8fc at 0x370c6b.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x39c3f0",
+        "owner": "MapHitPhysicsComponent",
+        "evidence": "References RTTI table 0xd72024 at 0x39c409.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x1e9c90",
+        "owner": "MapPhysicsManager",
+        "evidence": "References RTTI table 0x10c7c50 at 0x1e9c90.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3bd510",
+        "owner": "MapHitWaterContactListener",
+        "evidence": "References RTTI table 0x10e7e98 at 0x3bd91d.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3fa0b0",
+        "owner": "MapHitPhysicsComponent",
+        "evidence": "References RTTI table 0x10ebea8 at 0x3fa0c4.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "label": "AI",
+    "original": [
+      {
+        "rva": "0x225db0",
+        "owner": "AiPlayerGameParamCalculator",
+        "evidence": "References RTTI table 0xd5d2bc at 0x225dcc.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2dfbf0",
+        "owner": "AiPlayerGameParamCalculator",
+        "evidence": "RTTI table 0xd5d2bc, slot 8.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e08c0",
+        "owner": "AiPlayerGameParamCalculator",
+        "evidence": "RTTI table 0xd5d2bc, slot 25.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3b9010",
+        "owner": "AiManager",
+        "evidence": "References RTTI table 0xd73014 at 0x3b901e.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x1f99f0",
+        "owner": "AiPlayerGameParamCalculator",
+        "evidence": "References RTTI table 0x10c9f58 at 0x1f9a05.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x31ef90",
+        "owner": "AiPlayerGameParamCalculator",
+        "evidence": "RTTI table 0x10c9f58, slot 8.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x31fb60",
+        "owner": "AiPlayerGameParamCalculator",
+        "evidence": "RTTI table 0x10c9f58, slot 25.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4223f0",
+        "owner": "AiManager",
+        "evidence": "References RTTI table 0x10edb58 at 0x422404.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "animation",
+    "label": "Animation",
+    "original": [
+      {
+        "rva": "0x2c93d0",
+        "owner": "HavokAnimationSampler",
+        "evidence": "References RTTI table 0xd67fb8 at 0x2c93e9.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2c9c10",
+        "owner": "MdlSkeletalAnimationContainer",
+        "evidence": "References RTTI table 0xd6801c at 0x2c9c1a.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2cc920",
+        "owner": "DemoSkeletalAnimationContainer",
+        "evidence": "References RTTI table 0xd680e4 at 0x2cc92d.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2cc940",
+        "owner": "DemoSkeletalAnimationContainer",
+        "evidence": "RTTI table 0xd680e4, slot 4.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x9217e0",
+        "owner": "DemoSkeletalAnimationContainer",
+        "evidence": "RTTI table 0xd680e4, slot 3.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x304030",
+        "owner": "HavokAnimationSampler",
+        "evidence": "References RTTI table 0x10de3f8 at 0x304052.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3055d0",
+        "owner": "MdlSkeletalAnimationContainer",
+        "evidence": "References RTTI table 0x10de578 at 0x3055ee.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x308a80",
+        "owner": "DemoSkeletalAnimationContainer",
+        "evidence": "References RTTI table 0x10de6e8 at 0x308a80.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "characters",
+    "label": "Character management",
+    "original": [
+      {
+        "rva": "0x1b9a90",
+        "owner": "ChrTextureManager",
+        "evidence": "References RTTI table 0xd58ec8 at 0x1b9a9d.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2f3e10",
+        "owner": "CharacterRigidBody",
+        "evidence": "References RTTI table 0xd6a3f4 at 0x2f3e18.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x30e250",
+        "owner": "CharacterManager",
+        "evidence": "RTTI table 0xd6ac34, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x312d00",
+        "owner": "CharacterManager",
+        "evidence": "References RTTI table 0xd6ac34 at 0x312d0c.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x16aae0",
+        "owner": "ChrTextureManager",
+        "evidence": "References RTTI table 0x10c2058 at 0x16aae0.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x333a10",
+        "owner": "CharacterRigidBody",
+        "evidence": "References RTTI table 0x10e0798 at 0x333a24.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x3546c0",
+        "owner": "CharacterManager",
+        "evidence": "References RTTI table 0x10e16d8 at 0x3546d0.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x359e80",
+        "owner": "CharacterManager",
+        "evidence": "RTTI table 0x10e16d8, slot 2.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "rendering",
+    "label": "Rendering",
+    "original": [
+      {
+        "rva": "0x42a110",
+        "owner": "KatanaDrawCommandRunner",
+        "evidence": "References RTTI table 0xd781c8 at 0x42a125.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x42f7d0",
+        "owner": "KatanaDrawScene",
+        "evidence": "References RTTI table 0xd78714 at 0x42f7db.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x430b40",
+        "owner": "KatanaDrawSystem",
+        "evidence": "References RTTI table 0xd78974 at 0x430b56.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4337f0",
+        "owner": "KatanaDrawSystem",
+        "evidence": "RTTI table 0xd78974, slot 1.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x4a6b50",
+        "owner": "KatanaDrawCommandRunner",
+        "evidence": "References RTTI table 0x10f5040 at 0x4a6b5e.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4abb60",
+        "owner": "KatanaDrawScene",
+        "evidence": "References RTTI table 0x10f53d8 at 0x4abb7f.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4b06d0",
+        "owner": "KatanaDrawSystem",
+        "evidence": "References RTTI table 0x10f5428 at 0x4b06e4.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x4b37b0",
+        "owner": "KatanaDrawSystem",
+        "evidence": "RTTI table 0x10f5428, slot 1.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sound",
+    "label": "Sound",
+    "original": [
+      {
+        "rva": "0x2b60e0",
+        "owner": "AppSoundManager",
+        "evidence": "References RTTI table 0xd6467c at 0x2b60fd.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b61c0",
+        "owner": "AppSoundManager",
+        "evidence": "RTTI table 0xd6467c, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x400560",
+        "owner": "EventSoundManager",
+        "evidence": "References RTTI table 0xd74704 at 0x40056c.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x2e9000",
+        "owner": "AppSoundManager",
+        "evidence": "References RTTI table 0x10da628 at 0x2e900e.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e91e0",
+        "owner": "AppSoundManager",
+        "evidence": "RTTI table 0x10da628, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x47c8f0",
+        "owner": "EventSoundManager",
+        "evidence": "References RTTI table 0x10f0658 at 0x47c901.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "resources",
+    "label": "Resource management",
+    "original": [
+      {
+        "rva": "0x2ad720",
+        "owner": "AppResourceManagerBase",
+        "evidence": "References RTTI table 0xd63acc at 0x2ad751.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2ae890",
+        "owner": "AppResourceMemoryWatchDog",
+        "evidence": "References RTTI table 0xd63c00 at 0x2ae892.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x40f300",
+        "owner": "AppResourceManager",
+        "evidence": "References RTTI table 0xd77828 at 0x40f319.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x2dcfc0",
+        "owner": "AppResourceManagerBase",
+        "evidence": "References RTTI table 0x10d8cc8 at 0x2dd018.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2de840",
+        "owner": "AppResourceMemoryWatchDog",
+        "evidence": "References RTTI table 0x10d9360 at 0x2de840.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x48f760",
+        "owner": "AppResourceManager",
+        "evidence": "References RTTI table 0x10f4220 at 0x48f76e.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "saves",
+    "label": "Save systems",
+    "original": [
+      {
+        "rva": "0x2b23e0",
+        "owner": "SaveDataGame",
+        "evidence": "RTTI table 0xd64474, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b23f0",
+        "owner": "SaveDataShopLineup",
+        "evidence": "RTTI table 0xd644b0, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b2400",
+        "owner": "SaveDataEnemy",
+        "evidence": "RTTI table 0xd644ec, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b2410",
+        "owner": "SaveDataGenerator",
+        "evidence": "RTTI table 0xd64500, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b2420",
+        "owner": "SaveDataEvent",
+        "evidence": "RTTI table 0xd64514, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b2430",
+        "owner": "SaveDataItemInventory2",
+        "evidence": "RTTI table 0xd64528, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b2470",
+        "owner": "SaveDataItemPack",
+        "evidence": "RTTI table 0xd6453c, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b2480",
+        "owner": "SaveDataGetObjItem",
+        "evidence": "RTTI table 0xd64550, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b2ed0",
+        "owner": "SaveDataLoadInfo",
+        "evidence": "RTTI table 0xd6449c, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b2f70",
+        "owner": "SaveDataNetwork",
+        "evidence": "RTTI table 0xd644c4, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b30f0",
+        "owner": "SaveDataObj",
+        "evidence": "RTTI table 0xd644d8, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b3410",
+        "owner": "SaveDataOption",
+        "evidence": "RTTI table 0xd64488, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b34a0",
+        "owner": "SaveDataPlayer",
+        "evidence": "RTTI table 0xd64460, slot 1.",
+        "confidence": "high"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x2e46e0",
+        "owner": "SaveDataEnemy",
+        "evidence": "RTTI table 0x10da3a0, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e46f0",
+        "owner": "SaveDataEvent",
+        "evidence": "RTTI table 0x10da3f0, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e4700",
+        "owner": "SaveDataGame",
+        "evidence": "RTTI table 0x10da288, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e4710",
+        "owner": "SaveDataGenerator",
+        "evidence": "RTTI table 0x10da3c8, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e4720",
+        "owner": "SaveDataGetObjItem",
+        "evidence": "RTTI table 0x10da468, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e4730",
+        "owner": "SaveDataItemInventory2",
+        "evidence": "RTTI table 0x10da418, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e4740",
+        "owner": "SaveDataItemPack",
+        "evidence": "RTTI table 0x10da440, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e4750",
+        "owner": "SaveDataShopLineup",
+        "evidence": "RTTI table 0x10da328, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e5560",
+        "owner": "SaveDataLoadInfo",
+        "evidence": "RTTI table 0x10da2d8, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e5700",
+        "owner": "SaveDataNetwork",
+        "evidence": "RTTI table 0x10da350, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e5880",
+        "owner": "SaveDataObj",
+        "evidence": "RTTI table 0x10da378, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e5c20",
+        "owner": "SaveDataOption",
+        "evidence": "RTTI table 0x10da2b0, slot 1.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2e5cc0",
+        "owner": "SaveDataPlayer",
+        "evidence": "RTTI table 0x10da260, slot 1.",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "debug",
+    "label": "Debug functionality",
+    "original": [
+      {
+        "rva": "0xba9d0",
+        "owner": "AppDebugManager",
+        "evidence": "References RTTI table 0xd4d64c at 0xba9d8.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xba9f0",
+        "owner": "AppDebugManager",
+        "evidence": "RTTI table 0xd4d64c, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2b7f90",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0xd64e84, slot 26.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x912950",
+        "owner": "DebugManager",
+        "evidence": "References RTTI table 0xde5018 at 0x912955.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x9129a0",
+        "owner": "DebugManager",
+        "evidence": "RTTI table 0xde5018, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x953c60",
+        "owner": "DebugManager",
+        "evidence": "Base slot 2 calls the shader setup helper at 0x9129a3.",
+        "confidence": "medium"
+      }
+    ],
+    "scholar": [
+      {
+        "rva": "0x9e50",
+        "owner": "AppDebugManager",
+        "evidence": "References RTTI table 0x10acb38 at 0x9e5e.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x9ed0",
+        "owner": "AppDebugManager",
+        "evidence": "RTTI table 0x10acb38, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0x2ec260",
+        "owner": "KatanaMainApp",
+        "evidence": "RTTI table 0x10db028, slot 31.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xaf4830",
+        "owner": "DebugManager",
+        "evidence": "References RTTI table 0x11d5b20 at 0xaf4836.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xaf48f0",
+        "owner": "DebugManager",
+        "evidence": "RTTI table 0x11d5b20, slot 2.",
+        "confidence": "high"
+      },
+      {
+        "rva": "0xb4f820",
+        "owner": "DebugManager",
+        "evidence": "Base slot 2 calls the shader setup helper at 0xaf48f8.",
+        "confidence": "medium"
+      }
+    ]
+  }
+]
