@@ -26,7 +26,9 @@ $targets = Get-Content -Raw build/targets.json | ConvertFrom-Json
 (Get-FileHash -LiteralPath $env:DS2_SCHOLAR -Algorithm SHA256).Hash -eq $targets.scholar.sha256
 ~~~
 
-A false result identifies a different image. Keep the existing fingerprints intact. Install Visual C++ build tools for x86 and x64 on Windows. The current [record](build/verified.json) identifies the compiler driver, front end and back end by hash. The matcher uses `vswhere` or `cl.exe` on PATH. Set `DS2_CL_X86` and `DS2_CL_X64` to specific compiler paths or pass `--cl`. A different toolchain can change the results. Reproduce the baseline before editing.
+A false result identifies a different image. Keep the existing fingerprints intact. The original uses VS 2010 SP1 x86. Scholar uses MSVC 19.52.37032.0 x64. Set `DS2_CL_X86` and `DS2_CL_X64` to specific compiler paths or pass `--cl`. Otherwise the matcher searches via `vswhere` and PATH. Reproduce the baseline before editing.
+
+The [verification record](build/verified.json) identifies the compiler driver, front end and back end by hash. Local experiments may use other builds. Generating public results requires the exact toolchain identity for that edition in `build/targets.json`. Treat a toolchain change as a reviewed experiment. Keep source fixed, document the before and after results and check every prior match.
 
 ~~~powershell
 python -B tools/match.py original --image $env:DS2_ORIGINAL

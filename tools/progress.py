@@ -51,6 +51,9 @@ def generate(record):
         spec, index = manifest(key)
         report = record['reports'][key]
         validate_report(report, key, spec, index)
+        identity = {field: report[field] for field in ('compiler_version', 'compiler_sha256',
+                                                       'frontend_sha256', 'backend_sha256')}
+        require(identity == spec['toolchain'], 'unreviewed compiler for ' + key)
         assignments = [(u['source'], r) for u in spec['units'] for r in u['functions']]
         entries = []
         for (src, row), result in zip(assignments, report['rows'], strict=True):

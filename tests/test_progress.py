@@ -12,6 +12,14 @@ from progress import RECORD, generate, classify
 
 
 class ProgressTests(unittest.TestCase):
+    def test_compiler_identity_is_bound_to_each_edition(self):
+        for key in history.EDITIONS:
+            record = json.loads(RECORD.read_bytes())
+            report = record['reports'][key]
+            report['backend_sha256'] = '0' * 64
+            with self.assertRaisesRegex(ValueError, 'unreviewed compiler for ' + key):
+                generate(record)
+
     def test_inventory_and_coverage(self):
         record = json.loads(RECORD.read_bytes())
         payload = json.loads(generate(record).removeprefix('window.LEDGER=').removesuffix(';\n'))

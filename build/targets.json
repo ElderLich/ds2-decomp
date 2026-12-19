@@ -8,6 +8,12 @@
     "index_sha256": "c441326fa7678c45ba1dc1b2e23a4eede365f23b485c40cfca8827d511badb30",
     "linker": "10.0",
     "program": "March archive · 2014-03-06",
+    "toolchain": {
+      "compiler_version": "16.0.40219.1",
+      "compiler_sha256": "e4208d3e6a09087ad673cb061559f6f16259218fe9d88f6617fdf33f28c594fb",
+      "frontend_sha256": "eecb4feb92ce9238cc228fdc395b86d0e6cb86cea93cae72f99010a89a0e1e94",
+      "backend_sha256": "1de3fbe45436937e9a07c097f5d542bd89ae8ddab006efb3e7d3eebabe2f63c3"
+    },
     "units": [
       {
         "source": "src/bonfire.cpp",
@@ -425,6 +431,12 @@
     "index_sha256": "c3ae18f2488b69546ab09648f63e1ab54f276bff1c57b79ea373d3038b03ad3c",
     "linker": "11.0",
     "program": "File version 1.0.3.0",
+    "toolchain": {
+      "compiler_version": "19.52.37032.0",
+      "compiler_sha256": "d8c46a127d398eba987caecda686ec54f8563774535d364a784aaffac7daadee",
+      "frontend_sha256": "b81dee743af12f5447d091b132a15613e3ab28aeae69b3c16c708101a7926691",
+      "backend_sha256": "edec5bd39cd78cf31137e7a387f94753dc69b5a1ed5a16725a61aa1bfbe67580"
+    },
     "units": [
       {
         "source": "src/bonfire.cpp",
