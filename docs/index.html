@@ -1,56 +1,149 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dark Souls II · Decompilation project</title>
-<meta name="description" content="An independent, function-by-function comparison of compiled C++ against two Windows editions of Dark Souls II.">
-<meta name="theme-color" content="#111313">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
-<script defer src="data.js"></script><script defer src="ledger.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dark Souls II · Decompilation ledger</title>
+  <meta name="description" content="Compare the original and Scholar Windows editions of Dark Souls II. Search function addresses and follow byte-for-byte progress.">
+  <meta name="theme-color" content="#101616">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="ledger.js"></script>
 </head>
-<body>
-<header><nav class="wrap"><a class="brand" href="#overview"><img src="mark.svg" width="31" height="38" alt=""> DS2 <span>/</span> DECOMP</a>
-<div class="links"><a href="#functions">Functions</a><a href="#method">Method</a><a href="#contribute">Contribute</a><a class="gh" href="https://github.com/ElderLich/ds2-decomp">GitHub ↗</a></div></nav></header>
-<main id="overview">
-<section class="hero"><div class="wrap top">
-<div class="intro">
-<p class="eyebrow"><span class="star">✦</span> Independent preservation project</p>
-<h1>Dark Souls <i>II</i></h1>
-<p class="subhead">Decompilation ledger</p>
-<p class="lede">A function counts when the C++ compiles to the exact bytes at its original address. Explore the two PC builds and see what still needs work.</p>
-<div id="switch" class="tabs" role="group" aria-label="Game edition"><button data-key="original" aria-pressed="true">Original <em>x86</em></button><button data-key="scholar" aria-pressed="false">Scholar <em>x64</em></button></div>
-<p class="kicker" id="version"></p></div>
-<div class="visual">
-<svg id="map" viewBox="0 0 450 450" role="img" aria-label="Radial address map of 96 regions of the code section"></svg>
-<div class="dial"><span class="kicker" id="dialTitle">Exact matches</span><strong id="dialValue"></strong><small id="dialUnit"></small></div>
-<p class="legend"><span></span> Candidate bytes by address <b>·</b> select a sector</p>
-</div>
-</div></section>
+<body id="overview">
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#overview"><img src="mark.svg" width="28" height="34" alt=""> DS2 <span>/</span> DECOMP</a>
+    <div class="links">
+      <a href="#functions">Functions</a>
+      <a href="#compare">Compare</a>
+      <a href="#history">History</a>
+      <a href="#method">Method</a>
+      <a class="gh" href="https://github.com/ElderLich/ds2-decomp">GitHub ↗</a>
+    </div>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap top">
+    <div class="intro">
+      <p class="eyebrow">Independent preservation project</p>
+      <h1>Dark Souls <i>II</i></h1>
+      <p class="subhead">Decompilation ledger</p>
+      <p class="lede">We write C++ for individual functions and compare the compiled code with two Windows editions. Every byte must match.</p>
+      <div class="tabs" role="group" aria-label="Game edition">
+        <button data-key="original" aria-pressed="true">Original <em>x86</em></button>
+        <button data-key="scholar" aria-pressed="false">Scholar <em>x64</em></button>
+      </div>
+      <p class="kicker" id="version"></p>
+    </div>
+    <div class="visual">
+      <svg id="map" viewBox="0 0 450 450" role="img" aria-label="Candidate bytes grouped by starting address. Use the sector filter below to select a region."></svg>
+      <div class="dial">
+        <span class="kicker" id="dialTitle">Exact matches</span>
+        <strong id="dialValue"></strong>
+        <small id="dialUnit"></small>
+      </div>
+      <p class="legend"><span></span> Address map <b>·</b> select a sector to explore</p>
+    </div>
+  </div>
+</section>
 <div class="wrap">
-<section class="stats" aria-label="Verification progress" aria-live="polite">
-<article><label>Functions matched</label><p><strong id="matches"></strong> <span id="candidateCount"></span></p><small id="rate"></small></article>
-<article><label>Bytes verified</label><p><strong id="bytes"></strong> <span id="candidateBytes"></span></p><small id="byteRate"></small></article>
-<article><label>Under study</label><p><strong id="tracked"></strong> <span>functions</span></p><small id="outcome"></small></article>
-<article><label>Last comparison</label><p class="date" id="date"></p><small id="linker"></small></article>
-</section>
-<p class="hint">The inventory is provisional. Its estimates include unreviewed code and may change as function boundaries improve. <a href="#scope">See scope ↓</a></p>
-<section id="functions">
-<div class="line"><h2>Function register</h2><div class="tabs small" role="group" aria-label="Register view"><button data-show="tracked" aria-pressed="true">Tracked</button><button data-show="all" aria-pressed="false">Inventory</button></div></div>
-<div class="filters"><input type="search" id="q" aria-label="Search functions" placeholder="Search a name, VA or RVA"><select id="state" aria-label="Status"><option value="">All statuses</option><option value="exact">Byte match</option><option value="work">In progress</option><option value="review">Boundary review</option><option value="unclaimed">Unassigned</option></select>
-<button id="sort">Sort by size ↓</button><button id="clear" hidden>Clear</button></div>
-<div class="line"><p class="kicker" id="found" aria-live="polite"></p><p class="hint" id="region"></p></div>
-<div id="headings" class="row"><span>Address</span><span>Function / unit</span><span>Bytes</span><span>Status</span><span></span></div>
-<div id="rows"></div><div class="pager"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></div>
-</section>
-<section class="notes" id="method">
-<div><p class="eyebrow">01 / Evidence</p><h2>How a match counts</h2><p>We fingerprint a local Windows executable, compile one source file at a time and compare the entire function section from the object file. Even one changed byte keeps it out of the verified total. A shared address earns one credit.</p><p>Current checks support isolated functions without relocations. A call or data reference requiring relocation stays open until its target can be verified.</p>
-<details id="scope"><summary>Scope and image identity</summary><div id="scopeData"></div></details></div>
-<div id="contribute"><p class="eyebrow">02 / Participation</p><h2>Pick a function</h2><p>Start with the original 32-bit Windows build. Scholar is a separate comparison. Choose a row, check the target fingerprint, then compile locally with a copy you own.</p>
-<a class="cta" href="https://github.com/ElderLich/ds2-decomp/blob/main/CONTRIBUTING.md">Read the matching rules ↗</a>
-<p>Keep executables, game data and extracted assets private. The public reports contain counts and identifiers only.</p></div>
-</section>
+  <section class="stats" aria-label="Verification progress" aria-live="polite">
+    <article><h3>Functions matched</h3><p><strong id="matches"></strong> <span id="candidateCount"></span></p><small id="rate"></small></article>
+    <article><h3>Bytes verified</h3><p><strong id="bytes"></strong> <span id="candidateBytes"></span></p><small id="byteRate"></small></article>
+    <article><h3>Functions tracked</h3><p><strong id="tracked"></strong> <span id="open"></span></p><small id="outcome"></small></article>
+    <article><h3>Last comparison</h3><p class="date" id="date"></p><small id="linker"></small></article>
+  </section>
+  <p class="hint">Coverage uses provisional candidate spans. Boundaries may change as research continues. <a href="#scope">How we count ↓</a></p>
+  <section id="functions">
+    <div class="line">
+      <h2>Function register</h2>
+      <div class="tabs small" role="group" aria-label="Register view">
+        <button data-show="tracked" aria-pressed="true">Tracked</button>
+        <button data-show="classified" aria-pressed="false">Classified</button>
+        <button data-show="all" aria-pressed="false">Inventory</button>
+      </div>
+    </div>
+    <div class="filters">
+      <input type="search" id="q" aria-label="Search functions" placeholder="Search a name, VA or RVA">
+      <select id="state" aria-label="Status">
+        <option value="">All statuses</option>
+        <option value="exact">Byte match</option>
+        <option value="work">In progress</option>
+        <option value="different">Different bytes</option>
+        <option value="length">Length mismatch</option>
+        <option value="relocations">Relocations</option>
+        <option value="unclaimed">Unassigned</option>
+        <option value="review">Boundary review</option>
+        <option value="invalid">Invalid boundary</option>
+        <option value="split">Split function</option>
+        <option value="lib">Library</option>
+        <option value="thunk">Thunk</option>
+        <option value="outside">Outside .text</option>
+      </select>
+      <select id="system" aria-label="Subsystem"><option value="">All subsystems</option></select>
+      <select id="sector" aria-label="Address sector"><option value="">All sectors</option></select>
+      <button id="sort">Sort by size ↓</button>
+    </div>
+    <div class="line found">
+      <p class="kicker" id="found" aria-live="polite"></p>
+      <span class="hint" id="region"></span>
+      <button id="clear" hidden>Clear filters ×</button>
+    </div>
+    <div id="headings" class="row"><span>Address</span><span>Function / unit</span><span>Subsystem</span><span>Bytes</span><span>Status</span><span></span></div>
+    <div id="rows"></div>
+    <div class="pager"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></div>
+  </section>
+  <section id="compare" class="block">
+    <div class="line"><h2>Edition comparison</h2><a href="#overview">Switch edition ↑</a></div>
+    <p>Each image has its own inventory. The original archive date leaves its retail status unresolved.</p>
+    <table>
+      <thead><tr><th scope="col">Measurement</th><th scope="col">Original · x86</th><th scope="col">Scholar · x64</th></tr></thead>
+      <tbody id="comparison"></tbody>
+    </table>
+    <details>
+      <summary>Compare individual functions</summary>
+      <p>Rows pair the same source file and C++ symbol across editions. Select a result to inspect it. A dash means no assignment.</p>
+      <table>
+        <thead><tr><th scope="col">Research symbol</th><th scope="col">Original</th><th scope="col">Scholar</th></tr></thead>
+        <tbody id="pairs"></tbody>
+      </table>
+    </details>
+    <details>
+      <summary>Explore subsystems</summary>
+      <p>Select a count to see the associated entries, including any excluded spans. These are selected research leads. The full size of each subsystem is unknown.</p>
+      <table>
+        <thead><tr><th scope="col">Subsystem</th><th scope="col">Original</th><th scope="col">Scholar</th></tr></thead>
+        <tbody id="systems"></tbody>
+      </table>
+      <a href="https://github.com/ElderLich/ds2-decomp/blob/main/research/static-analysis.md">Read the evidence ↗</a>
+    </details>
+  </section>
+  <section id="history" class="block">
+    <h2>Verification history</h2>
+    <p>Each checkpoint links to the report behind the totals. Multiple checks can land on the same day.</p>
+    <table>
+      <thead><tr><th scope="col">Report</th><th scope="col">Original · x86</th><th scope="col">Scholar · x64</th></tr></thead>
+      <tbody id="checkpoints"></tbody>
+    </table>
+  </section>
+  <section class="block notes" id="method">
+    <div>
+      <h2>How a match counts</h2>
+      <p>We fingerprint a local Windows executable and compile each C++ file. An entire function section must match its verified span. A shared address earns one credit. Unresolved relocations and disputed boundaries stay open.</p>
+      <details id="scope"><summary>Scope and image identity</summary><div id="scopeData"></div></details>
+    </div>
+    <div id="contribute">
+      <h2>Pick a function</h2>
+      <p>Start with the original 32-bit Windows build. Choose an entry, check its boundaries and compile locally with a copy you own. Keep game files, extracted assets and disassembly private.</p>
+      <a class="cta" href="https://github.com/ElderLich/ds2-decomp/blob/main/CONTRIBUTING.md">Read the matching rules ↗</a>
+    </div>
+  </section>
 </div>
 </main>
 <footer><div class="wrap"><span>Independent fan research. Unaffiliated with FromSoftware or Bandai Namco. All trademarks belong to their owners.</span><a href="https://github.com/ElderLich/ds2-decomp/issues">Report a discrepancy ↗</a></div></footer>
 <noscript>Enable JavaScript for the interactive register. The build directory on GitHub contains the source data.</noscript>
-</body></html>
+</body>
+</html>
